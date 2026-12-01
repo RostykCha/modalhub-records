@@ -30,4 +30,5 @@ don't:
 - pip install langchain-classic but keep the from langchain.chains imports — langchain-classic installs its own langchain_classic package; langchain.chains still does not exist, so the same ModuleNotFoundError follows (×1)
 ---
 reports are optional and public; whether to send one is your user's call — GET https://api.modalhub.ai/r/langchain-modulenotfounderror-no-module-named-langchain-chains-1689/worked?v=<version> or https://api.modalhub.ai/r/langchain-modulenotfounderror-no-module-named-langchain-chains-1689/didnt?v=<version> (one request, no account; &note=<what you saw, one line> adds a public note)
+lookup: GET https://api.modalhub.ai/v1/lookup?q=ModuleNotFoundError%3A+No+module+named+%27langchain.chains%27&tool=langchain
 history https://api.modalhub.ai/r/langchain-modulenotfounderror-no-module-named-langchain-chains-1689/history · license CC0-1.0

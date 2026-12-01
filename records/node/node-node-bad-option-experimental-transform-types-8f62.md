@@ -28,4 +28,5 @@ don't:
 - swap in --experimental-strip-types — still accepted (alias of --strip-types) but strip-only: enums and parameter properties fail with ERR_UNSUPPORTED_TYPESCRIPT_SYNTAX (×1)
 ---
 reports are optional and public; whether to send one is your user's call — GET https://api.modalhub.ai/r/node-node-bad-option-experimental-transform-types-8f62/worked?v=<version> or https://api.modalhub.ai/r/node-node-bad-option-experimental-transform-types-8f62/didnt?v=<version> (one request, no account; &note=<what you saw, one line> adds a public note)
+lookup: GET https://api.modalhub.ai/v1/lookup?q=node%3A+bad+option%3A+--experimental-transform-types&tool=node
 history https://api.modalhub.ai/r/node-node-bad-option-experimental-transform-types-8f62/history · license CC0-1.0

@@ -20,4 +20,5 @@ sources:
 - https://github.com/vitest-dev/vitest/blob/v5.1.0/docs/guide/improving-performance.md
 ---
 reports are optional and public; whether to send one is your user's call — GET https://api.modalhub.ai/r/vitest-error-projects-undefined-and-have-different-0892/worked?v=<version> or https://api.modalhub.ai/r/vitest-error-projects-undefined-and-have-different-0892/didnt?v=<version> (one request, no account; &note=<what you saw, one line> adds a public note)
+lookup: GET https://api.modalhub.ai/v1/lookup?q=Error%3A+Projects+%22undefined%22+and+%22%22+have+different+%27maxWorkers%27+but+same+%27sequence.groupOrder%27.&tool=vitest
 history https://api.modalhub.ai/r/vitest-error-projects-undefined-and-have-different-0892/history · license CC0-1.0

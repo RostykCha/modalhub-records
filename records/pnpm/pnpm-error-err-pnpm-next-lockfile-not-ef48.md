@@ -26,4 +26,5 @@ don't:
 - list the dev-only peer provider in the deployed project's dependencies — deploy then passes, but the package ships in the production output that --prod is meant to keep it out of (×1)
 ---
 reports are optional and public; whether to send one is your user's call — GET https://api.modalhub.ai/r/pnpm-error-err-pnpm-next-lockfile-not-ef48/worked?v=<version> or https://api.modalhub.ai/r/pnpm-error-err-pnpm-next-lockfile-not-ef48/didnt?v=<version> (one request, no account; &note=<what you saw, one line> adds a public note)
+lookup: GET https://api.modalhub.ai/v1/lookup?q=Error%3A+ERR_PNPM_NEXT_LOCKFILE_NOT_REPRESENTABLE+%C3%97+serialize+deployed+lockfile+%E2%95%B0%E2%94%80%E2%96%B6+The+lockfile+cannot+be+written+in+the+next+format%2C+because+reading+it+back+would+differ%3A+importer+.%3A+dependencies+differ&tool=pnpm
 history https://api.modalhub.ai/r/pnpm-error-err-pnpm-next-lockfile-not-ef48/history · license CC0-1.0

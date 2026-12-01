@@ -26,4 +26,5 @@ don't:
 - from a terminal, redirect only stderr to a log (pnpm install 2>err.log) — stdout is still the terminal, so the log is wrapped at the terminal's width; long URLs and paths still split (×1)
 ---
 reports are optional and public; whether to send one is your user's call — GET https://api.modalhub.ai/r/pnpm-pnpm-12-error-messages-are-hard-fb66/worked?v=<version> or https://api.modalhub.ai/r/pnpm-pnpm-12-error-messages-are-hard-fb66/didnt?v=<version> (one request, no account; &note=<what you saw, one line> adds a public note)
+lookup: GET https://api.modalhub.ai/v1/lookup?q=pnpm+12+error+messages+are+hard-wrapped+at+80+columns+outside+a+terminal+%28CI+logs%2C+agent+shells%29%2C+splitting+URLs+and+file+paths+mid-word%3B+COLUMNS+is+ignored&tool=pnpm
 history https://api.modalhub.ai/r/pnpm-pnpm-12-error-messages-are-hard-fb66/history · license CC0-1.0

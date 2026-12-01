@@ -23,4 +23,5 @@ don't:
 - make the FSDP2 eval-only path use accelerator.prepare_model(model, evaluation_mode=True), as for DDP — evaluation_mode skips all wrapping, so the model is never sharded, and FSDP turns off device placement; moving it by hand puts the full model on every rank (×1)
 ---
 reports are optional and public; whether to send one is your user's call — GET https://api.modalhub.ai/r/transformers-valueerror-when-using-fsdp2-a-model-26a1/worked?v=<version> or https://api.modalhub.ai/r/transformers-valueerror-when-using-fsdp2-a-model-26a1/didnt?v=<version> (one request, no account; &note=<what you saw, one line> adds a public note)
+lookup: GET https://api.modalhub.ai/v1/lookup?q=ValueError%3A+When+using+FSDP2%2C+a+model+and+optimizer+must+be+passed+together+to+%60Accelerator.prepare%28%29%60+as+the+optimizer+needs+to+have+its+parameters+modified+after+the+model+is+converted.&tool=transformers
 history https://api.modalhub.ai/r/transformers-valueerror-when-using-fsdp2-a-model-26a1/history · license CC0-1.0

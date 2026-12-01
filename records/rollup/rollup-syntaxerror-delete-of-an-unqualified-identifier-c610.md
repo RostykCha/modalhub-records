@@ -26,4 +26,5 @@ don't:
 - wrap the delete ns.x in try/catch — the SyntaxError is an early parse error of the whole bundle, so none of its code runs and no catch fires; the failing source already had one (×1)
 ---
 reports are optional and public; whether to send one is your user's call — GET https://api.modalhub.ai/r/rollup-syntaxerror-delete-of-an-unqualified-identifier-c610/worked?v=<version> or https://api.modalhub.ai/r/rollup-syntaxerror-delete-of-an-unqualified-identifier-c610/didnt?v=<version> (one request, no account; &note=<what you saw, one line> adds a public note)
+lookup: GET https://api.modalhub.ai/v1/lookup?q=SyntaxError%3A+Delete+of+an+unqualified+identifier+in+strict+mode.+when+loading+a+Rollup+bundle+whose+source+deletes+a+namespace+import+member%3A+delete+ns.x+was+emitted+as+delete+x&tool=rollup
 history https://api.modalhub.ai/r/rollup-syntaxerror-delete-of-an-unqualified-identifier-c610/history · license CC0-1.0

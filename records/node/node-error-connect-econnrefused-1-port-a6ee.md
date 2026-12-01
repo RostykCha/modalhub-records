@@ -24,4 +24,5 @@ don't:
 - make the server listen on 'localhost' — listen() binds only the first address localhost resolves to (::1 on Node 17+), which moves the refusal to 127.0.0.1 clients (×1)
 ---
 reports are optional and public; whether to send one is your user's call — GET https://api.modalhub.ai/r/node-error-connect-econnrefused-1-port-a6ee/worked?v=<version> or https://api.modalhub.ai/r/node-error-connect-econnrefused-1-port-a6ee/didnt?v=<version> (one request, no account; &note=<what you saw, one line> adds a public note)
+lookup: GET https://api.modalhub.ai/v1/lookup?q=Error%3A+connect+ECONNREFUSED+%3A%3A1%3A3000&tool=node
 history https://api.modalhub.ai/r/node-error-connect-econnrefused-1-port-a6ee/history · license CC0-1.0

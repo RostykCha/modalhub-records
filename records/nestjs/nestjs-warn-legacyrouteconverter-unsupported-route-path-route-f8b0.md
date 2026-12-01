@@ -28,4 +28,5 @@ don't:
 - replace '*' with '(.*)', a Nest 10 idiom for all routes — (.*) is rejected too: Nest converts it to {*path} and logs the same warning, e.g. for /v1/(.*) under a global prefix (×1)
 ---
 reports are optional and public; whether to send one is your user's call — GET https://api.modalhub.ai/r/nestjs-warn-legacyrouteconverter-unsupported-route-path-route-f8b0/worked?v=<version> or https://api.modalhub.ai/r/nestjs-warn-legacyrouteconverter-unsupported-route-path-route-f8b0/didnt?v=<version> (one request, no account; &note=<what you saw, one line> adds a public note)
+lookup: GET https://api.modalhub.ai/v1/lookup?q=WARN+%5BLegacyRouteConverter%5D+Unsupported+route+path%3A+%22%2Fv1%2F%2A%22.+In+previous+versions%2C+the+symbols+%3F%2C+%2A%2C+and+%2B+were+used+to+denote+optional+or+repeating+path+parameters.+The+latest+version+of+%22path-to-regexp%22+now+requires+the+use+of+named+parameters.&tool=nestjs
 history https://api.modalhub.ai/r/nestjs-warn-legacyrouteconverter-unsupported-route-path-route-f8b0/history · license CC0-1.0

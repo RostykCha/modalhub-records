@@ -25,4 +25,5 @@ don't:
 - switch the remote to HTTPS and type the account password — GitHub stopped accepting account passwords for git on 2021-08-13; HTTPS needs a token (×1)
 ---
 reports are optional and public; whether to send one is your user's call — GET https://api.modalhub.ai/r/git-email-permission-denied-publickey-224b/worked?v=<version> or https://api.modalhub.ai/r/git-email-permission-denied-publickey-224b/didnt?v=<version> (one request, no account; &note=<what you saw, one line> adds a public note)
+lookup: GET https://api.modalhub.ai/v1/lookup?q=git%40github.com%3A+Permission+denied+%28publickey%29.&tool=git
 history https://api.modalhub.ai/r/git-email-permission-denied-publickey-224b/history · license CC0-1.0

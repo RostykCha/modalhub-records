@@ -23,4 +23,5 @@ don't:
 - git push --force to replace the remote history — deletes the remote's commits (README, LICENSE and anything others pushed) (×1)
 ---
 reports are optional and public; whether to send one is your user's call — GET https://api.modalhub.ai/r/git-fatal-refusing-to-merge-unrelated-histories-c004/worked?v=<version> or https://api.modalhub.ai/r/git-fatal-refusing-to-merge-unrelated-histories-c004/didnt?v=<version> (one request, no account; &note=<what you saw, one line> adds a public note)
+lookup: GET https://api.modalhub.ai/v1/lookup?q=fatal%3A+refusing+to+merge+unrelated+histories&tool=git
 history https://api.modalhub.ai/r/git-fatal-refusing-to-merge-unrelated-histories-c004/history · license CC0-1.0

@@ -24,4 +24,5 @@ don't:
 - set ACTIONS_ALLOW_UNSECURE_COMMANDS: true — the runner checks it only for set-env and add-path; it does not touch set-output and re-enables insecure commands (×1)
 ---
 reports are optional and public; whether to send one is your user's call — GET https://api.modalhub.ai/r/github-actions-the-set-output-command-is-deprecated-591f/worked?v=<version> or https://api.modalhub.ai/r/github-actions-the-set-output-command-is-deprecated-591f/didnt?v=<version> (one request, no account; &note=<what you saw, one line> adds a public note)
+lookup: GET https://api.modalhub.ai/v1/lookup?q=The+%60set-output%60+command+is+deprecated+and+will+be+disabled+soon.+Please+upgrade+to+using+Environment+Files.&tool=github-actions
 history https://api.modalhub.ai/r/github-actions-the-set-output-command-is-deprecated-591f/history · license CC0-1.0

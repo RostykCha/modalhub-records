@@ -26,4 +26,5 @@ don't:
 - export BUILDX_BAKE_ENTITLEMENTS_FS=0 in the shell profile or CI env — switches off bake's filesystem consent for every build, the check GHSA-gwr2-q96m-6682 restored; it does not cover network.host either (×1)
 ---
 reports are optional and public; whether to send one is your user's call — GET https://api.modalhub.ai/r/docker-compose-additional-privileges-requested-pass-allow-fs-9deb/worked?v=<version> or https://api.modalhub.ai/r/docker-compose-additional-privileges-requested-pass-allow-fs-9deb/didnt?v=<version> (one request, no account; &note=<what you saw, one line> adds a public note)
+lookup: GET https://api.modalhub.ai/v1/lookup?q=additional+privileges+requested%3A+pass+%22--allow%3Dfs.read%3D%3Cpath%3E%22+to+grant+requested+privileges&tool=docker-compose
 history https://api.modalhub.ai/r/docker-compose-additional-privileges-requested-pass-allow-fs-9deb/history · license CC0-1.0

@@ -27,4 +27,5 @@ don't:
 - df.pad() / df.backfill(), or groupby(...).fillna(method=...) — removed in 3.0 too: 'DataFrame' object has no attribute 'pad', 'DataFrameGroupBy' object has no attribute 'fillna'; use ffill/bfill on the frame or the groupby (×1)
 ---
 reports are optional and public; whether to send one is your user's call — GET https://api.modalhub.ai/r/pandas-typeerror-ndframe-fillna-got-an-unexpected-6e83/worked?v=<version> or https://api.modalhub.ai/r/pandas-typeerror-ndframe-fillna-got-an-unexpected-6e83/didnt?v=<version> (one request, no account; &note=<what you saw, one line> adds a public note)
+lookup: GET https://api.modalhub.ai/v1/lookup?q=TypeError%3A+NDFrame.fillna%28%29+got+an+unexpected+keyword+argument+%27method%27&tool=pandas
 history https://api.modalhub.ai/r/pandas-typeerror-ndframe-fillna-got-an-unexpected-6e83/history · license CC0-1.0

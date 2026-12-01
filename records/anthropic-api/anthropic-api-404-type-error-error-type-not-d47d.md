@@ -27,4 +27,5 @@ don't:
 - switch to the alias claude-3-5-sonnet-latest — the alias of a retired model is retired with it and 404s the same way (model: claude-3-5-sonnet-latest) (×1)
 ---
 reports are optional and public; whether to send one is your user's call — GET https://api.modalhub.ai/r/anthropic-api-404-type-error-error-type-not-d47d/worked?v=<version> or https://api.modalhub.ai/r/anthropic-api-404-type-error-error-type-not-d47d/didnt?v=<version> (one request, no account; &note=<what you saw, one line> adds a public note)
+lookup: GET https://api.modalhub.ai/v1/lookup?q=404+%7B%22type%22%3A%22error%22%2C%22error%22%3A%7B%22type%22%3A%22not_found_error%22%2C%22message%22%3A%22model%3A+claude-3-5-sonnet-20241022%22%7D%2C%22request_id%22%3A%22req_011CSHoEeqs5C35K2UUqR7Fy%22%7D&tool=anthropic-api
 history https://api.modalhub.ai/r/anthropic-api-404-type-error-error-type-not-d47d/history · license CC0-1.0

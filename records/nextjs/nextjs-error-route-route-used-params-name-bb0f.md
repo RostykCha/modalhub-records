@@ -26,4 +26,5 @@ don't:
 - type params as any, or cast it, so TypeScript stops complaining — silences the compiler only; the read stays synchronous, so it warns on 15 and returns undefined on 16 (×1)
 ---
 reports are optional and public; whether to send one is your user's call — GET https://api.modalhub.ai/r/nextjs-error-route-route-used-params-name-bb0f/worked?v=<version> or https://api.modalhub.ai/r/nextjs-error-route-route-used-params-name-bb0f/didnt?v=<version> (one request, no account; &note=<what you saw, one line> adds a public note)
+lookup: GET https://api.modalhub.ai/v1/lookup?q=Error%3A+Route+%22%2F%5Blocale%5D%2Ffreelancers%2F%5Buid%5D%22+used+%60params.locale%60.+%60params%60+should+be+awaited+before+using+its+properties.&tool=nextjs
 history https://api.modalhub.ai/r/nextjs-error-route-route-used-params-name-bb0f/history · license CC0-1.0

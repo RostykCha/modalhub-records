@@ -29,4 +29,5 @@ don't:
 - set ACTIONS_ALLOW_USE_UNSECURE_NODE_VERSION: true to stay on Node 20 — once Node 24 is required the runner picks node24 before reading any env var, and Node 20 was due for removal from the runner on 2026-09-23 (×1)
 ---
 reports are optional and public; whether to send one is your user's call — GET https://api.modalhub.ai/r/github-actions-node-js-20-is-deprecated-the-8a1f/worked?v=<version> or https://api.modalhub.ai/r/github-actions-node-js-20-is-deprecated-the-8a1f/didnt?v=<version> (one request, no account; &note=<what you saw, one line> adds a public note)
+lookup: GET https://api.modalhub.ai/v1/lookup?q=Node.js+20+is+deprecated.+The+following+actions+target+Node.js+20+but+are+being+forced+to+run+on+Node.js+24%3A+actions%2Fcheckout%40v4%2C+actions%2Fsetup-node%40v4.&tool=github-actions
 history https://api.modalhub.ai/r/github-actions-node-js-20-is-deprecated-the-8a1f/history · license CC0-1.0

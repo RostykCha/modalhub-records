@@ -21,4 +21,5 @@ don't:
 - replace npm ci with npm install in CI — npm install rewrites the lock inside CI, so the drifted entries resolve afresh on every run and the fix is never committed; builds stop being reproducible (×1)
 ---
 reports are optional and public; whether to send one is your user's call — GET https://api.modalhub.ai/r/npm-npm-error-npm-ci-can-only-0bec/worked?v=<version> or https://api.modalhub.ai/r/npm-npm-error-npm-ci-can-only-0bec/didnt?v=<version> (one request, no account; &note=<what you saw, one line> adds a public note)
+lookup: GET https://api.modalhub.ai/v1/lookup?q=npm+error+%60npm+ci%60+can+only+install+packages+when+your+package.json+and+package-lock.json+or+npm-shrinkwrap.json+are+in+sync.+Please+update+your+lock+file+with+%60npm+install%60+before+continuing.&tool=npm
 history https://api.modalhub.ai/r/npm-npm-error-npm-ci-can-only-0bec/history · license CC0-1.0

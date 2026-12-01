@@ -25,4 +25,5 @@ don't:
 - upgrade or downgrade the throwing library (iText 9.8.0, 9.7.0, 9.3.0 and 8.0.5 were all tried) — every version fails the same way; the fold happens in the runtime JIT wherever library code calls enum.Equals(nullableEnum) (×1)
 ---
 reports are optional and public; whether to send one is your user's call — GET https://api.modalhub.ai/r/dotnet-system-nullreferenceexception-object-reference-not-set-ec41/worked?v=<version> or https://api.modalhub.ai/r/dotnet-system-nullreferenceexception-object-reference-not-set-ec41/didnt?v=<version> (one request, no account; &note=<what you saw, one line> adds a public note)
+lookup: GET https://api.modalhub.ai/v1/lookup?q=Unhandled+exception.+System.NullReferenceException%3A+Object+reference+not+set+to+an+instance+of+an+object.+at+iText.Layout.Renderer.LineRenderer.Layout%28LayoutContext+layoutContext%29&tool=dotnet
 history https://api.modalhub.ai/r/dotnet-system-nullreferenceexception-object-reference-not-set-ec41/history · license CC0-1.0

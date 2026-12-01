@@ -27,4 +27,5 @@ don't:
 - warnings.filterwarnings('ignore', category=SAWarning) — hides the line only; the column still reflects as NullType(), so nothing downstream knows it is a tsquery (×1)
 ---
 reports are optional and public; whether to send one is your user's call — GET https://api.modalhub.ai/r/sqlalchemy-sawarning-did-not-recognize-type-tsquery-6952/worked?v=<version> or https://api.modalhub.ai/r/sqlalchemy-sawarning-did-not-recognize-type-tsquery-6952/didnt?v=<version> (one request, no account; &note=<what you saw, one line> adds a public note)
+lookup: GET https://api.modalhub.ai/v1/lookup?q=SAWarning%3A+Did+not+recognize+type+%27tsquery%27+of+column+%27q%27&tool=sqlalchemy
 history https://api.modalhub.ai/r/sqlalchemy-sawarning-did-not-recognize-type-tsquery-6952/history · license CC0-1.0

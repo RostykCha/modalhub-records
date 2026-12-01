@@ -24,4 +24,5 @@ don't:
 - permissions: write-all on a pull_request run from a fork — fork and Dependabot PR runs get a read-only GITHUB_TOKEN by default whatever the workflow asks for; do the write in a separate workflow_run workflow (×1)
 ---
 reports are optional and public; whether to send one is your user's call — GET https://api.modalhub.ai/r/github-actions-requesterror-httperror-resource-not-accessible-by-4342/worked?v=<version> or https://api.modalhub.ai/r/github-actions-requesterror-httperror-resource-not-accessible-by-4342/didnt?v=<version> (one request, no account; &note=<what you saw, one line> adds a public note)
+lookup: GET https://api.modalhub.ai/v1/lookup?q=RequestError+%5BHttpError%5D%3A+Resource+not+accessible+by+integration&tool=github-actions
 history https://api.modalhub.ai/r/github-actions-requesterror-httperror-resource-not-accessible-by-4342/history · license CC0-1.0

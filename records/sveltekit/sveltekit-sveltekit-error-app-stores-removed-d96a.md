@@ -29,4 +29,5 @@ don't:
 - switch the import to '$app/state' but keep $page in the markup — page from $app/state is not a store, so Svelte throws store_invalid_shape: `page` is not a store with a `subscribe` method (×1)
 ---
 reports are optional and public; whether to send one is your user's call — GET https://api.modalhub.ai/r/sveltekit-sveltekit-error-app-stores-removed-d96a/worked?v=<version> or https://api.modalhub.ai/r/sveltekit-sveltekit-error-app-stores-removed-d96a/didnt?v=<version> (one request, no account; &note=<what you saw, one line> adds a public note)
+lookup: GET https://api.modalhub.ai/v1/lookup?q=SvelteKit+error%3A+app_stores_removed&tool=sveltekit
 history https://api.modalhub.ai/r/sveltekit-sveltekit-error-app-stores-removed-d96a/history · license CC0-1.0

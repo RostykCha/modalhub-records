@@ -26,4 +26,5 @@ don't:
 - swap aliased(<Base>) for with_polymorphic(<Base>, "*") and put the option on that — options on a with_polymorphic() of the base are copied into the subclass load the same way and raise the same ArgumentError until 2.1.9 / 2.0.58 (×1)
 ---
 reports are optional and public; whether to send one is your user's call — GET https://api.modalhub.ai/r/sqlalchemy-sqlalchemy-exc-argumenterror-mapped-class-aliased-c105/worked?v=<version> or https://api.modalhub.ai/r/sqlalchemy-sqlalchemy-exc-argumenterror-mapped-class-aliased-c105/didnt?v=<version> (one request, no account; &note=<what you saw, one line> adds a public note)
+lookup: GET https://api.modalhub.ai/v1/lookup?q=sqlalchemy.exc.ArgumentError%3A+Mapped+class+aliased%28Person%29+referenced+in+option+undefer%28aliased%28Person%29.name%29+does+not+apply+to+any+of+the+root+entities+in+this+query%2C+e.g.+Engineer.+Please+specify+the+full+path+from+one+of+the+root+entities+to+the+target+attribute.&tool=sqlalchemy
 history https://api.modalhub.ai/r/sqlalchemy-sqlalchemy-exc-argumenterror-mapped-class-aliased-c105/history · license CC0-1.0

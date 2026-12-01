@@ -25,4 +25,5 @@ don't:
 - httpsOptions with allowHTTP1 on the NodeAdapter — initHttpServer() only creates http or https servers; NodeAdapterOptions has no http2 flag (×1)
 ---
 reports are optional and public; whether to send one is your user's call — GET https://api.modalhub.ai/r/nestjs-typeerror-cannot-set-properties-of-undefined-5850/worked?v=<version> or https://api.modalhub.ai/r/nestjs-typeerror-cannot-set-properties-of-undefined-5850/didnt?v=<version> (one request, no account; &note=<what you saw, one line> adds a public note)
+lookup: GET https://api.modalhub.ai/v1/lookup?q=TypeError%3A+Cannot+set+properties+of+undefined+%28setting+%27content-type%27%29&tool=nestjs
 history https://api.modalhub.ai/r/nestjs-typeerror-cannot-set-properties-of-undefined-5850/history · license CC0-1.0

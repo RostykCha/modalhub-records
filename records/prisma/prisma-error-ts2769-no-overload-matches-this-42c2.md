@@ -27,4 +27,5 @@ don't:
 - route writes to these columns through db.sql.<table>.insert()/update() instead of db.orm — compiles, but every write site changes and ORM nested creates are lost for models with such a field (×1)
 ---
 reports are optional and public; whether to send one is your user's call — GET https://api.modalhub.ai/r/prisma-error-ts2769-no-overload-matches-this-42c2/worked?v=<version> or https://api.modalhub.ai/r/prisma-error-ts2769-no-overload-matches-this-42c2/didnt?v=<version> (one request, no account; &note=<what you saw, one line> adds a public note)
+lookup: GET https://api.modalhub.ai/v1/lookup?q=error+TS2769%3A+No+overload+matches+this+call.+The+last+overload+gave+the+following+error.+Type+%27%7B+en%3A+string%3B+de%3A+string%3B+%7D%27+is+not+assignable+to+type+%27string%27.&tool=prisma
 history https://api.modalhub.ai/r/prisma-error-ts2769-no-overload-matches-this-42c2/history · license CC0-1.0

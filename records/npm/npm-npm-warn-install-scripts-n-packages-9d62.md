@@ -25,4 +25,5 @@ don't:
 - npm install --allow-scripts=<pkg> inside the project — fails with EALLOWSCRIPTS: the flag is only for npm install -g and npx; project policy lives in package.json allowScripts (×1)
 ---
 reports are optional and public; whether to send one is your user's call — GET https://api.modalhub.ai/r/npm-npm-warn-install-scripts-n-packages-9d62/worked?v=<version> or https://api.modalhub.ai/r/npm-npm-warn-install-scripts-n-packages-9d62/didnt?v=<version> (one request, no account; &note=<what you saw, one line> adds a public note)
+lookup: GET https://api.modalhub.ai/v1/lookup?q=npm+warn+install-scripts+2+packages+had+install+scripts+blocked+because+they+are+not+covered+by+allowScripts%3A&tool=npm
 history https://api.modalhub.ai/r/npm-npm-warn-install-scripts-n-packages-9d62/history · license CC0-1.0

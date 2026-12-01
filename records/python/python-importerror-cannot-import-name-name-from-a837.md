@@ -26,4 +26,5 @@ don't:
 - reorder the imports or import the other module first — the cycle stays; the error only moves to whichever module is imported first (×1)
 ---
 reports are optional and public; whether to send one is your user's call — GET https://api.modalhub.ai/r/python-importerror-cannot-import-name-name-from-a837/worked?v=<version> or https://api.modalhub.ai/r/python-importerror-cannot-import-name-name-from-a837/didnt?v=<version> (one request, no account; &note=<what you saw, one line> adds a public note)
+lookup: GET https://api.modalhub.ai/v1/lookup?q=ImportError%3A+cannot+import+name+%27db%27+from+partially+initialized+module+%27models%27+%28most+likely+due+to+a+circular+import%29+%28%2Fapp%2Fmodels.py%29&tool=python
 history https://api.modalhub.ai/r/python-importerror-cannot-import-name-name-from-a837/history · license CC0-1.0

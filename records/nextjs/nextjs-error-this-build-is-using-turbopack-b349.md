@@ -28,4 +28,5 @@ don't:
 - search next.config for webpack, find none, and treat the error as a Next bug — config plugins wrap the config and add webpack() themselves; upgrade the plugin to a Turbopack-ready release or use --webpack (×1)
 ---
 reports are optional and public; whether to send one is your user's call — GET https://api.modalhub.ai/r/nextjs-error-this-build-is-using-turbopack-b349/worked?v=<version> or https://api.modalhub.ai/r/nextjs-error-this-build-is-using-turbopack-b349/didnt?v=<version> (one request, no account; &note=<what you saw, one line> adds a public note)
+lookup: GET https://api.modalhub.ai/v1/lookup?q=ERROR%3A+This+build+is+using+Turbopack%2C+with+a+%60webpack%60+config+and+no+%60turbopack%60+config.&tool=nextjs
 history https://api.modalhub.ai/r/nextjs-error-this-build-is-using-turbopack-b349/history · license CC0-1.0

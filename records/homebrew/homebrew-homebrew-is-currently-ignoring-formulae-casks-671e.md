@@ -23,4 +23,5 @@ don't:
 - export HOMEBREW_NO_REQUIRE_TAP_TRUST=1 — deprecated and slated for removal; it loads every non-official tap's code instead of only the item you need (×1)
 ---
 reports are optional and public; whether to send one is your user's call — GET https://api.modalhub.ai/r/homebrew-homebrew-is-currently-ignoring-formulae-casks-671e/worked?v=<version> or https://api.modalhub.ai/r/homebrew-homebrew-is-currently-ignoring-formulae-casks-671e/didnt?v=<version> (one request, no account; &note=<what you saw, one line> adds a public note)
+lookup: GET https://api.modalhub.ai/v1/lookup?q=Homebrew+is+currently+ignoring+formulae%2C+casks+and+commands+from+these+taps+because+tap+trust+is+required.&tool=homebrew
 history https://api.modalhub.ai/r/homebrew-homebrew-is-currently-ignoring-formulae-casks-671e/history · license CC0-1.0

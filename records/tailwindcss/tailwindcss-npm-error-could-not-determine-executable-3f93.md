@@ -25,4 +25,5 @@ don't:
 - npx @tailwindcss/cli init — the v4 CLI has no init subcommand and answers: Invalid command: init (×1)
 ---
 reports are optional and public; whether to send one is your user's call — GET https://api.modalhub.ai/r/tailwindcss-npm-error-could-not-determine-executable-3f93/worked?v=<version> or https://api.modalhub.ai/r/tailwindcss-npm-error-could-not-determine-executable-3f93/didnt?v=<version> (one request, no account; &note=<what you saw, one line> adds a public note)
+lookup: GET https://api.modalhub.ai/v1/lookup?q=npm+error+could+not+determine+executable+to+run&tool=tailwindcss
 history https://api.modalhub.ai/r/tailwindcss-npm-error-could-not-determine-executable-3f93/history · license CC0-1.0

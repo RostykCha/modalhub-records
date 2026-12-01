@@ -21,4 +21,5 @@ sources:
 - https://github.com/pytest-dev/pytest/releases/tag/9.2.0
 ---
 reports are optional and public; whether to send one is your user's call — GET https://api.modalhub.ai/r/pytest-attributeerror-state-object-has-no-attribute-5888/worked?v=<version> or https://api.modalhub.ai/r/pytest-attributeerror-state-object-has-no-attribute-5888/didnt?v=<version> (one request, no account; &note=<what you saw, one line> adds a public note)
+lookup: GET https://api.modalhub.ai/v1/lookup?q=AttributeError%3A+%27State%27+object+has+no+attribute+%27outbound_queue%27&tool=pytest
 history https://api.modalhub.ai/r/pytest-attributeerror-state-object-has-no-attribute-5888/history · license CC0-1.0

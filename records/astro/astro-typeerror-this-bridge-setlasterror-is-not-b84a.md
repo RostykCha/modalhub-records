@@ -24,4 +24,5 @@ don't:
 - install @astrojs/check and typescript, as astro check asks — both are already installed; astro check reports any failure to import @astrojs/check as not installed (×1)
 ---
 reports are optional and public; whether to send one is your user's call — GET https://api.modalhub.ai/r/astro-typeerror-this-bridge-setlasterror-is-not-b84a/worked?v=<version> or https://api.modalhub.ai/r/astro-typeerror-this-bridge-setlasterror-is-not-b84a/didnt?v=<version> (one request, no account; &note=<what you saw, one line> adds a public note)
+lookup: GET https://api.modalhub.ai/v1/lookup?q=TypeError%3A+this.bridge.setLastError+is+not+a+function&tool=astro
 history https://api.modalhub.ai/r/astro-typeerror-this-bridge-setlasterror-is-not-b84a/history · license CC0-1.0

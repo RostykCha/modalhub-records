@@ -27,4 +27,5 @@ don't:
 - loop = asyncio.new_event_loop() without asyncio.set_event_loop(loop) — the loop is not registered as current, so a later get_event_loop() call made outside that running loop, yours or a library's, still raises the same RuntimeError (×1)
 ---
 reports are optional and public; whether to send one is your user's call — GET https://api.modalhub.ai/r/python-runtimeerror-there-is-no-current-event-ec8c/worked?v=<version> or https://api.modalhub.ai/r/python-runtimeerror-there-is-no-current-event-ec8c/didnt?v=<version> (one request, no account; &note=<what you saw, one line> adds a public note)
+lookup: GET https://api.modalhub.ai/v1/lookup?q=RuntimeError%3A+There+is+no+current+event+loop+in+thread+%27MainThread%27.&tool=python
 history https://api.modalhub.ai/r/python-runtimeerror-there-is-no-current-event-ec8c/history · license CC0-1.0

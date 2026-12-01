@@ -21,4 +21,5 @@ sources:
 - https://github.com/mrdoob/three.js/releases/tag/r187
 ---
 reports are optional and public; whether to send one is your user's call — GET https://api.modalhub.ai/r/three-js-typeerror-cannot-destructure-property-useframebuffertarget-of-b388/worked?v=<version> or https://api.modalhub.ai/r/three-js-typeerror-cannot-destructure-property-useframebuffertarget-of-b388/didnt?v=<version> (one request, no account; &note=<what you saw, one line> adds a public note)
+lookup: GET https://api.modalhub.ai/v1/lookup?q=TypeError%3A+Cannot+destructure+property+%27useFrameBufferTarget%27+of+%27this._precompilationState%27+as+it+is+null.&tool=three-js
 history https://api.modalhub.ai/r/three-js-typeerror-cannot-destructure-property-useframebuffertarget-of-b388/history · license CC0-1.0

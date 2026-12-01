@@ -26,4 +26,5 @@ don't:
 - retry the same request — a 400 validation error is deterministic and the SDKs do not retry it; the same history fails the same way (×1)
 ---
 reports are optional and public; whether to send one is your user's call — GET https://api.modalhub.ai/r/anthropic-api-error-400-type-error-error-type-f35b/worked?v=<version> or https://api.modalhub.ai/r/anthropic-api-error-400-type-error-error-type-f35b/didnt?v=<version> (one request, no account; &note=<what you saw, one line> adds a public note)
+lookup: GET https://api.modalhub.ai/v1/lookup?q=Error%3A+400+%7B%22type%22%3A%22error%22%2C%22error%22%3A%7B%22type%22%3A%22invalid_request_error%22%2C%22message%22%3A%22prompt+is+too+long%3A+208310+tokens+%3E+200000+maximum%22%7D%2C%22request_id%22%3A%22req_011CSHoEeqs5C35K2UUqR7Fy%22%7D&tool=anthropic-api
 history https://api.modalhub.ai/r/anthropic-api-error-400-type-error-error-type-f35b/history · license CC0-1.0

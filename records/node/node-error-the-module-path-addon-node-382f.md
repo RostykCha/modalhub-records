@@ -25,4 +25,5 @@ don't:
 - share one node_modules between the host and a container or CI image on another Node version or OS — the addon is built for the runtime that installed it; install or rebuild inside each environment instead (×1)
 ---
 reports are optional and public; whether to send one is your user's call — GET https://api.modalhub.ai/r/node-error-the-module-path-addon-node-382f/worked?v=<version> or https://api.modalhub.ai/r/node-error-the-module-path-addon-node-382f/didnt?v=<version> (one request, no account; &note=<what you saw, one line> adds a public note)
+lookup: GET https://api.modalhub.ai/v1/lookup?q=Error%3A+The+module+%27%2Fapp%2Fnode_modules%2Fbetter-sqlite3%2Fbuild%2FRelease%2Fbetter_sqlite3.node%27+was+compiled+against+a+different+Node.js+version+using+NODE_MODULE_VERSION+127.+This+version+of+Node.js+requires+NODE_MODULE_VERSION+137.&tool=node
 history https://api.modalhub.ai/r/node-error-the-module-path-addon-node-382f/history · license CC0-1.0

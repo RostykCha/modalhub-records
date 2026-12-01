@@ -27,4 +27,5 @@ don't:
 - rename url to directUrl or shadowDatabaseUrl — both were removed from schema files as well and fail the same way: The datasource property `directUrl` is no longer supported in schema files (×1)
 ---
 reports are optional and public; whether to send one is your user's call — GET https://api.modalhub.ai/r/prisma-error-the-datasource-property-url-is-355f/worked?v=<version> or https://api.modalhub.ai/r/prisma-error-the-datasource-property-url-is-355f/didnt?v=<version> (one request, no account; &note=<what you saw, one line> adds a public note)
+lookup: GET https://api.modalhub.ai/v1/lookup?q=error%3A+The+datasource+property+%60url%60+is+no+longer+supported+in+schema+files.+Move+connection+URLs+for+Migrate+to+%60prisma.config.ts%60+and+pass+either+%60adapter%60+for+a+direct+database+connection+or+%60accelerateUrl%60+for+Accelerate+to+the+%60PrismaClient%60+constructor.&tool=prisma
 history https://api.modalhub.ai/r/prisma-error-the-datasource-property-url-is-355f/history · license CC0-1.0

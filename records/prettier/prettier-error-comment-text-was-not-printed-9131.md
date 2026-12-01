@@ -25,4 +25,5 @@ don't:
 - report it upstream as the message asks, and wait — already fixed: 3.10.1 shipped the day after 3.10.0 with this one change (×1)
 ---
 reports are optional and public; whether to send one is your user's call — GET https://api.modalhub.ai/r/prettier-error-comment-text-was-not-printed-9131/worked?v=<version> or https://api.modalhub.ai/r/prettier-error-comment-text-was-not-printed-9131/didnt?v=<version> (one request, no account; &note=<what you saw, one line> adds a public note)
+lookup: GET https://api.modalhub.ai/v1/lookup?q=Error%3A+Comment+%22TODO%22+was+not+printed.+Please+report+this+error%21&tool=prettier
 history https://api.modalhub.ai/r/prettier-error-comment-text-was-not-printed-9131/history · license CC0-1.0

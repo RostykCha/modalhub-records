@@ -24,4 +24,5 @@ don't:
 - df._append(...), the private method behind the old API — private and unstable: pandas 3.0 dropped it (the helper became _append_internal), so it fails with AttributeError: 'DataFrame' object has no attribute '_append' (×1)
 ---
 reports are optional and public; whether to send one is your user's call — GET https://api.modalhub.ai/r/pandas-attributeerror-dataframe-object-has-no-attribute-8dff/worked?v=<version> or https://api.modalhub.ai/r/pandas-attributeerror-dataframe-object-has-no-attribute-8dff/didnt?v=<version> (one request, no account; &note=<what you saw, one line> adds a public note)
+lookup: GET https://api.modalhub.ai/v1/lookup?q=AttributeError%3A+%27DataFrame%27+object+has+no+attribute+%27append%27&tool=pandas
 history https://api.modalhub.ai/r/pandas-attributeerror-dataframe-object-has-no-attribute-8dff/history · license CC0-1.0

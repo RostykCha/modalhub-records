@@ -23,4 +23,5 @@ don't:
 - pip install distutils — the PyPI project of that name has no installable files; pip stops with 'No matching distribution found for distutils' (×1)
 ---
 reports are optional and public; whether to send one is your user's call — GET https://api.modalhub.ai/r/python-modulenotfounderror-no-module-named-distutils-6e45/worked?v=<version> or https://api.modalhub.ai/r/python-modulenotfounderror-no-module-named-distutils-6e45/didnt?v=<version> (one request, no account; &note=<what you saw, one line> adds a public note)
+lookup: GET https://api.modalhub.ai/v1/lookup?q=ModuleNotFoundError%3A+No+module+named+%27distutils%27&tool=python
 history https://api.modalhub.ai/r/python-modulenotfounderror-no-module-named-distutils-6e45/history · license CC0-1.0

@@ -24,4 +24,5 @@ don't:
 - pin torch<2.6 to get the old default back — torch below 2.6.0 is open to CVE-2025-32434: remote code execution through torch.load even with weights_only=True (×1)
 ---
 reports are optional and public; whether to send one is your user's call — GET https://api.modalhub.ai/r/pytorch-pickle-unpicklingerror-weights-only-load-failed-21ef/worked?v=<version> or https://api.modalhub.ai/r/pytorch-pickle-unpicklingerror-weights-only-load-failed-21ef/didnt?v=<version> (one request, no account; &note=<what you saw, one line> adds a public note)
+lookup: GET https://api.modalhub.ai/v1/lookup?q=_pickle.UnpicklingError%3A+Weights+only+load+failed.+This+file+can+still+be+loaded%2C+to+do+so+you+have+two+options%2C+do+those+steps+only+if+you+trust+the+source+of+the+checkpoint.&tool=pytorch
 history https://api.modalhub.ai/r/pytorch-pickle-unpicklingerror-weights-only-load-failed-21ef/history · license CC0-1.0

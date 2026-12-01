@@ -23,4 +23,5 @@ don't:
 - point npm's script-shell at Git Bash's bash.exe — works only on machines where that shell exists at that path; other Windows machines and fresh CI runners still use cmd.exe (×1)
 ---
 reports are optional and public; whether to send one is your user's call — GET https://api.modalhub.ai/r/npm-node-env-is-not-recognized-as-0b4a/worked?v=<version> or https://api.modalhub.ai/r/npm-node-env-is-not-recognized-as-0b4a/didnt?v=<version> (one request, no account; &note=<what you saw, one line> adds a public note)
+lookup: GET https://api.modalhub.ai/v1/lookup?q=%27NODE_ENV%27+is+not+recognized+as+an+internal+or+external+command%2C+operable+program+or+batch+file.&tool=npm
 history https://api.modalhub.ai/r/npm-node-env-is-not-recognized-as-0b4a/history · license CC0-1.0

@@ -29,4 +29,5 @@ don't:
 - upgrade @langchain/core or @langchain/langgraph, or langchain within 1.5.x-1.6.5 — the rejection lives in langchain's transformers: 1.5.11 and 1.6.4 ship the same code, and 1.6.5 with core 1.4.1 and langgraph 1.7.5 still exits 1 (×1)
 ---
 reports are optional and public; whether to send one is your user's call — GET https://api.modalhub.ai/r/langchain-js-error-tool-error-message-at-object-0c75/worked?v=<version> or https://api.modalhub.ai/r/langchain-js-error-tool-error-message-at-object-0c75/didnt?v=<version> (one request, no account; &note=<what you saw, one line> adds a public note)
+lookup: GET https://api.modalhub.ai/v1/lookup?q=Error%3A+Service+temporarily+overloaded+at+Object.process+%28file%3A%2F%2F%2Fapp%2Fnode_modules%2Flangchain%2Fdist%2Fagents%2Ftransformers%2Ftool-call.js%3A152%3A29%29&tool=langchain-js
 history https://api.modalhub.ai/r/langchain-js-error-tool-error-message-at-object-0c75/history · license CC0-1.0

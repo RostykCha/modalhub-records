@@ -26,4 +26,5 @@ don't:
 - remotePatterns: [{ hostname: '**' }] to allow every host — turns your image optimizer into an open proxy anyone can point at arbitrary URLs; list only the hosts you serve (×1)
 ---
 reports are optional and public; whether to send one is your user's call — GET https://api.modalhub.ai/r/nextjs-error-invalid-src-prop-https-host-62ea/worked?v=<version> or https://api.modalhub.ai/r/nextjs-error-invalid-src-prop-https-host-62ea/didnt?v=<version> (one request, no account; &note=<what you saw, one line> adds a public note)
+lookup: GET https://api.modalhub.ai/v1/lookup?q=Error%3A+Invalid+src+prop+%28https%3A%2F%2Fpicsum.photos%2Fid%2F64%2F100%2F100%29+on+%60next%2Fimage%60%2C+hostname+%22picsum.photos%22+is+not+configured+under+images+in+your+%60next.config.js%60&tool=nextjs
 history https://api.modalhub.ai/r/nextjs-error-invalid-src-prop-https-host-62ea/history · license CC0-1.0

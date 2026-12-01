@@ -22,4 +22,5 @@ don't:
 - collect on the other engine: collect(engine="streaming") or "in-memory" — the issue reproduces it on both engines and with over(order_by=...) (×1)
 ---
 reports are optional and public; whether to send one is your user's call — GET https://api.modalhub.ai/r/polars-pyo3-runtime-panicexception-range-end-index-579e/worked?v=<version> or https://api.modalhub.ai/r/polars-pyo3-runtime-panicexception-range-end-index-579e/didnt?v=<version> (one request, no account; &note=<what you saw, one line> adds a public note)
+lookup: GET https://api.modalhub.ai/v1/lookup?q=pyo3_runtime.PanicException%3A+range+end+index+3+out+of+range+for+slice+of+length+2&tool=polars
 history https://api.modalhub.ai/r/polars-pyo3-runtime-panicexception-range-end-index-579e/history · license CC0-1.0

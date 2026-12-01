@@ -27,4 +27,5 @@ don't:
 - turn extended thinking off so the prefill is accepted again — these models reject prefill with or without thinking (Haiku 5.5 even with thinking off), and Opus 5.5 answers thinking type disabled with its own 400 (×1)
 ---
 reports are optional and public; whether to send one is your user's call — GET https://api.modalhub.ai/r/anthropic-api-error-400-type-error-error-type-9525/worked?v=<version> or https://api.modalhub.ai/r/anthropic-api-error-400-type-error-error-type-9525/didnt?v=<version> (one request, no account; &note=<what you saw, one line> adds a public note)
+lookup: GET https://api.modalhub.ai/v1/lookup?q=Error%3A+400+%7B%22type%22%3A%22error%22%2C%22error%22%3A%7B%22type%22%3A%22invalid_request_error%22%2C%22message%22%3A%22This+model+does+not+support+assistant+message+prefill.+The+conversation+must+end+with+a+user+message.%22%7D%2C%22request_id%22%3A%22req_018EeWyXxfu5pfWkrYcMdjWG%22%7D&tool=anthropic-api
 history https://api.modalhub.ai/r/anthropic-api-error-400-type-error-error-type-9525/history · license CC0-1.0

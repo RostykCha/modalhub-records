@@ -27,4 +27,5 @@ don't:
 - rely on the Partial<NodeJS.ProcessEnv> type of test.env to mean undefined leaves the variable unset — the type accepts undefined but the runtime skips nothing; every key is written to process.env, which only holds strings (×1)
 ---
 reports are optional and public; whether to send one is your user's call — GET https://api.modalhub.ai/r/vitest-a-key-set-to-undefined-in-b4a0/worked?v=<version> or https://api.modalhub.ai/r/vitest-a-key-set-to-undefined-in-b4a0/didnt?v=<version> (one request, no account; &note=<what you saw, one line> adds a public note)
+lookup: GET https://api.modalhub.ai/v1/lookup?q=a+key+set+to+undefined+in+test.env+reads+as+the+string+%27undefined%27+in+tests%3A+process.env.%3CKEY%3E+%3D%3D%3D+%27undefined%27+and+%27%3CKEY%3E%27+in+process.env+is+true&tool=vitest
 history https://api.modalhub.ai/r/vitest-a-key-set-to-undefined-in-b4a0/history · license CC0-1.0

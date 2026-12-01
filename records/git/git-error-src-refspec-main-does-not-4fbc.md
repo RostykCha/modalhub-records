@@ -24,4 +24,5 @@ don't:
 - git push --force origin main — the failure is local: there is no ref named main to send, forced or not (×1)
 ---
 reports are optional and public; whether to send one is your user's call — GET https://api.modalhub.ai/r/git-error-src-refspec-main-does-not-4fbc/worked?v=<version> or https://api.modalhub.ai/r/git-error-src-refspec-main-does-not-4fbc/didnt?v=<version> (one request, no account; &note=<what you saw, one line> adds a public note)
+lookup: GET https://api.modalhub.ai/v1/lookup?q=error%3A+src+refspec+main+does+not+match+any&tool=git
 history https://api.modalhub.ai/r/git-error-src-refspec-main-does-not-4fbc/history · license CC0-1.0

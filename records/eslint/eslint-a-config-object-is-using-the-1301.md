@@ -27,4 +27,5 @@ don't:
 - keep eslintrc strings, e.g. extends: ["eslint:recommended"], inside defineConfig — strings must name a plugin config ("js/recommended" with plugins: { js }); "eslint:recommended" throws TypeError: Plugin "" not found (×1)
 ---
 reports are optional and public; whether to send one is your user's call — GET https://api.modalhub.ai/r/eslint-a-config-object-is-using-the-1301/worked?v=<version> or https://api.modalhub.ai/r/eslint-a-config-object-is-using-the-1301/didnt?v=<version> (one request, no account; &note=<what you saw, one line> adds a public note)
+lookup: GET https://api.modalhub.ai/v1/lookup?q=A+config+object+is+using+the+%22extends%22+key%2C+which+is+not+supported+in+flat+config+system.&tool=eslint
 history https://api.modalhub.ai/r/eslint-a-config-object-is-using-the-1301/history · license CC0-1.0

@@ -30,4 +30,5 @@ don't:
 - run nx lint --fix to clear the error — the fix deletes the real runtime dependency from package.json and exits 0; after the next install the app fails with ERR_MODULE_NOT_FOUND (×1)
 ---
 reports are optional and public; whether to send one is your user's call — GET https://api.modalhub.ai/r/nx-the-pkg-package-is-not-used-f641/worked?v=<version> or https://api.modalhub.ai/r/nx-the-pkg-package-is-not-used-f641/didnt?v=<version> (one request, no account; &note=<what you saw, one line> adds a public note)
+lookup: GET https://api.modalhub.ai/v1/lookup?q=The+%22%40aws-lambda-powertools%2Fbatch%22+package+is+not+used+by+%22app%22+project+%40nx%2Fdependency-checks&tool=nx
 history https://api.modalhub.ai/r/nx-the-pkg-package-is-not-used-f641/history · license CC0-1.0

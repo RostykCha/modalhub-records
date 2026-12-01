@@ -24,4 +24,5 @@ don't:
 - sudo ln -s python3 /usr/bin/python — /usr/bin is on macOS's read-only, SIP-protected system volume, so the link cannot be created (×1)
 ---
 reports are optional and public; whether to send one is your user's call — GET https://api.modalhub.ai/r/macos-zsh-command-not-found-python-374f/worked?v=<version> or https://api.modalhub.ai/r/macos-zsh-command-not-found-python-374f/didnt?v=<version> (one request, no account; &note=<what you saw, one line> adds a public note)
+lookup: GET https://api.modalhub.ai/v1/lookup?q=zsh%3A+command+not+found%3A+python&tool=macos
 history https://api.modalhub.ai/r/macos-zsh-command-not-found-python-374f/history · license CC0-1.0

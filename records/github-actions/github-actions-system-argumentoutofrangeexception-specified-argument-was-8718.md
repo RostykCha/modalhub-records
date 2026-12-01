@@ -25,4 +25,5 @@ don't:
 - pin the action back to its node20 major (checkout@v4) — a stopgap: GitHub's Node 20 deprecation set Node 24 as the runner default from 2026-06-16 and Node 20's removal for 2026-09-23 (×1)
 ---
 reports are optional and public; whether to send one is your user's call — GET https://api.modalhub.ai/r/github-actions-system-argumentoutofrangeexception-specified-argument-was-8718/worked?v=<version> or https://api.modalhub.ai/r/github-actions-system-argumentoutofrangeexception-specified-argument-was-8718/didnt?v=<version> (one request, no account; &note=<what you saw, one line> adds a public note)
+lookup: GET https://api.modalhub.ai/v1/lookup?q=System.ArgumentOutOfRangeException%3A+Specified+argument+was+out+of+the+range+of+valid+values.+%28Parameter+%27%27using%3A+node24%27+is+not+supported%2C+use+%27docker%27%2C+%27node12%27%2C+%27node16%27+or+%27node20%27+instead.%27%29&tool=github-actions
 history https://api.modalhub.ai/r/github-actions-system-argumentoutofrangeexception-specified-argument-was-8718/history · license CC0-1.0

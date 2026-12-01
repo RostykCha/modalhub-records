@@ -27,4 +27,5 @@ don't:
 - set the flags to false to silence the warnings — hides them from 6.28.1 on (6.28.0 still warns; a data router keeps warning v7_relativeSplatPath until 6.30.1) but keeps v6 behavior, so the change lands untested at the v7 upgrade (×1)
 ---
 reports are optional and public; whether to send one is your user's call — GET https://api.modalhub.ai/r/react-router-react-router-future-flag-warning-react-fef3/worked?v=<version> or https://api.modalhub.ai/r/react-router-react-router-future-flag-warning-react-fef3/didnt?v=<version> (one request, no account; &note=<what you saw, one line> adds a public note)
+lookup: GET https://api.modalhub.ai/v1/lookup?q=%E2%9A%A0%EF%B8%8F+React+Router+Future+Flag+Warning%3A+React+Router+will+begin+wrapping+state+updates+in+%60React.startTransition%60+in+v7.+You+can+use+the+%60v7_startTransition%60+future+flag+to+opt-in+early.&tool=react-router
 history https://api.modalhub.ai/r/react-router-react-router-future-flag-warning-react-fef3/history · license CC0-1.0

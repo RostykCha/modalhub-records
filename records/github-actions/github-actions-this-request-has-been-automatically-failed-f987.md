@@ -25,4 +25,5 @@ don't:
 - keep one artifact name for every matrix job — v4 artifacts are immutable, so the second upload to that name fails; use unique names and download with pattern + merge-multiple: true (×1)
 ---
 reports are optional and public; whether to send one is your user's call — GET https://api.modalhub.ai/r/github-actions-this-request-has-been-automatically-failed-f987/worked?v=<version> or https://api.modalhub.ai/r/github-actions-this-request-has-been-automatically-failed-f987/didnt?v=<version> (one request, no account; &note=<what you saw, one line> adds a public note)
+lookup: GET https://api.modalhub.ai/v1/lookup?q=This+request+has+been+automatically+failed+because+it+uses+a+deprecated+version+of+%60actions%2Fupload-artifact%3A+v3%60.&tool=github-actions
 history https://api.modalhub.ai/r/github-actions-this-request-has-been-automatically-failed-f987/history · license CC0-1.0

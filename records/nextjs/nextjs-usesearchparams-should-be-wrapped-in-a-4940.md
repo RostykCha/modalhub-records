@@ -27,4 +27,5 @@ don't:
 - export const dynamic = 'force-dynamic' in the 'use client' page — segment config in a Client Component page has no effect; set it, or await connection(), in a Server Component page or layout (×1)
 ---
 reports are optional and public; whether to send one is your user's call — GET https://api.modalhub.ai/r/nextjs-usesearchparams-should-be-wrapped-in-a-4940/worked?v=<version> or https://api.modalhub.ai/r/nextjs-usesearchparams-should-be-wrapped-in-a-4940/didnt?v=<version> (one request, no account; &note=<what you saw, one line> adds a public note)
+lookup: GET https://api.modalhub.ai/v1/lookup?q=useSearchParams%28%29+should+be+wrapped+in+a+suspense+boundary+at+page+%22%2F404%22.&tool=nextjs
 history https://api.modalhub.ai/r/nextjs-usesearchparams-should-be-wrapped-in-a-4940/history · license CC0-1.0

@@ -28,4 +28,5 @@ don't:
 - upgrade to 22.2.1 or a 22.3.0-next prerelease — setParseErrorSource is unchanged in 22.0.0 to 22.2.5 and 22.3.0-next.0 to next.4; the first fixed releases are 22.2.6 and 22.3.0-rc.0 (×1)
 ---
 reports are optional and public; whether to send one is your user's call — GET https://api.modalhub.ai/r/angular-formvaluecontrol-with-transformedvalue-under-formcontrol-or-3472/worked?v=<version> or https://api.modalhub.ai/r/angular-formvaluecontrol-with-transformedvalue-under-formcontrol-or-3472/didnt?v=<version> (one request, no account; &note=<what you saw, one line> adds a public note)
+lookup: GET https://api.modalhub.ai/v1/lookup?q=FormValueControl+with+transformedValue+under+%5BformControl%5D+or+%5B%28ngModel%29%5D%3A+control.errors+has+the+parse+error+but+the+control%27s+errors%28%29+input+stays+%5B%5D+until+an+unrelated+change+detection&tool=angular
 history https://api.modalhub.ai/r/angular-formvaluecontrol-with-transformedvalue-under-formcontrol-or-3472/history · license CC0-1.0

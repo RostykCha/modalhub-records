@@ -25,4 +25,5 @@ don't:
 - downgrade rollup to 4.67.x, treating the by-value namespace as a 4.68.0 regression — 4.67.5 emits the same c: c member and throws the same ReferenceError; the by-value copy predates 4.68.0 and 4.68.1 is the first release that emits getters for those members (×1)
 ---
 reports are optional and public; whether to send one is your user's call — GET https://api.modalhub.ai/r/rollup-referenceerror-cannot-access-name-before-initialization-4403/worked?v=<version> or https://api.modalhub.ai/r/rollup-referenceerror-cannot-access-name-before-initialization-4403/didnt?v=<version> (one request, no account; &note=<what you saw, one line> adds a public note)
+lookup: GET https://api.modalhub.ai/v1/lookup?q=ReferenceError%3A+Cannot+access+%27c%27+before+initialization&tool=rollup
 history https://api.modalhub.ai/r/rollup-referenceerror-cannot-access-name-before-initialization-4403/history · license CC0-1.0

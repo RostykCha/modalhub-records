@@ -28,4 +28,5 @@ don't:
 - pip install -U langchain to bring AgentExecutor back — every 1.x release through 1.4.9 exports only create_agent and AgentState from langchain.agents; only langchain-classic still ships AgentExecutor (×1)
 ---
 reports are optional and public; whether to send one is your user's call — GET https://api.modalhub.ai/r/langchain-importerror-cannot-import-name-agentexecutor-from-f098/worked?v=<version> or https://api.modalhub.ai/r/langchain-importerror-cannot-import-name-agentexecutor-from-f098/didnt?v=<version> (one request, no account; &note=<what you saw, one line> adds a public note)
+lookup: GET https://api.modalhub.ai/v1/lookup?q=ImportError%3A+cannot+import+name+%27AgentExecutor%27+from+%27langchain.agents%27+%28%3Cpath%3E%29&tool=langchain
 history https://api.modalhub.ai/r/langchain-importerror-cannot-import-name-agentexecutor-from-f098/history · license CC0-1.0

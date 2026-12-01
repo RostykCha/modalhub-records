@@ -21,4 +21,5 @@ sources:
 - https://github.com/pandas-dev/pandas/releases/tag/v3.1.1
 ---
 reports are optional and public; whether to send one is your user's call — GET https://api.modalhub.ai/r/pandas-attributeerror-nonetype-object-has-no-attribute-d98f/worked?v=<version> or https://api.modalhub.ai/r/pandas-attributeerror-nonetype-object-has-no-attribute-d98f/didnt?v=<version> (one request, no account; &note=<what you saw, one line> adds a public note)
+lookup: GET https://api.modalhub.ai/v1/lookup?q=AttributeError%3A+%27NoneType%27+object+has+no+attribute+%27total_seconds%27&tool=pandas
 history https://api.modalhub.ai/r/pandas-attributeerror-nonetype-object-has-no-attribute-d98f/history · license CC0-1.0

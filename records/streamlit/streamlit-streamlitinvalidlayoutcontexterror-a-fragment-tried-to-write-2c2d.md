@@ -27,4 +27,5 @@ don't:
 - outside.empty() in the main script, as the error text suggests — slots are keyed per fragment: a main-script write reserves nothing, so the fragment-only rerun still raises (×1)
 ---
 reports are optional and public; whether to send one is your user's call — GET https://api.modalhub.ai/r/streamlit-streamlitinvalidlayoutcontexterror-a-fragment-tried-to-write-2c2d/worked?v=<version> or https://api.modalhub.ai/r/streamlit-streamlitinvalidlayoutcontexterror-a-fragment-tried-to-write-2c2d/didnt?v=<version> (one request, no account; &note=<what you saw, one line> adds a public note)
+lookup: GET https://api.modalhub.ai/v1/lookup?q=StreamlitInvalidLayoutContextError%3A+A+fragment+tried+to+write+to+a+container+created+outside+the+fragment%2C+but+that+container+was+not+written+to+during+the+initial+run%2C+so+Streamlit+could+not+reserve+a+stable+position+for+it.&tool=streamlit
 history https://api.modalhub.ai/r/streamlit-streamlitinvalidlayoutcontexterror-a-fragment-tried-to-write-2c2d/history · license CC0-1.0

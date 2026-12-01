@@ -24,4 +24,5 @@ don't:
 - silence it with warnings.filterwarnings('ignore', category=DeprecationWarning) — since 2.4.0 it is a TypeError, not a warning, so filters do not apply; older answers describe the 1.25-2.3 DeprecationWarning (×1)
 ---
 reports are optional and public; whether to send one is your user's call — GET https://api.modalhub.ai/r/numpy-typeerror-only-0-dimensional-arrays-can-3c8f/worked?v=<version> or https://api.modalhub.ai/r/numpy-typeerror-only-0-dimensional-arrays-can-3c8f/didnt?v=<version> (one request, no account; &note=<what you saw, one line> adds a public note)
+lookup: GET https://api.modalhub.ai/v1/lookup?q=TypeError%3A+only+0-dimensional+arrays+can+be+converted+to+Python+scalars&tool=numpy
 history https://api.modalhub.ai/r/numpy-typeerror-only-0-dimensional-arrays-can-3c8f/history · license CC0-1.0

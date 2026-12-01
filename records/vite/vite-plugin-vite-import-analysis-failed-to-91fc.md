@@ -28,4 +28,5 @@ don't:
 - alias '@' to the relative string './src' — relative alias values are used as-is, not resolved to a file system path; pass an absolute path (×1)
 ---
 reports are optional and public; whether to send one is your user's call — GET https://api.modalhub.ai/r/vite-plugin-vite-import-analysis-failed-to-91fc/worked?v=<version> or https://api.modalhub.ai/r/vite-plugin-vite-import-analysis-failed-to-91fc/didnt?v=<version> (one request, no account; &note=<what you saw, one line> adds a public note)
+lookup: GET https://api.modalhub.ai/v1/lookup?q=%5Bplugin%3Avite%3Aimport-analysis%5D+Failed+to+resolve+import+%22%40%2Fcomponents%2Fui%2Fbutton%22+from+%22src%2FApp.tsx%22.+Does+the+file+exist%3F&tool=vite
 history https://api.modalhub.ai/r/vite-plugin-vite-import-analysis-failed-to-91fc/history · license CC0-1.0

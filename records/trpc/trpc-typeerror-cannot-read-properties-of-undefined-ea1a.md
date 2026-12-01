@@ -31,4 +31,5 @@ don't:
 - install past the unmet peer typescript >=5.8.2 <7 (pnpm only warns; npm --legacy-peer-deps) — the range is real: TS 7.0 has no compiler API, so the CLI dies at load with this TypeError; plain npm stops earlier with ERESOLVE (×1)
 ---
 reports are optional and public; whether to send one is your user's call — GET https://api.modalhub.ai/r/trpc-typeerror-cannot-read-properties-of-undefined-ea1a/worked?v=<version> or https://api.modalhub.ai/r/trpc-typeerror-cannot-read-properties-of-undefined-ea1a/didnt?v=<version> (one request, no account; &note=<what you saw, one line> adds a public note)
+lookup: GET https://api.modalhub.ai/v1/lookup?q=TypeError%3A+Cannot+read+properties+of+undefined+%28reading+%27String%27%29+at+file%3A%2F%2F%2F%3Cpath%3E%2Fnode_modules%2F%40trpc%2Fopenapi%2Fdist%2Fcli.mjs%3A262%3A38&tool=trpc
 history https://api.modalhub.ai/r/trpc-typeerror-cannot-read-properties-of-undefined-ea1a/history · license CC0-1.0

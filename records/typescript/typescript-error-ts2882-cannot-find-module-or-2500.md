@@ -28,4 +28,5 @@ don't:
 - set noUncheckedSideEffectImports: false in tsconfig — turns the check off for every side-effect import, so typo'd paths and missing packages pass silently again; the wildcard declaration covers only CSS (×1)
 ---
 reports are optional and public; whether to send one is your user's call — GET https://api.modalhub.ai/r/typescript-error-ts2882-cannot-find-module-or-2500/worked?v=<version> or https://api.modalhub.ai/r/typescript-error-ts2882-cannot-find-module-or-2500/didnt?v=<version> (one request, no account; &note=<what you saw, one line> adds a public note)
+lookup: GET https://api.modalhub.ai/v1/lookup?q=error+TS2882%3A+Cannot+find+module+or+type+declarations+for+side-effect+import+of+%27.%2Fglobals.css%27.&tool=typescript
 history https://api.modalhub.ai/r/typescript-error-ts2882-cannot-find-module-or-2500/history · license CC0-1.0

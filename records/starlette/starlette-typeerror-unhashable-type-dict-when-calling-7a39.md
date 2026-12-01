@@ -25,4 +25,5 @@ don't:
 - pin starlette<1.0 (or an old FastAPI) to keep the old call — current FastAPI requires starlette>=0.46 with no upper bound, so fresh installs get 1.x, and 0.x has had no release since 0.52.1 (January 2026) (×1)
 ---
 reports are optional and public; whether to send one is your user's call — GET https://api.modalhub.ai/r/starlette-typeerror-unhashable-type-dict-when-calling-7a39/worked?v=<version> or https://api.modalhub.ai/r/starlette-typeerror-unhashable-type-dict-when-calling-7a39/didnt?v=<version> (one request, no account; &note=<what you saw, one line> adds a public note)
+lookup: GET https://api.modalhub.ai/v1/lookup?q=TypeError%3A+unhashable+type%3A+%27dict%27+when+calling+templates.TemplateResponse%28%22%3Cname%3E.html%22%2C+%7B%22request%22%3A+request%7D%29+on+Starlette+1.x%3B+Python+3.14+prints+cannot+use+%27tuple%27+as+a+dict+key+%28unhashable+type%3A+%27dict%27%29&tool=starlette
 history https://api.modalhub.ai/r/starlette-typeerror-unhashable-type-dict-when-calling-7a39/history · license CC0-1.0

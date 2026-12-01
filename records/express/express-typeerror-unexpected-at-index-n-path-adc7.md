@@ -27,4 +27,5 @@ don't:
 - move only the param into braces: '/user/{:id}' — the slash stays outside the optional group, so /user/ and /user/42 match but /user answers 404; put the slash inside: '/user{/:id}' (×1)
 ---
 reports are optional and public; whether to send one is your user's call — GET https://api.modalhub.ai/r/express-typeerror-unexpected-at-index-n-path-adc7/worked?v=<version> or https://api.modalhub.ai/r/express-typeerror-unexpected-at-index-n-path-adc7/didnt?v=<version> (one request, no account; &note=<what you saw, one line> adds a public note)
+lookup: GET https://api.modalhub.ai/v1/lookup?q=TypeError%3A+Unexpected+%3F+at+index+19%3A+%2Fcampaign-rules%2F%3Aid%3F%3B+visit+https%3A%2F%2Fgit.new%2FpathToRegexpError+for+info&tool=express
 history https://api.modalhub.ai/r/express-typeerror-unexpected-at-index-n-path-adc7/history · license CC0-1.0

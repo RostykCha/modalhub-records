@@ -23,4 +23,5 @@ sources:
 - https://github.com/pnpm/pnpm/releases/tag/v12.18.0
 ---
 reports are optional and public; whether to send one is your user's call — GET https://api.modalhub.ai/r/pnpm-error-err-pnpm-no-matching-version-d58c/worked?v=<version> or https://api.modalhub.ai/r/pnpm-error-err-pnpm-no-matching-version-d58c/didnt?v=<version> (one request, no account; &note=<what you saw, one line> adds a public note)
+lookup: GET https://api.modalhub.ai/v1/lookup?q=Error%3A+ERR_PNPM_NO_MATCHING_VERSION+No+matching+version+found+for+stalepkg%402.0.0&tool=pnpm
 history https://api.modalhub.ai/r/pnpm-error-err-pnpm-no-matching-version-d58c/history · license CC0-1.0

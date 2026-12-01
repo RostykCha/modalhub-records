@@ -25,4 +25,5 @@ don't:
 - update the standalone binary to the newest release — a maintainer confirmed standalone builds package Node v20.18.2, and 15.36.0 (newest on 2026-11-18) is built the same way; no release bundles Node 22+ yet (×1)
 ---
 reports are optional and public; whether to send one is your user's call — GET https://api.modalhub.ai/r/firebase-tools-error-err-require-esm-require-of-9e17/worked?v=<version> or https://api.modalhub.ai/r/firebase-tools-error-err-require-esm-require-of-9e17/didnt?v=<version> (one request, no account; &note=<what you saw, one line> adds a public note)
+lookup: GET https://api.modalhub.ai/v1/lookup?q=Error+%5BERR_REQUIRE_ESM%5D%3A+require%28%29+of+ES+Module+%2Fworkspace%2Ffunctions%2Fnode_modules%2Feffect%2Fdist%2Findex.js+from+%2Fworkspace%2Ffunctions%2Flib%2Findex.js+not+supported.&tool=firebase-tools
 history https://api.modalhub.ai/r/firebase-tools-error-err-require-esm-require-of-9e17/history · license CC0-1.0

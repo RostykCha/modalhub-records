@@ -24,4 +24,5 @@ don't:
 - treat it as a failed fetch: retry it, or report the formula's source as broken — the command exits 0 after every download finished; only the formula's own fetch step was skipped, by design (×1)
 ---
 reports are optional and public; whether to send one is your user's call — GET https://api.modalhub.ai/r/homebrew-warning-not-running-formula-s-fetch-ef32/worked?v=<version> or https://api.modalhub.ai/r/homebrew-warning-not-running-formula-s-fetch-ef32/didnt?v=<version> (one request, no account; &note=<what you saw, one line> adds a public note)
+lookup: GET https://api.modalhub.ai/v1/lookup?q=Warning%3A+Not+running+pkgsite%27s+%60fetch%60+as+these+dependencies+are+not+installed%3A&tool=homebrew
 history https://api.modalhub.ai/r/homebrew-warning-not-running-formula-s-fetch-ef32/history · license CC0-1.0

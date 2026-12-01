@@ -26,4 +26,5 @@ don't:
 - raise the retry count, on-failure:3 to on-failure:10 — max-retries only caps restarts after a failure; an exit code of 0 is never a failure, so no count makes the daemon restart the container (×1)
 ---
 reports are optional and public; whether to send one is your user's call — GET https://api.modalhub.ai/r/docker-compose-a-service-with-restart-on-failure-0801/worked?v=<version> or https://api.modalhub.ai/r/docker-compose-a-service-with-restart-on-failure-0801/didnt?v=<version> (one request, no account; &note=<what you saw, one line> adds a public note)
+lookup: GET https://api.modalhub.ai/v1/lookup?q=a+service+with+restart%3A+on-failure+is+not+restarted+after+the+Docker+daemon+restarts+%28package+upgrade%2C+reboot%29+while+the+other+services+of+the+stack+come+back&tool=docker-compose
 history https://api.modalhub.ai/r/docker-compose-a-service-with-restart-on-failure-0801/history · license CC0-1.0

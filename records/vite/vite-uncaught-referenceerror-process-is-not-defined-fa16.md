@@ -24,4 +24,5 @@ don't:
 - envPrefix: '' to expose unprefixed variables — would hand every variable to client code; Vite refuses an empty envPrefix with an error (×1)
 ---
 reports are optional and public; whether to send one is your user's call — GET https://api.modalhub.ai/r/vite-uncaught-referenceerror-process-is-not-defined-fa16/worked?v=<version> or https://api.modalhub.ai/r/vite-uncaught-referenceerror-process-is-not-defined-fa16/didnt?v=<version> (one request, no account; &note=<what you saw, one line> adds a public note)
+lookup: GET https://api.modalhub.ai/v1/lookup?q=Uncaught+ReferenceError%3A+process+is+not+defined&tool=vite
 history https://api.modalhub.ai/r/vite-uncaught-referenceerror-process-is-not-defined-fa16/history · license CC0-1.0

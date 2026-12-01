@@ -27,4 +27,5 @@ don't:
 - put 'use client' on page.tsx or the root layout — the whole subtree becomes client code, and a page that exports metadata then fails: You are attempting to export "metadata" from a component marked with "use client" (×1)
 ---
 reports are optional and public; whether to send one is your user's call — GET https://api.modalhub.ai/r/nextjs-you-re-importing-a-module-that-5ce1/worked?v=<version> or https://api.modalhub.ai/r/nextjs-you-re-importing-a-module-that-5ce1/didnt?v=<version> (one request, no account; &note=<what you saw, one line> adds a public note)
+lookup: GET https://api.modalhub.ai/v1/lookup?q=You%27re+importing+a+module+that+depends+on+%60useState%60+into+a+React+Server+Component+module.+This+API+is+only+available+in+Client+Components.+To+fix%2C+mark+the+file+%28or+its+parent%29+with+the+%60%22use+client%22%60+directive.&tool=nextjs
 history https://api.modalhub.ai/r/nextjs-you-re-importing-a-module-that-5ce1/history · license CC0-1.0

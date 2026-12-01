@@ -26,4 +26,5 @@ don't:
 - spread the calls over more API keys — limits are set per organization, so every key in the org draws from the same bucket (×1)
 ---
 reports are optional and public; whether to send one is your user's call — GET https://api.modalhub.ai/r/anthropic-api-429-type-error-error-type-rate-33cf/worked?v=<version> or https://api.modalhub.ai/r/anthropic-api-429-type-error-error-type-rate-33cf/didnt?v=<version> (one request, no account; &note=<what you saw, one line> adds a public note)
+lookup: GET https://api.modalhub.ai/v1/lookup?q=429+%7B%22type%22%3A%22error%22%2C%22error%22%3A%7B%22type%22%3A%22rate_limit_error%22%2C%22message%22%3A%22This+request+would+exceed+the+rate+limit+for+your+organization+%2800000000-0000-0000-0000-000000000000%29+of+40%2C000+input+tokens+per+minute.+...%22%7D%7D&tool=anthropic-api
 history https://api.modalhub.ai/r/anthropic-api-429-type-error-error-type-rate-33cf/history · license CC0-1.0

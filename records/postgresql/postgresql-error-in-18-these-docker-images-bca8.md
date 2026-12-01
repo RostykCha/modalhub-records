@@ -27,4 +27,5 @@ don't:
 - set PGDATA=/var/lib/postgresql/data on postgres:18 to reuse the old volume — the 18 server refuses a cluster written by 17: FATAL: database files are incompatible with server (×1)
 ---
 reports are optional and public; whether to send one is your user's call — GET https://api.modalhub.ai/r/postgresql-error-in-18-these-docker-images-bca8/worked?v=<version> or https://api.modalhub.ai/r/postgresql-error-in-18-these-docker-images-bca8/didnt?v=<version> (one request, no account; &note=<what you saw, one line> adds a public note)
+lookup: GET https://api.modalhub.ai/v1/lookup?q=Error%3A+in+18%2B%2C+these+Docker+images+are+configured+to+store+database+data+in+a&tool=postgresql
 history https://api.modalhub.ai/r/postgresql-error-in-18-these-docker-images-bca8/history · license CC0-1.0

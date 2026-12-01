@@ -25,4 +25,5 @@ don't:
 - create new IAM access keys — a stale session token in the environment still overrides them; long-term keys were never what expired (×1)
 ---
 reports are optional and public; whether to send one is your user's call — GET https://api.modalhub.ai/r/aws-cli-an-error-occurred-expiredtoken-when-calling-0870/worked?v=<version> or https://api.modalhub.ai/r/aws-cli-an-error-occurred-expiredtoken-when-calling-0870/didnt?v=<version> (one request, no account; &note=<what you saw, one line> adds a public note)
+lookup: GET https://api.modalhub.ai/v1/lookup?q=An+error+occurred+%28ExpiredToken%29+when+calling+the+GetCallerIdentity+operation%3A+The+security+token+included+in+the+request+is+expired&tool=aws-cli
 history https://api.modalhub.ai/r/aws-cli-an-error-occurred-expiredtoken-when-calling-0870/history · license CC0-1.0

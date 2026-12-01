@@ -25,4 +25,5 @@ don't:
 - set maxBufferSize to a little above the largest packet you send — on 12.4.x the check runs against the whole unparsed read buffer (length header plus every frame of that read), so a burst still trips it and the frames before the overflow are dropped too (×1)
 ---
 reports are optional and public; whether to send one is your user's call — GET https://api.modalhub.ai/r/nestjs-the-packet-length-n-exceeds-the-22b6/worked?v=<version> or https://api.modalhub.ai/r/nestjs-the-packet-length-n-exceeds-the-22b6/didnt?v=<version> (one request, no account; &note=<what you saw, one line> adds a public note)
+lookup: GET https://api.modalhub.ai/v1/lookup?q=The+packet+length+%2840770%29+exceeds+the+maximum+allowed+length&tool=nestjs
 history https://api.modalhub.ai/r/nestjs-the-packet-length-n-exceeds-the-22b6/history · license CC0-1.0

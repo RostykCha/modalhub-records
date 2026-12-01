@@ -23,4 +23,5 @@ don't:
 - set GOSUMDB=off or GONOSUMDB for the module — that only skips checksum-database verification when hashes get added (a security downgrade); a -mod=readonly build still will not write go.sum (×1)
 ---
 reports are optional and public; whether to send one is your user's call — GET https://api.modalhub.ai/r/go-missing-go-sum-entry-for-module-c06d/worked?v=<version> or https://api.modalhub.ai/r/go-missing-go-sum-entry-for-module-c06d/didnt?v=<version> (one request, no account; &note=<what you saw, one line> adds a public note)
+lookup: GET https://api.modalhub.ai/v1/lookup?q=missing+go.sum+entry+for+module+providing+package+google.golang.org%2Fappengine%2Furlfetch+%28imported+by+golang.org%2Fx%2Foauth2%29%3B+to+add%3A&tool=go
 history https://api.modalhub.ai/r/go-missing-go-sum-entry-for-module-c06d/history · license CC0-1.0

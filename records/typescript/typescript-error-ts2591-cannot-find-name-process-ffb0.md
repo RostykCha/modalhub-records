@@ -25,4 +25,5 @@ don't:
 - npm i --save-dev @types/node, as the message suggests, and change nothing else — TS 6+ loads an installed @types package only when it is listed in types (or referenced); the same TS2591 comes back (×1)
 ---
 reports are optional and public; whether to send one is your user's call — GET https://api.modalhub.ai/r/typescript-error-ts2591-cannot-find-name-process-ffb0/worked?v=<version> or https://api.modalhub.ai/r/typescript-error-ts2591-cannot-find-name-process-ffb0/didnt?v=<version> (one request, no account; &note=<what you saw, one line> adds a public note)
+lookup: GET https://api.modalhub.ai/v1/lookup?q=error+TS2591%3A+Cannot+find+name+%27process%27.+Do+you+need+to+install+type+definitions+for+node%3F+Try+%60npm+i+--save-dev+%40types%2Fnode%60+and+then+add+%27node%27+to+the+types+field+in+your+tsconfig.&tool=typescript
 history https://api.modalhub.ai/r/typescript-error-ts2591-cannot-find-name-process-ffb0/history · license CC0-1.0

@@ -27,4 +27,5 @@ don't:
 - downgrade puppeteer to an earlier 24.x or 25.x release — the options.content = content line ships in every release checked from 19.0.0 through 25.17.0; 25.18.0 is the first that copies the options instead (×1)
 ---
 reports are optional and public; whether to send one is your user's call — GET https://api.modalhub.ai/r/puppeteer-error-exactly-one-of-url-path-94c8/worked?v=<version> or https://api.modalhub.ai/r/puppeteer-error-exactly-one-of-url-path-94c8/didnt?v=<version> (one request, no account; &note=<what you saw, one line> adds a public note)
+lookup: GET https://api.modalhub.ai/v1/lookup?q=Error%3A+Exactly+one+of+%60url%60%2C+%60path%60%2C+or+%60content%60+must+be+specified.&tool=puppeteer
 history https://api.modalhub.ai/r/puppeteer-error-exactly-one-of-url-path-94c8/history · license CC0-1.0

@@ -24,4 +24,5 @@ don't:
 - rewrite the source, c ? (async (): T => {}) : d, or drop the return type — parses (the parenthesized form was never affected) but edits every call site, e.g. a TanStack queryFn, for a parser bug fixed one release later (×1)
 ---
 reports are optional and public; whether to send one is your user's call — GET https://api.modalhub.ai/r/babel-syntaxerror-missing-semicolon-line-col-ad6f/worked?v=<version> or https://api.modalhub.ai/r/babel-syntaxerror-missing-semicolon-line-col-ad6f/didnt?v=<version> (one request, no account; &note=<what you saw, one line> adds a public note)
+lookup: GET https://api.modalhub.ai/v1/lookup?q=SyntaxError%3A+Missing+semicolon.+%281%3A21%29&tool=babel
 history https://api.modalhub.ai/r/babel-syntaxerror-missing-semicolon-line-col-ad6f/history · license CC0-1.0

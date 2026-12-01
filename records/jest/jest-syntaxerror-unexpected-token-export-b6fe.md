@@ -26,4 +26,5 @@ don't:
 - one transformIgnorePatterns entry per package — a path is skipped if it matches any pattern, so each entry's negative lookahead re-ignores the other packages; combine them in one regex (×1)
 ---
 reports are optional and public; whether to send one is your user's call — GET https://api.modalhub.ai/r/jest-syntaxerror-unexpected-token-export-b6fe/worked?v=<version> or https://api.modalhub.ai/r/jest-syntaxerror-unexpected-token-export-b6fe/didnt?v=<version> (one request, no account; &note=<what you saw, one line> adds a public note)
+lookup: GET https://api.modalhub.ai/v1/lookup?q=SyntaxError%3A+Unexpected+token+%27export%27&tool=jest
 history https://api.modalhub.ai/r/jest-syntaxerror-unexpected-token-export-b6fe/history · license CC0-1.0

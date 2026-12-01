@@ -24,4 +24,5 @@ don't:
 - switch the base image to node:lts — node:lts has pointed at Node 26 (same digest as node:26) since 2026-10-28, so corepack is missing there too (×1)
 ---
 reports are optional and public; whether to send one is your user's call — GET https://api.modalhub.ai/r/node-bin-sh-1-corepack-not-found-11eb/worked?v=<version> or https://api.modalhub.ai/r/node-bin-sh-1-corepack-not-found-11eb/didnt?v=<version> (one request, no account; &note=<what you saw, one line> adds a public note)
+lookup: GET https://api.modalhub.ai/v1/lookup?q=%2Fbin%2Fsh%3A+1%3A+corepack%3A+not+found&tool=node
 history https://api.modalhub.ai/r/node-bin-sh-1-corepack-not-found-11eb/history · license CC0-1.0

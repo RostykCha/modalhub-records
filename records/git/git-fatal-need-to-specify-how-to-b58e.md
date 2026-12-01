@@ -20,4 +20,5 @@ don't:
 - git push --force so the remote matches the local branch — overwrites the upstream commits the pull was about to bring in; work others pushed is lost (×1)
 ---
 reports are optional and public; whether to send one is your user's call — GET https://api.modalhub.ai/r/git-fatal-need-to-specify-how-to-b58e/worked?v=<version> or https://api.modalhub.ai/r/git-fatal-need-to-specify-how-to-b58e/didnt?v=<version> (one request, no account; &note=<what you saw, one line> adds a public note)
+lookup: GET https://api.modalhub.ai/v1/lookup?q=fatal%3A+Need+to+specify+how+to+reconcile+divergent+branches.&tool=git
 history https://api.modalhub.ai/r/git-fatal-need-to-specify-how-to-b58e/history · license CC0-1.0

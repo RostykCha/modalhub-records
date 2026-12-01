@@ -29,4 +29,5 @@ don't:
 - pin upload-artifact back to @v3, where jobs could add files to one shared artifact — v3 was retired on github.com on 2025-01-30; any workflow that still uses it fails (×1)
 ---
 reports are optional and public; whether to send one is your user's call — GET https://api.modalhub.ai/r/github-actions-failed-to-createartifact-received-non-retryable-771c/worked?v=<version> or https://api.modalhub.ai/r/github-actions-failed-to-createartifact-received-non-retryable-771c/didnt?v=<version> (one request, no account; &note=<what you saw, one line> adds a public note)
+lookup: GET https://api.modalhub.ai/v1/lookup?q=Failed+to+CreateArtifact%3A+Received+non-retryable+error%3A+Failed+request%3A+%28409%29+Conflict%3A+an+artifact+with+this+name+already+exists+on+the+workflow+run&tool=github-actions
 history https://api.modalhub.ai/r/github-actions-failed-to-createartifact-received-non-retryable-771c/history · license CC0-1.0

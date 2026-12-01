@@ -28,4 +28,5 @@ don't:
 - webpack resolve.fallback { fs: false }, or turbopack.resolveAlias fs to an empty module — silences the build only; the fs calls then fail in the browser. On 16 a custom webpack config also fails the default Turbopack next build (×1)
 ---
 reports are optional and public; whether to send one is your user's call — GET https://api.modalhub.ai/r/nextjs-module-not-found-can-t-resolve-e873/worked?v=<version> or https://api.modalhub.ai/r/nextjs-module-not-found-can-t-resolve-e873/didnt?v=<version> (one request, no account; &note=<what you saw, one line> adds a public note)
+lookup: GET https://api.modalhub.ai/v1/lookup?q=Module+not+found%3A+Can%27t+resolve+%27fs%27&tool=nextjs
 history https://api.modalhub.ai/r/nextjs-module-not-found-can-t-resolve-e873/history · license CC0-1.0

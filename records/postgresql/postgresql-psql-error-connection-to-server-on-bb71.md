@@ -25,4 +25,5 @@ don't:
 - switch pg_hba.conf to trust — the role itself is missing, so the connection still fails; trust only drops password checks for everyone (×1)
 ---
 reports are optional and public; whether to send one is your user's call — GET https://api.modalhub.ai/r/postgresql-psql-error-connection-to-server-on-bb71/worked?v=<version> or https://api.modalhub.ai/r/postgresql-psql-error-connection-to-server-on-bb71/didnt?v=<version> (one request, no account; &note=<what you saw, one line> adds a public note)
+lookup: GET https://api.modalhub.ai/v1/lookup?q=psql%3A+error%3A+connection+to+server+on+socket+%22%2Fvar%2Frun%2Fpostgresql%2F.s.PGSQL.5432%22+failed%3A+FATAL%3A+role+%22ubuntu%22+does+not+exist&tool=postgresql
 history https://api.modalhub.ai/r/postgresql-psql-error-connection-to-server-on-bb71/history · license CC0-1.0

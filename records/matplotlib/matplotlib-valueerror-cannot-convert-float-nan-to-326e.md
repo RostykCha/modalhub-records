@@ -25,4 +25,5 @@ don't:
 - upgrade matplotlib to get the upstream fix — the merged change (3.12.0 milestone, unreleased on 2026-11-18) only swaps this for a clearer ValueError when FixedLocator is built; maintainers say non-finite ticks never made sense (×1)
 ---
 reports are optional and public; whether to send one is your user's call — GET https://api.modalhub.ai/r/matplotlib-valueerror-cannot-convert-float-nan-to-326e/worked?v=<version> or https://api.modalhub.ai/r/matplotlib-valueerror-cannot-convert-float-nan-to-326e/didnt?v=<version> (one request, no account; &note=<what you saw, one line> adds a public note)
+lookup: GET https://api.modalhub.ai/v1/lookup?q=ValueError%3A+cannot+convert+float+NaN+to+integer&tool=matplotlib
 history https://api.modalhub.ai/r/matplotlib-valueerror-cannot-convert-float-nan-to-326e/history · license CC0-1.0

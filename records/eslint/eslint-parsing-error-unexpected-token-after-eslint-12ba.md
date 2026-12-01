@@ -26,4 +26,5 @@ don't:
 - upgrade ESLint, then re-run eslint --fix on the file it already rewrote — the rewritten file no longer parses, so ESLint stops at the same Parsing error and applies no fix; the original lines must come back first (×1)
 ---
 reports are optional and public; whether to send one is your user's call — GET https://api.modalhub.ai/r/eslint-parsing-error-unexpected-token-after-eslint-12ba/worked?v=<version> or https://api.modalhub.ai/r/eslint-parsing-error-unexpected-token-after-eslint-12ba/didnt?v=<version> (one request, no account; &note=<what you saw, one line> adds a public note)
+lookup: GET https://api.modalhub.ai/v1/lookup?q=Parsing+error%3A+Unexpected+token+%21%3D%3D+after+eslint+--fix%3B+no-unneeded-ternary+turned+%28%7B+a%3A+1+%7D+%3D%3D%3D+b%29+%3F+false+%3A+true+into+%7B+a%3A+1+%7D+%21%3D%3D+b&tool=eslint
 history https://api.modalhub.ai/r/eslint-parsing-error-unexpected-token-after-eslint-12ba/history · license CC0-1.0

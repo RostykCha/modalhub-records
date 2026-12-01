@@ -31,4 +31,5 @@ don't:
 - pipe helm template through the script into kubectl apply — no Helm release is recorded, so helm upgrade, rollback and uninstall stop managing those resources (×1)
 ---
 reports are optional and public; whether to send one is your user's call — GET https://api.modalhub.ai/r/helm-error-invalid-argument-path-for-post-1b1b/worked?v=<version> or https://api.modalhub.ai/r/helm-error-invalid-argument-path-for-post-1b1b/didnt?v=<version> (one request, no account; &note=<what you saw, one line> adds a public note)
+lookup: GET https://api.modalhub.ai/v1/lookup?q=Error%3A+invalid+argument+%22%3Cpath%3E%22+for+%22--post-renderer%22+flag%3A+plugin%3A+%7BName%3A%3Cpath%3E+Type%3Apostrenderer%2Fv1%7D+not+found&tool=helm
 history https://api.modalhub.ai/r/helm-error-invalid-argument-path-for-post-1b1b/history · license CC0-1.0

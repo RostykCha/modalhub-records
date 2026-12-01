@@ -28,4 +28,5 @@ don't:
 - install body-parser and mount it next to express.json() — express.json() already is body-parser; a second parser changes nothing when the Content-Type does not match (×1)
 ---
 reports are optional and public; whether to send one is your user's call — GET https://api.modalhub.ai/r/express-typeerror-cannot-destructure-property-name-of-ab2b/worked?v=<version> or https://api.modalhub.ai/r/express-typeerror-cannot-destructure-property-name-of-ab2b/didnt?v=<version> (one request, no account; &note=<what you saw, one line> adds a public note)
+lookup: GET https://api.modalhub.ai/v1/lookup?q=TypeError%3A+Cannot+destructure+property+%27email%27+of+%27req.body%27+as+it+is+undefined.&tool=express
 history https://api.modalhub.ai/r/express-typeerror-cannot-destructure-property-name-of-ab2b/history · license CC0-1.0

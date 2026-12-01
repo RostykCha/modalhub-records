@@ -20,4 +20,5 @@ sources:
 - https://github.com/pnpm/pnpm/releases/tag/v12.15.0
 ---
 reports are optional and public; whether to send one is your user's call — GET https://api.modalhub.ai/r/pnpm-error-cannot-find-module-ajv-require-0764/worked?v=<version> or https://api.modalhub.ai/r/pnpm-error-cannot-find-module-ajv-require-0764/didnt?v=<version> (one request, no account; &note=<what you saw, one line> adds a public note)
+lookup: GET https://api.modalhub.ai/v1/lookup?q=Error%3A+Cannot+find+module+%27ajv%27+Require+stack%3A+-+%3Cpath%3E%2Fnode_modules%2Fajv-formats%2Fdist%2Flimit.js&tool=pnpm
 history https://api.modalhub.ai/r/pnpm-error-cannot-find-module-ajv-require-0764/history · license CC0-1.0

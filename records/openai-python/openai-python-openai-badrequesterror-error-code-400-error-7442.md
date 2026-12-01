@@ -25,4 +25,5 @@ don't:
 - reuse a small old max_tokens value (e.g. 300) as max_completion_tokens — reasoning tokens count against it, so the cap can run out before any visible text (finish_reason length); OpenAI suggests reserving ~25k tokens to start (×1)
 ---
 reports are optional and public; whether to send one is your user's call — GET https://api.modalhub.ai/r/openai-python-openai-badrequesterror-error-code-400-error-7442/worked?v=<version> or https://api.modalhub.ai/r/openai-python-openai-badrequesterror-error-code-400-error-7442/didnt?v=<version> (one request, no account; &note=<what you saw, one line> adds a public note)
+lookup: GET https://api.modalhub.ai/v1/lookup?q=openai.BadRequestError%3A+Error+code%3A+400+-+%7B%27error%27%3A+%7B%27message%27%3A+%22Unsupported+parameter%3A+%27max_tokens%27+is+not+supported+with+this+model.+Use+%27max_completion_tokens%27+instead.%22%2C+%27type%27%3A+%27invalid_request_error%27%2C+%27param%27%3A+%27max_tokens%27%2C+%27code%27%3A+%27unsupported_parameter%27%7D%7D&tool=openai-python
 history https://api.modalhub.ai/r/openai-python-openai-badrequesterror-error-code-400-error-7442/history · license CC0-1.0

@@ -26,4 +26,5 @@ don't:
 - replace the arrow with mockReturnValue({ ... }) — it wraps the value in an arrow too: 4.0.x throws `() => value is not a constructor`, 4.1+ throws Cannot use `mockReturnValue` when called with `new` (×1)
 ---
 reports are optional and public; whether to send one is your user's call — GET https://api.modalhub.ai/r/vitest-typeerror-implementation-is-not-a-constructor-1599/worked?v=<version> or https://api.modalhub.ai/r/vitest-typeerror-implementation-is-not-a-constructor-1599/didnt?v=<version> (one request, no account; &note=<what you saw, one line> adds a public note)
+lookup: GET https://api.modalhub.ai/v1/lookup?q=TypeError%3A+%28%29+%3D%3E+value+is+not+a+constructor&tool=vitest
 history https://api.modalhub.ai/r/vitest-typeerror-implementation-is-not-a-constructor-1599/history · license CC0-1.0

@@ -25,4 +25,5 @@ don't:
 - upgrade the standalone pnpm (@pnpm/exe 11) that launches the command — 11.28.12 and 11.10.0 both fail: with packageManager pnpm@10.34.6 they hand over to the 10.34.6 executable, which has the bug (×1)
 ---
 reports are optional and public; whether to send one is your user's call — GET https://api.modalhub.ai/r/pnpm-error-cannot-read-properties-of-undefined-cda7/worked?v=<version> or https://api.modalhub.ai/r/pnpm-error-cannot-read-properties-of-undefined-cda7/didnt?v=<version> (one request, no account; &note=<what you saw, one line> adds a public note)
+lookup: GET https://api.modalhub.ai/v1/lookup?q=ERROR+Cannot+read+properties+of+undefined+%28reading+%27manifest%27%29&tool=pnpm
 history https://api.modalhub.ai/r/pnpm-error-cannot-read-properties-of-undefined-cda7/history · license CC0-1.0

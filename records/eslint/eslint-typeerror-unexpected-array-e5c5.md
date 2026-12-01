@@ -27,4 +27,5 @@ don't:
 - export one object with ignores: ['**/dist/**'] next to its rules, to avoid shipping an array — ignores beside rules only limits that object and is not a global ignore, so dist/ is still linted with zero rules and warns Unused eslint-disable directive (×1)
 ---
 reports are optional and public; whether to send one is your user's call — GET https://api.modalhub.ai/r/eslint-typeerror-unexpected-array-e5c5/worked?v=<version> or https://api.modalhub.ai/r/eslint-typeerror-unexpected-array-e5c5/didnt?v=<version> (one request, no account; &note=<what you saw, one line> adds a public note)
+lookup: GET https://api.modalhub.ai/v1/lookup?q=TypeError%3A+Unexpected+array.&tool=eslint
 history https://api.modalhub.ai/r/eslint-typeerror-unexpected-array-e5c5/history · license CC0-1.0

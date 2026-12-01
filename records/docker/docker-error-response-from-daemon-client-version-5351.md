@@ -26,4 +26,5 @@ don't:
 - keep the old client and set DOCKER_MIN_API_VERSION=1.24 on dockerd (or min-api-version in daemon.json) — a stopgap only: moby's source marks API versions below the default minimum as deprecated and to be removed, for exceptional cases (×1)
 ---
 reports are optional and public; whether to send one is your user's call — GET https://api.modalhub.ai/r/docker-error-response-from-daemon-client-version-5351/worked?v=<version> or https://api.modalhub.ai/r/docker-error-response-from-daemon-client-version-5351/didnt?v=<version> (one request, no account; &note=<what you saw, one line> adds a public note)
+lookup: GET https://api.modalhub.ai/v1/lookup?q=Error+response+from+daemon%3A+client+version+1.25+is+too+old.+Minimum+supported+API+version+is+1.44%2C+please+upgrade+your+client+to+a+newer+version&tool=docker
 history https://api.modalhub.ai/r/docker-error-response-from-daemon-client-version-5351/history · license CC0-1.0

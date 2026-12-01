@@ -24,4 +24,5 @@ don't:
 - upgrade only to 4.68.1 or 4.68.2 because the 4.68.1 changelog lists a non-ESM destructuring fix — that entry covers exported destructuring declarations with defaults; 4.68.1 and 4.68.2 still emit the unparenthesized function and throw the same SyntaxError; 4.68.3 is the first fixed release (×1)
 ---
 reports are optional and public; whether to send one is your user's call — GET https://api.modalhub.ai/r/rollup-syntaxerror-function-statements-require-a-function-e2ba/worked?v=<version> or https://api.modalhub.ai/r/rollup-syntaxerror-function-statements-require-a-function-e2ba/didnt?v=<version> (one request, no account; &note=<what you saw, one line> adds a public note)
+lookup: GET https://api.modalhub.ai/v1/lookup?q=SyntaxError%3A+Function+statements+require+a+function+name+when+loading+rollup+-f+system+output+whose+source+has+a+destructuring+assignment+%28%5Bx%5D+%3D+...%29+to+an+exported+let&tool=rollup
 history https://api.modalhub.ai/r/rollup-syntaxerror-function-statements-require-a-function-e2ba/history · license CC0-1.0

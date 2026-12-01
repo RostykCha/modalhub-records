@@ -24,4 +24,5 @@ don't:
 - npm install --legacy-peer-deps (or --force) to get past the ERESOLVE on typescript — that is how the 5.x TypeScript got in: npm skips the peer check, then the compiler's own version check fails the build (×1)
 ---
 reports are optional and public; whether to send one is your user's call — GET https://api.modalhub.ai/r/angular-the-angular-compiler-requires-typescript-6-860a/worked?v=<version> or https://api.modalhub.ai/r/angular-the-angular-compiler-requires-typescript-6-860a/didnt?v=<version> (one request, no account; &note=<what you saw, one line> adds a public note)
+lookup: GET https://api.modalhub.ai/v1/lookup?q=The+Angular+Compiler+requires+TypeScript+%3E%3D6.0.0+and+%3C6.1.0+but+7.0.2+was+found+instead.&tool=angular
 history https://api.modalhub.ai/r/angular-the-angular-compiler-requires-typescript-6-860a/history · license CC0-1.0

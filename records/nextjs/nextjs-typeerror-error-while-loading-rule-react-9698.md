@@ -26,4 +26,5 @@ don't:
 - upgrade eslint-plugin-react so the rule stops crashing — the latest eslint-plugin-react (7.37.5) still calls context.getFilename() and its peer range stops at eslint ^9.7; the shim ships in eslint-config-next (×1)
 ---
 reports are optional and public; whether to send one is your user's call — GET https://api.modalhub.ai/r/nextjs-typeerror-error-while-loading-rule-react-9698/worked?v=<version> or https://api.modalhub.ai/r/nextjs-typeerror-error-while-loading-rule-react-9698/didnt?v=<version> (one request, no account; &note=<what you saw, one line> adds a public note)
+lookup: GET https://api.modalhub.ai/v1/lookup?q=TypeError%3A+Error+while+loading+rule+%27react%2Fdisplay-name%27%3A+contextOrFilename.getFilename+is+not+a+function&tool=nextjs
 history https://api.modalhub.ai/r/nextjs-typeerror-error-while-loading-rule-react-9698/history · license CC0-1.0

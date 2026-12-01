@@ -23,4 +23,5 @@ don't:
 - COREPACK_INTEGRITY_KEYS=0 (or empty) — switches off signature verification for every package-manager download instead of updating the stale key list (×1)
 ---
 reports are optional and public; whether to send one is your user's call — GET https://api.modalhub.ai/r/corepack-error-cannot-find-matching-keyid-signatures-0c27/worked?v=<version> or https://api.modalhub.ai/r/corepack-error-cannot-find-matching-keyid-signatures-0c27/didnt?v=<version> (one request, no account; &note=<what you saw, one line> adds a public note)
+lookup: GET https://api.modalhub.ai/v1/lookup?q=Error%3A+Cannot+find+matching+keyid%3A+%7B%22signatures%22%3A%5B%7B%22sig%22%3A%22%3Csig%3E%22%2C%22keyid%22%3A%22SHA256%3ADhQ8wR5APBvFHLF%2F%2BTc%2BAYvPOdTpcIDqOhxsBHRwC7U%22%7D%5D%2C%22keys%22%3A%5B%7B%22expires%22%3Anull%2C%22keyid%22%3A%22SHA256%3Ajl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA%22%2C...%7D%5D%7D&tool=corepack
 history https://api.modalhub.ai/r/corepack-error-cannot-find-matching-keyid-signatures-0c27/history · license CC0-1.0

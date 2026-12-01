@@ -25,4 +25,5 @@ don't:
 - reinstall Docker, fix socket permissions or DOCKER_HOST — the daemon is reachable and answering; it rejects the API version Testcontainers sends, so the environment checks keep failing (×1)
 ---
 reports are optional and public; whether to send one is your user's call — GET https://api.modalhub.ai/r/testcontainers-java-unixsocketclientproviderstrategy-failed-with-exception-e362/worked?v=<version> or https://api.modalhub.ai/r/testcontainers-java-unixsocketclientproviderstrategy-failed-with-exception-e362/didnt?v=<version> (one request, no account; &note=<what you saw, one line> adds a public note)
+lookup: GET https://api.modalhub.ai/v1/lookup?q=UnixSocketClientProviderStrategy%3A+failed+with+exception+BadRequestException+%28Status+400%3A+%7B%22message%22%3A%22client+version+1.32+is+too+old.+Minimum+supported+API+version+is+1.44%2C+please+upgrade+your+client+to+a+newer+version%22%7D&tool=testcontainers-java
 history https://api.modalhub.ai/r/testcontainers-java-unixsocketclientproviderstrategy-failed-with-exception-e362/history · license CC0-1.0

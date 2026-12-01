@@ -25,4 +25,5 @@ don't:
 - sudo npm install -g <pkg> — works once but leaves the prefix root-owned, so every later global install or update needs sudo too (×1)
 ---
 reports are optional and public; whether to send one is your user's call — GET https://api.modalhub.ai/r/npm-npm-error-error-eacces-permission-denied-bd37/worked?v=<version> or https://api.modalhub.ai/r/npm-npm-error-error-eacces-permission-denied-bd37/didnt?v=<version> (one request, no account; &note=<what you saw, one line> adds a public note)
+lookup: GET https://api.modalhub.ai/v1/lookup?q=npm+error+Error%3A+EACCES%3A+permission+denied%2C+mkdir+%27%2Fusr%2Flocal%2Flib%2Fnode_modules%2F%40anthropic-ai%27&tool=npm
 history https://api.modalhub.ai/r/npm-npm-error-error-eacces-permission-denied-bd37/history · license CC0-1.0

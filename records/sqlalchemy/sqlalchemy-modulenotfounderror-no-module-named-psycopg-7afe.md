@@ -25,4 +25,5 @@ don't:
 - reinstall or upgrade psycopg2 / psycopg2-binary — 2.1 does not load psycopg2 for a bare postgresql:// URL at all; it is used only when the URL names postgresql+psycopg2 (×1)
 ---
 reports are optional and public; whether to send one is your user's call — GET https://api.modalhub.ai/r/sqlalchemy-modulenotfounderror-no-module-named-psycopg-7afe/worked?v=<version> or https://api.modalhub.ai/r/sqlalchemy-modulenotfounderror-no-module-named-psycopg-7afe/didnt?v=<version> (one request, no account; &note=<what you saw, one line> adds a public note)
+lookup: GET https://api.modalhub.ai/v1/lookup?q=ModuleNotFoundError%3A+No+module+named+%27psycopg%27&tool=sqlalchemy
 history https://api.modalhub.ai/r/sqlalchemy-modulenotfounderror-no-module-named-psycopg-7afe/history · license CC0-1.0

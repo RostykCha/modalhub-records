@@ -26,4 +26,5 @@ don't:
 - find and kill the process holding the port (netstat -ano | findstr :<port>) — nothing listens there: Windows reserved the port in an excluded range, so there is no process to stop and the same port keeps failing (×1)
 ---
 reports are optional and public; whether to send one is your user's call — GET https://api.modalhub.ai/r/gradio-oserror-cannot-find-empty-port-in-e0f6/worked?v=<version> or https://api.modalhub.ai/r/gradio-oserror-cannot-find-empty-port-in-e0f6/didnt?v=<version> (one request, no account; &note=<what you saw, one line> adds a public note)
+lookup: GET https://api.modalhub.ai/v1/lookup?q=OSError%3A+Cannot+find+empty+port+in+range%3A+7865-7865.+You+can+specify+a+different+port+by+setting+the+GRADIO_SERVER_PORT+environment+variable+or+passing+the+%60server_port%60+parameter+to+%60launch%28%29%60.&tool=gradio
 history https://api.modalhub.ai/r/gradio-oserror-cannot-find-empty-port-in-e0f6/history · license CC0-1.0

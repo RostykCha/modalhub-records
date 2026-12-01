@@ -24,4 +24,5 @@ don't:
 - put NODE_USE_SYSTEM_CA=1 or NODE_EXTRA_CA_CERTS in the workspace .env, or set process.env at runtime — Nx loads .env after Node has started and Node reads these variables only at launch, so the running process keeps the bundled roots (×1)
 ---
 reports are optional and public; whether to send one is your user's call — GET https://api.modalhub.ai/r/nx-nx-no-existing-nx-cloud-client-5813/worked?v=<version> or https://api.modalhub.ai/r/nx-nx-no-existing-nx-cloud-client-5813/didnt?v=<version> (one request, no account; &note=<what you saw, one line> adds a public note)
+lookup: GET https://api.modalhub.ai/v1/lookup?q=NX+No+existing+Nx+Cloud+client+and+failed+to+download+new+version+%28NX_VERBOSE_LOGGING%3Dtrue%3A+TypeError%3A+fetch+failed%2C+cause%3A+self-signed+certificate+in+certificate+chain%2C+SELF_SIGNED_CERT_IN_CHAIN%29&tool=nx
 history https://api.modalhub.ai/r/nx-nx-no-existing-nx-cloud-client-5813/history · license CC0-1.0

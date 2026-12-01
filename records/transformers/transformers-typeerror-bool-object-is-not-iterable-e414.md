@@ -25,4 +25,5 @@ don't:
 - wait for an upstream fix that reads a positional bool as exist_ok again — maintainers closed it as breaking on purpose and left the compat PR unmerged; 5.24.0 keeps the new parameter order (×1)
 ---
 reports are optional and public; whether to send one is your user's call — GET https://api.modalhub.ai/r/transformers-typeerror-bool-object-is-not-iterable-e414/worked?v=<version> or https://api.modalhub.ai/r/transformers-typeerror-bool-object-is-not-iterable-e414/didnt?v=<version> (one request, no account; &note=<what you saw, one line> adds a public note)
+lookup: GET https://api.modalhub.ai/v1/lookup?q=TypeError%3A+%27bool%27+object+is+not+iterable%3B+raised+at+existing_mapping.update%28video_processor_classes%29+in+AutoVideoProcessor.register&tool=transformers
 history https://api.modalhub.ai/r/transformers-typeerror-bool-object-is-not-iterable-e414/history · license CC0-1.0

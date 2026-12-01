@@ -22,4 +22,5 @@ don't:
 - add from __future__ import annotations and keep list[int] in aliases, cast() or isinstance() — the import only defers annotations; runtime expressions such as Ints = list[int] still raise the same TypeError on 3.8 (×1)
 ---
 reports are optional and public; whether to send one is your user's call — GET https://api.modalhub.ai/r/python-typeerror-type-object-is-not-subscriptable-e3e1/worked?v=<version> or https://api.modalhub.ai/r/python-typeerror-type-object-is-not-subscriptable-e3e1/didnt?v=<version> (one request, no account; &note=<what you saw, one line> adds a public note)
+lookup: GET https://api.modalhub.ai/v1/lookup?q=TypeError%3A+%27type%27+object+is+not+subscriptable&tool=python
 history https://api.modalhub.ai/r/python-typeerror-type-object-is-not-subscriptable-e3e1/history · license CC0-1.0

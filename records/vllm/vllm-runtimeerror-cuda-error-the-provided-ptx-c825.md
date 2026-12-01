@@ -25,4 +25,5 @@ don't:
 - export VLLM_ENABLE_CUDA_COMPATIBILITY=1 with a cuda-compat path on a GeForce card — vLLM docs: CUDA forward compatibility is only supported on select professional and datacenter GPUs; a consumer GPU needs the newer driver (×1)
 ---
 reports are optional and public; whether to send one is your user's call — GET https://api.modalhub.ai/r/vllm-runtimeerror-cuda-error-the-provided-ptx-c825/worked?v=<version> or https://api.modalhub.ai/r/vllm-runtimeerror-cuda-error-the-provided-ptx-c825/didnt?v=<version> (one request, no account; &note=<what you saw, one line> adds a public note)
+lookup: GET https://api.modalhub.ai/v1/lookup?q=RuntimeError%3A+CUDA+error%3A+the+provided+PTX+was+compiled+with+an+unsupported+toolchain.&tool=vllm
 history https://api.modalhub.ai/r/vllm-runtimeerror-cuda-error-the-provided-ptx-c825/history · license CC0-1.0

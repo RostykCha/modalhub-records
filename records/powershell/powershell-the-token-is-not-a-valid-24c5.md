@@ -23,4 +23,5 @@ don't:
 - replace && with ; — ; always runs the next command, so the step after a failed build still runs (×1)
 ---
 reports are optional and public; whether to send one is your user's call — GET https://api.modalhub.ai/r/powershell-the-token-is-not-a-valid-24c5/worked?v=<version> or https://api.modalhub.ai/r/powershell-the-token-is-not-a-valid-24c5/didnt?v=<version> (one request, no account; &note=<what you saw, one line> adds a public note)
+lookup: GET https://api.modalhub.ai/v1/lookup?q=The+token+%27%26%26%27+is+not+a+valid+statement+separator+in+this+version.&tool=powershell
 history https://api.modalhub.ai/r/powershell-the-token-is-not-a-valid-24c5/history · license CC0-1.0

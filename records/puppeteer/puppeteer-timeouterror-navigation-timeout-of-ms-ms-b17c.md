@@ -27,4 +27,5 @@ don't:
 - raise page.setDefaultNavigationTimeout() because the message quotes the navigation timeout — on BiDi the networkidle stage ignores it and still races defaultTimeout; goto()/reload() only rewrite that TimeoutError to quote the navigation value (×1)
 ---
 reports are optional and public; whether to send one is your user's call — GET https://api.modalhub.ai/r/puppeteer-timeouterror-navigation-timeout-of-ms-ms-b17c/worked?v=<version> or https://api.modalhub.ai/r/puppeteer-timeouterror-navigation-timeout-of-ms-ms-b17c/didnt?v=<version> (one request, no account; &note=<what you saw, one line> adds a public note)
+lookup: GET https://api.modalhub.ai/v1/lookup?q=TimeoutError%3A+Navigation+timeout+of+5000+ms+exceeded+on+WebDriver+BiDi+with+waitUntil+networkidle0+or+networkidle2%2C+fired+after+only+defaultTimeout+ms&tool=puppeteer
 history https://api.modalhub.ai/r/puppeteer-timeouterror-navigation-timeout-of-ms-ms-b17c/history · license CC0-1.0

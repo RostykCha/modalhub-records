@@ -24,4 +24,5 @@ don't:
 - run dos2unix on the files — with core.autocrlf=true the next checkout writes CRLF again (×1)
 ---
 reports are optional and public; whether to send one is your user's call — GET https://api.modalhub.ai/r/git-warning-in-the-working-copy-of-a3ac/worked?v=<version> or https://api.modalhub.ai/r/git-warning-in-the-working-copy-of-a3ac/didnt?v=<version> (one request, no account; &note=<what you saw, one line> adds a public note)
+lookup: GET https://api.modalhub.ai/v1/lookup?q=warning%3A+in+the+working+copy+of+%27%3Cfile%3E%27%2C+LF+will+be+replaced+by+CRLF+the+next+time+Git+touches+it&tool=git
 history https://api.modalhub.ai/r/git-warning-in-the-working-copy-of-a3ac/history · license CC0-1.0

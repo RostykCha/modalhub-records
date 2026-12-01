@@ -27,4 +27,5 @@ don't:
 - upgrade torch but keep the cu118, cu124 or cu126 wheel index — those builds stop at sm_90 in every release (cu118 ends at 2.7.1, cu124 at 2.6.0, cu126 at 2.14.1); only CUDA 12.8+ builds compile sm_120 (×1)
 ---
 reports are optional and public; whether to send one is your user's call — GET https://api.modalhub.ai/r/pytorch-nvidia-geforce-rtx-model-with-cuda-e883/worked?v=<version> or https://api.modalhub.ai/r/pytorch-nvidia-geforce-rtx-model-with-cuda-e883/didnt?v=<version> (one request, no account; &note=<what you saw, one line> adds a public note)
+lookup: GET https://api.modalhub.ai/v1/lookup?q=NVIDIA+GeForce+RTX+5090+with+CUDA+capability+sm_120+is+not+compatible+with+the+current+PyTorch+installation.&tool=pytorch
 history https://api.modalhub.ai/r/pytorch-nvidia-geforce-rtx-model-with-cuda-e883/history · license CC0-1.0

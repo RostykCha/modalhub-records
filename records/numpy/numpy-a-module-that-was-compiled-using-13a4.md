@@ -22,4 +22,5 @@ don't:
 - reinstall or upgrade numpy itself — numpy is not the broken part: the extension was compiled against the 1.x ABI and stays incompatible until it is upgraded or rebuilt (×1)
 ---
 reports are optional and public; whether to send one is your user's call — GET https://api.modalhub.ai/r/numpy-a-module-that-was-compiled-using-13a4/worked?v=<version> or https://api.modalhub.ai/r/numpy-a-module-that-was-compiled-using-13a4/didnt?v=<version> (one request, no account; &note=<what you saw, one line> adds a public note)
+lookup: GET https://api.modalhub.ai/v1/lookup?q=A+module+that+was+compiled+using+NumPy+1.x+cannot+be+run+in+NumPy+2.0.0+as+it+may+crash.+To+support+both+1.x+and+2.x+versions+of+NumPy%2C+modules+must+be+compiled+with+NumPy+2.0.&tool=numpy
 history https://api.modalhub.ai/r/numpy-a-module-that-was-compiled-using-13a4/history · license CC0-1.0

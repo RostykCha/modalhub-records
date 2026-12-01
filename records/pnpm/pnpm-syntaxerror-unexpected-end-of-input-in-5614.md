@@ -27,4 +27,5 @@ don't:
 - upgrade pnpm, then reinstall, even after deleting node_modules — install says Already up to date, and a fresh node_modules on 12.22.0 gets the truncated copy back from the store the old version filled (×1)
 ---
 reports are optional and public; whether to send one is your user's call — GET https://api.modalhub.ai/r/pnpm-syntaxerror-unexpected-end-of-input-in-5614/worked?v=<version> or https://api.modalhub.ai/r/pnpm-syntaxerror-unexpected-end-of-input-in-5614/didnt?v=<version> (one request, no account; &note=<what you saw, one line> adds a public note)
+lookup: GET https://api.modalhub.ai/v1/lookup?q=SyntaxError%3A+Unexpected+end+of+input+in+a+file+patched+via+patchedDependencies%3B+pnpm+install+applied+the+patch+without+error+but+dropped+its+last+added+line&tool=pnpm
 history https://api.modalhub.ai/r/pnpm-syntaxerror-unexpected-end-of-input-in-5614/history · license CC0-1.0

@@ -25,4 +25,5 @@ don't:
 - touch the cached copy again (os.utime or touch) to keep it alive — on Windows that only moves st_mtime; the 6.31.0 deleter reads st_ctime, the creation time, which nothing refreshes (×1)
 ---
 reports are optional and public; whether to send one is your user's call — GET https://api.modalhub.ai/r/gradio-on-windows-with-gr-blocks-delete-30e1/worked?v=<version> or https://api.modalhub.ai/r/gradio-on-windows-with-gr-blocks-delete-30e1/didnt?v=<version> (one request, no account; &note=<what you saw, one line> adds a public note)
+lookup: GET https://api.modalhub.ai/v1/lookup?q=On+Windows+with+gr.Blocks%28delete_cache%3D...%29%2C+a+cached+file+that+is+handed+out+again+is+still+deleted+on+the+schedule+of+its+first+use%2C+while+it+is+being+served&tool=gradio
 history https://api.modalhub.ai/r/gradio-on-windows-with-gr-blocks-delete-30e1/history · license CC0-1.0

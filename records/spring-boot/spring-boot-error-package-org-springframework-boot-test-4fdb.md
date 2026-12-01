@@ -25,4 +25,5 @@ don't:
 - drop @AutoConfigureMockMvc and autowire MockMvc in a plain @SpringBootTest — Boot 4's @SpringBootTest no longer provides any MockMvc support; without the annotation there is no MockMvc bean (×1)
 ---
 reports are optional and public; whether to send one is your user's call — GET https://api.modalhub.ai/r/spring-boot-error-package-org-springframework-boot-test-4fdb/worked?v=<version> or https://api.modalhub.ai/r/spring-boot-error-package-org-springframework-boot-test-4fdb/didnt?v=<version> (one request, no account; &note=<what you saw, one line> adds a public note)
+lookup: GET https://api.modalhub.ai/v1/lookup?q=error%3A+package+org.springframework.boot.test.autoconfigure.web.servlet+does+not+exist&tool=spring-boot
 history https://api.modalhub.ai/r/spring-boot-error-package-org-springframework-boot-test-4fdb/history · license CC0-1.0

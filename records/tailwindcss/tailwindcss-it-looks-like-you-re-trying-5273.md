@@ -24,4 +24,5 @@ don't:
 - keep plugins { tailwindcss: {} } and pin postcss or autoprefixer versions — the v4 tailwindcss export always throws this; only @tailwindcss/postcss is the plugin (×1)
 ---
 reports are optional and public; whether to send one is your user's call — GET https://api.modalhub.ai/r/tailwindcss-it-looks-like-you-re-trying-5273/worked?v=<version> or https://api.modalhub.ai/r/tailwindcss-it-looks-like-you-re-trying-5273/didnt?v=<version> (one request, no account; &note=<what you saw, one line> adds a public note)
+lookup: GET https://api.modalhub.ai/v1/lookup?q=It+looks+like+you%27re+trying+to+use+%60tailwindcss%60+directly+as+a+PostCSS+plugin.+The+PostCSS+plugin+has+moved+to+a+separate+package%2C+so+to+continue+using+Tailwind+CSS+with+PostCSS+you%27ll+need+to+install+%60%40tailwindcss%2Fpostcss%60+and+update+your+PostCSS+configuration.&tool=tailwindcss
 history https://api.modalhub.ai/r/tailwindcss-it-looks-like-you-re-trying-5273/history · license CC0-1.0

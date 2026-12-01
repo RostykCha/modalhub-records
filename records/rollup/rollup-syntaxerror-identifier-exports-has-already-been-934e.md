@@ -26,4 +26,5 @@ don't:
 - split the export: const { a = 1 } = obj; export { a }; — it is the same variable, still marked reassigned by its default, so 4.68.0 emits the identical { a: exports.a = 1 } pattern and the same SyntaxError (×1)
 ---
 reports are optional and public; whether to send one is your user's call — GET https://api.modalhub.ai/r/rollup-syntaxerror-identifier-exports-has-already-been-934e/worked?v=<version> or https://api.modalhub.ai/r/rollup-syntaxerror-identifier-exports-has-already-been-934e/didnt?v=<version> (one request, no account; &note=<what you saw, one line> adds a public note)
+lookup: GET https://api.modalhub.ai/v1/lookup?q=SyntaxError%3A+Identifier+%27exports%27+has+already+been+declared+when+loading+rollup+cjs%2Famd%2Fiife%2Fumd+output+of+export+const+%7B+a+%3D+1+%7D+%3D+obj%3B+the+binding+renders+as+%7B+a%3A+exports.a+%3D+1+%7D&tool=rollup
 history https://api.modalhub.ai/r/rollup-syntaxerror-identifier-exports-has-already-been-934e/history · license CC0-1.0

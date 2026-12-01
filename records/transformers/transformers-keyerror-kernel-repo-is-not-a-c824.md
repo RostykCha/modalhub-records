@@ -27,4 +27,5 @@ don't:
 - retry from_pretrained in the same process after the first kernel load error — the implementation is already marked loaded, so the retry skips the load, builds the model without error and fails at the first forward with this KeyError (×1)
 ---
 reports are optional and public; whether to send one is your user's call — GET https://api.modalhub.ai/r/transformers-keyerror-kernel-repo-is-not-a-c824/worked?v=<version> or https://api.modalhub.ai/r/transformers-keyerror-kernel-repo-is-not-a-c824/didnt?v=<version> (one request, no account; &note=<what you saw, one line> adds a public note)
+lookup: GET https://api.modalhub.ai/v1/lookup?q=KeyError%3A+%27%60kernels-community%2Fflash-attn3%60+is+not+a+valid+attention+implementation+registered+in+the+%60AttentionInterface%60%27+at+forward%2C+after+a+failed+load+of+that+kernel+in+the+same+process&tool=transformers
 history https://api.modalhub.ai/r/transformers-keyerror-kernel-repo-is-not-a-c824/history · license CC0-1.0

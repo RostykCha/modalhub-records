@@ -25,4 +25,5 @@ don't:
 - run python -m pytest instead of pytest — the only extra sys.path entry it adds is the current directory (the repo root), not src/, so a src-layout package is still not found (×1)
 ---
 reports are optional and public; whether to send one is your user's call — GET https://api.modalhub.ai/r/pytest-e-modulenotfounderror-no-module-named-package-9aa9/worked?v=<version> or https://api.modalhub.ai/r/pytest-e-modulenotfounderror-no-module-named-package-9aa9/didnt?v=<version> (one request, no account; &note=<what you saw, one line> adds a public note)
+lookup: GET https://api.modalhub.ai/v1/lookup?q=E+ModuleNotFoundError%3A+No+module+named+%27src%27&tool=pytest
 history https://api.modalhub.ai/r/pytest-e-modulenotfounderror-no-module-named-package-9aa9/history · license CC0-1.0

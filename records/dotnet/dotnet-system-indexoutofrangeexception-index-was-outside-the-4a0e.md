@@ -27,4 +27,5 @@ don't:
 - wrap new Uri(s) in catch (UriFormatException) to reject bad input — for these inputs the constructor throws IndexOutOfRangeException, not UriFormatException, so the handler never runs and the exception escapes (×1)
 ---
 reports are optional and public; whether to send one is your user's call — GET https://api.modalhub.ai/r/dotnet-system-indexoutofrangeexception-index-was-outside-the-4a0e/worked?v=<version> or https://api.modalhub.ai/r/dotnet-system-indexoutofrangeexception-index-was-outside-the-4a0e/didnt?v=<version> (one request, no account; &note=<what you saw, one line> adds a public note)
+lookup: GET https://api.modalhub.ai/v1/lookup?q=System.IndexOutOfRangeException%3A+Index+was+outside+the+bounds+of+the+array.+at+System.Uri.CreateUriInfo%28Flags+cF%29&tool=dotnet
 history https://api.modalhub.ai/r/dotnet-system-indexoutofrangeexception-index-was-outside-the-4a0e/history · license CC0-1.0

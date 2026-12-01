@@ -26,4 +26,5 @@ don't:
 - wrap the child component in forwardRef — the warning comes from code reading element.ref, not from how the ref is passed; forwardRef changes nothing here (×1)
 ---
 reports are optional and public; whether to send one is your user's call — GET https://api.modalhub.ai/r/react-accessing-element-ref-was-removed-in-195c/worked?v=<version> or https://api.modalhub.ai/r/react-accessing-element-ref-was-removed-in-195c/didnt?v=<version> (one request, no account; &note=<what you saw, one line> adds a public note)
+lookup: GET https://api.modalhub.ai/v1/lookup?q=Accessing+element.ref+was+removed+in+React+19.+ref+is+now+a+regular+prop.+It+will+be+removed+from+the+JSX+Element+type+in+a+future+release.&tool=react
 history https://api.modalhub.ai/r/react-accessing-element-ref-was-removed-in-195c/history · license CC0-1.0

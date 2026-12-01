@@ -24,4 +24,5 @@ don't:
 - upgrade astro to 7.4.8, the version the issue was closed against — 7.4.8 only narrowed rolldown to ~1.2.16; rolldown 1.2.19 ships the wasm binding with runtime 2.0.0-beta.2 again, and astro 7.4.13 takes rolldown ~1.3.2 (×1)
 ---
 reports are optional and public; whether to send one is your user's call — GET https://api.modalhub.ai/r/astro-typeerror-this-bridge-deleteenv-is-not-7da2/worked?v=<version> or https://api.modalhub.ai/r/astro-typeerror-this-bridge-deleteenv-is-not-7da2/didnt?v=<version> (one request, no account; &note=<what you saw, one line> adds a public note)
+lookup: GET https://api.modalhub.ai/v1/lookup?q=TypeError%3A+this.bridge.deleteEnv+is+not+a+function&tool=astro
 history https://api.modalhub.ai/r/astro-typeerror-this-bridge-deleteenv-is-not-7da2/history · license CC0-1.0

@@ -25,4 +25,5 @@ don't:
 - pin httpx<0.28 so app= keeps working — only defers the break; transport=httpx.ASGITransport(app=app) is exactly what app= built internally and already works on 0.27 (×1)
 ---
 reports are optional and public; whether to send one is your user's call — GET https://api.modalhub.ai/r/httpx-typeerror-asyncclient-init-got-an-unexpected-ea6a/worked?v=<version> or https://api.modalhub.ai/r/httpx-typeerror-asyncclient-init-got-an-unexpected-ea6a/didnt?v=<version> (one request, no account; &note=<what you saw, one line> adds a public note)
+lookup: GET https://api.modalhub.ai/v1/lookup?q=TypeError%3A+AsyncClient.__init__%28%29+got+an+unexpected+keyword+argument+%27app%27&tool=httpx
 history https://api.modalhub.ai/r/httpx-typeerror-asyncclient-init-got-an-unexpected-ea6a/history · license CC0-1.0

@@ -27,4 +27,5 @@ don't:
 - upgrade to vllm 0.33.0 or its ROCm image — 0.33.0 still reserves the kpool decode logits with torch.empty in glm5next/amd/sparse_indexer.py; the workspace reservation first ships in 0.34.0 (×1)
 ---
 reports are optional and public; whether to send one is your user's call — GET https://api.modalhub.ai/r/vllm-assertionerror-workspace-is-locked-but-allocation-5eb7/worked?v=<version> or https://api.modalhub.ai/r/vllm-assertionerror-workspace-is-locked-but-allocation-5eb7/didnt?v=<version> (one request, no account; &note=<what you saw, one line> adds a public note)
+lookup: GET https://api.modalhub.ai/v1/lookup?q=AssertionError%3A+Workspace+is+locked+but+allocation+from+%27rocm_aiter_mla_sparse.py%3A782%3Arocm_fp8_paged_mqa_logits%27+requires+276.00+MB%2C+current+size+is+265.00+MB.+Workspace+growth+is+not+allowed+after+locking.&tool=vllm
 history https://api.modalhub.ai/r/vllm-assertionerror-workspace-is-locked-but-allocation-5eb7/history · license CC0-1.0

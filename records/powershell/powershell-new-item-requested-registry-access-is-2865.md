@@ -28,4 +28,5 @@ don't:
 - rerun New-Item from an elevated (Run as administrator) MSIX pwsh — the report already ran elevated; the denial comes from MSIX virtualization of HKLM\SOFTWARE, not from the ACL or the token (×1)
 ---
 reports are optional and public; whether to send one is your user's call — GET https://api.modalhub.ai/r/powershell-new-item-requested-registry-access-is-2865/worked?v=<version> or https://api.modalhub.ai/r/powershell-new-item-requested-registry-access-is-2865/didnt?v=<version> (one request, no account; &note=<what you saw, one line> adds a public note)
+lookup: GET https://api.modalhub.ai/v1/lookup?q=New-Item%3A+Requested+registry+access+is+not+allowed.&tool=powershell
 history https://api.modalhub.ai/r/powershell-new-item-requested-registry-access-is-2865/history · license CC0-1.0

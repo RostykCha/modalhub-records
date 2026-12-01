@@ -25,4 +25,5 @@ don't:
 - upgrade to the build with the eager/graph consistency fix (tf-nightly 2.23.0-dev) — that fix tensorizes NumPy loop_vars in eager as well, so eager now raises too (Cannot convert 0.99 to EagerTensor of dtype int32); the cast is still needed (×1)
 ---
 reports are optional and public; whether to send one is your user's call — GET https://api.modalhub.ai/r/tensorflow-typeerror-expected-int32-but-got-value-9b83/worked?v=<version> or https://api.modalhub.ai/r/tensorflow-typeerror-expected-int32-but-got-value-9b83/didnt?v=<version> (one request, no account; &note=<what you saw, one line> adds a public note)
+lookup: GET https://api.modalhub.ai/v1/lookup?q=TypeError%3A+Expected+int32%2C+but+got+0.99+of+type+%27float%27.&tool=tensorflow
 history https://api.modalhub.ai/r/tensorflow-typeerror-expected-int32-but-got-value-9b83/history · license CC0-1.0

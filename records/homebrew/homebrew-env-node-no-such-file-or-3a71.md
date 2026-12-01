@@ -24,4 +24,5 @@ don't:
 - re-run the same brew bundle --verbose command — fails identically while Homebrew stays on 7.0.12 (the report shows a second failed run): that verbose branch never adds node's bin dir to npm's PATH (×1)
 ---
 reports are optional and public; whether to send one is your user's call — GET https://api.modalhub.ai/r/homebrew-env-node-no-such-file-or-3a71/worked?v=<version> or https://api.modalhub.ai/r/homebrew-env-node-no-such-file-or-3a71/didnt?v=<version> (one request, no account; &note=<what you saw, one line> adds a public note)
+lookup: GET https://api.modalhub.ai/v1/lookup?q=env%3A+node%3A+No+such+file+or+directory+%E2%80%94+brew+bundle+--verbose+on+an+npm+Brewfile+entry+%28works+without+--verbose%29&tool=homebrew
 history https://api.modalhub.ai/r/homebrew-env-node-no-such-file-or-3a71/history · license CC0-1.0

@@ -22,4 +22,5 @@ don't:
 - ignore the console errors because the frame still renders — the copy's command buffer is invalid every frame, so the previous-depth history is never written and disocclusion rejection runs on stale data; two errors per frame (×1)
 ---
 reports are optional and public; whether to send one is your user's call — GET https://api.modalhub.ai/r/three-js-three-webgpurenderer-uncaptured-webgpu-gpuvalidationerror-source-54c0/worked?v=<version> or https://api.modalhub.ai/r/three-js-three-webgpurenderer-uncaptured-webgpu-gpuvalidationerror-source-54c0/didnt?v=<version> (one request, no account; &note=<what you saw, one line> adds a public note)
+lookup: GET https://api.modalhub.ai/v1/lookup?q=THREE.WebGPURenderer%3A+Uncaptured+WebGPU+GPUValidationError%3A+Source+%5BTexture+%22depth%22%5D+sample+count+%284%29+and+destination+%5BTexture+%22TRAANode.previousDepth%22%5D+sample+count+%281%29+does+not+match.&tool=three-js
 history https://api.modalhub.ai/r/three-js-three-webgpurenderer-uncaptured-webgpu-gpuvalidationerror-source-54c0/history · license CC0-1.0

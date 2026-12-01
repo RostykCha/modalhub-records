@@ -23,4 +23,5 @@ don't:
 - run the sandbox worker without disclaiming TCC responsibility — maintainers reject it as a security downgrade; the shipped fix stages the archive in HOMEBREW_TEMP instead (×1)
 ---
 reports are optional and public; whether to send one is your user's call — GET https://api.modalhub.ai/r/homebrew-path-pathname-binread-operation-not-permitted-4ff8/worked?v=<version> or https://api.modalhub.ai/r/homebrew-path-pathname-binread-operation-not-permitted-4ff8/didnt?v=<version> (one request, no account; &note=<what you saw, one line> adds a public note)
+lookup: GET https://api.modalhub.ai/v1/lookup?q=%2Fopt%2Fhomebrew%2FLibrary%2FHomebrew%2Funpack_strategy%2Fpath.rb%3A26%3Ain+%27Pathname%23binread%27%3A+Operation+not+permitted+%40+rb_sysopen+-+%2FVolumes%2F%3Cvolume%3E%2F%3Ccache%3E%2Fdownloads%2F%3Carchive%3E+%28Errno%3A%3AEPERM%29&tool=homebrew
 history https://api.modalhub.ai/r/homebrew-path-pathname-binread-operation-not-permitted-4ff8/history · license CC0-1.0

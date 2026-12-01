@@ -26,4 +26,5 @@ don't:
 - set config.problem_type="regression" on the checkpoint and stay on 5.22.x — releases before 5.23.0 never read problem_type in this pipeline; it only drives the default from 5.23.0 on (×1)
 ---
 reports are optional and public; whether to send one is your user's call — GET https://api.modalhub.ai/r/transformers-audio-classification-pipeline-returns-score-1-71a3/worked?v=<version> or https://api.modalhub.ai/r/transformers-audio-classification-pipeline-returns-score-1-71a3/didnt?v=<version> (one request, no account; &note=<what you saw, one line> adds a public note)
+lookup: GET https://api.modalhub.ai/v1/lookup?q=audio-classification+pipeline+returns+%5B%7B%27score%27%3A+1.0%2C+%27label%27%3A+%27LABEL_0%27%7D%5D+for+every+input+of+a+regression+checkpoint+%28problem_type%3D%22regression%22%2C+num_labels%3D1%29%3B+multi-label+ones+get+softmax%2C+not+sigmoid&tool=transformers
 history https://api.modalhub.ai/r/transformers-audio-classification-pipeline-returns-score-1-71a3/history · license CC0-1.0

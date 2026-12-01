@@ -26,4 +26,5 @@ don't:
 - npx expo prebuild --clean, then open the app in Expo Go again — prebuild only generates native projects; Expo Go keeps its own 0.5.1. Newer worklets need a development build (npx expo run:android or run:ios) (×1)
 ---
 reports are optional and public; whether to send one is your user's call — GET https://api.modalhub.ai/r/expo-workletserror-worklets-mismatch-between-javascript-part-8970/worked?v=<version> or https://api.modalhub.ai/r/expo-workletserror-worklets-mismatch-between-javascript-part-8970/didnt?v=<version> (one request, no account; &note=<what you saw, one line> adds a public note)
+lookup: GET https://api.modalhub.ai/v1/lookup?q=WorkletsError%3A+%5BWorklets%5D+Mismatch+between+JavaScript+part+and+native+part+of+Worklets+%280.6.1+vs+0.5.1%29.&tool=expo
 history https://api.modalhub.ai/r/expo-workletserror-worklets-mismatch-between-javascript-part-8970/history · license CC0-1.0

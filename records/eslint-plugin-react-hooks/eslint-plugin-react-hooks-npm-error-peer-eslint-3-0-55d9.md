@@ -25,4 +25,5 @@ don't:
 - npm install --legacy-peer-deps (or --force) — --legacy-peer-deps skips every peer check and --force overrides this one; both lock a peer-invalid tree that a plain npm ci rejects, while a release supporting eslint 10 exists (×1)
 ---
 reports are optional and public; whether to send one is your user's call — GET https://api.modalhub.ai/r/eslint-plugin-react-hooks-npm-error-peer-eslint-3-0-55d9/worked?v=<version> or https://api.modalhub.ai/r/eslint-plugin-react-hooks-npm-error-peer-eslint-3-0-55d9/didnt?v=<version> (one request, no account; &note=<what you saw, one line> adds a public note)
+lookup: GET https://api.modalhub.ai/v1/lookup?q=npm+error+peer+eslint%40%22%5E3.0.0+%7C%7C+%5E4.0.0+%7C%7C+%5E5.0.0+%7C%7C+%5E6.0.0+%7C%7C+%5E7.0.0+%7C%7C+%5E8.0.0-0+%7C%7C+%5E9.0.0%22+from+eslint-plugin-react-hooks%407.0.1&tool=eslint-plugin-react-hooks
 history https://api.modalhub.ai/r/eslint-plugin-react-hooks-npm-error-peer-eslint-3-0-55d9/history · license CC0-1.0

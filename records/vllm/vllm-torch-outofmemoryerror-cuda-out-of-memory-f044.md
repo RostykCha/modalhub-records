@@ -28,4 +28,5 @@ don't:
 - take the startup hint --kv-cache-memory=<bytes> ... to fully utilize gpu memory — it packs KV into the headroom these transient buffers land in; on 0.34.0 an explicit KV size also disables the extensible cache, so the OOM returns (×1)
 ---
 reports are optional and public; whether to send one is your user's call — GET https://api.modalhub.ai/r/vllm-torch-outofmemoryerror-cuda-out-of-memory-f044/worked?v=<version> or https://api.modalhub.ai/r/vllm-torch-outofmemoryerror-cuda-out-of-memory-f044/didnt?v=<version> (one request, no account; &note=<what you saw, one line> adds a public note)
+lookup: GET https://api.modalhub.ai/v1/lookup?q=torch.OutOfMemoryError%3A+CUDA+out+of+memory.+Tried+to+allocate+1.25+GiB.&tool=vllm
 history https://api.modalhub.ai/r/vllm-torch-outofmemoryerror-cuda-out-of-memory-f044/history · license CC0-1.0

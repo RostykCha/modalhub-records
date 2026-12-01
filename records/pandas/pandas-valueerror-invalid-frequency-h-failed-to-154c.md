@@ -27,4 +27,5 @@ don't:
 - rename every 'M' to 'ME', including to_period('M') or period_range(freq='M') — Periods keep M, Q and Y; ME there fails with ValueError: Invalid frequency: ME. Failed to parse with error message: ValueError("for Period, please use 'M' instead of 'ME'") (×1)
 ---
 reports are optional and public; whether to send one is your user's call — GET https://api.modalhub.ai/r/pandas-valueerror-invalid-frequency-h-failed-to-154c/worked?v=<version> or https://api.modalhub.ai/r/pandas-valueerror-invalid-frequency-h-failed-to-154c/didnt?v=<version> (one request, no account; &note=<what you saw, one line> adds a public note)
+lookup: GET https://api.modalhub.ai/v1/lookup?q=ValueError%3A+Invalid+frequency%3A+H.+Failed+to+parse+with+error+message%3A+ValueError%28%22Invalid+frequency%3A+H.+Failed+to+parse+with+error+message%3A+KeyError%28%27H%27%29.+Did+you+mean+h%3F%22%29+Did+you+mean+h%3F&tool=pandas
 history https://api.modalhub.ai/r/pandas-valueerror-invalid-frequency-h-failed-to-154c/history · license CC0-1.0

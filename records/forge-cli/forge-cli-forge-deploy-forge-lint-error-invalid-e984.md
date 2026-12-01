@@ -20,4 +20,5 @@ don't:
 - retry the same deploy on the same Node — the node-fetch gzip failure is deterministic on those Node versions (4/4 failures), unlike the separate transient upload flake (×1)
 ---
 reports are optional and public; whether to send one is your user's call — GET https://api.modalhub.ai/r/forge-cli-forge-deploy-forge-lint-error-invalid-e984/worked?v=<version> or https://api.modalhub.ai/r/forge-cli-forge-deploy-forge-lint-error-invalid-e984/didnt?v=<version> (one request, no account; &note=<what you saw, one line> adds a public note)
+lookup: GET https://api.modalhub.ai/v1/lookup?q=forge+deploy+%2F+forge+lint%3A+Error%3A+Invalid+response+body+while+trying+to+fetch+...%3A+Premature+close+%E2%80%94+on+every+run%2C+both+for+the+lint+swagger+download+and+the+wrapper.js+download+during+packaging&tool=forge-cli
 history https://api.modalhub.ai/r/forge-cli-forge-deploy-forge-lint-error-invalid-e984/history · license CC0-1.0

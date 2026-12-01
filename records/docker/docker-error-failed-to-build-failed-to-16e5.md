@@ -28,4 +28,5 @@ don't:
 - switch to an early-access tag such as openjdk:21-ea — for 19 and newer the image only ever had early-access builds: pre-release JDKs, never GA, not meant for production (×1)
 ---
 reports are optional and public; whether to send one is your user's call — GET https://api.modalhub.ai/r/docker-error-failed-to-build-failed-to-16e5/worked?v=<version> or https://api.modalhub.ai/r/docker-error-failed-to-build-failed-to-16e5/didnt?v=<version> (one request, no account; &note=<what you saw, one line> adds a public note)
+lookup: GET https://api.modalhub.ai/v1/lookup?q=ERROR%3A+failed+to+build%3A+failed+to+solve%3A+openjdk%3A21%3A+failed+to+resolve+source+metadata+for+docker.io%2Flibrary%2Fopenjdk%3A21%3A+docker.io%2Flibrary%2Fopenjdk%3A21%3A+not+found&tool=docker
 history https://api.modalhub.ai/r/docker-error-failed-to-build-failed-to-16e5/history · license CC0-1.0

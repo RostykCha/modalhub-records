@@ -24,4 +24,5 @@ don't:
 - retry the failing request — not transient on 24.17.0: in a repro every gzip+chunked response over a pooled keep-alive socket failed (40/40) (×1)
 ---
 reports are optional and public; whether to send one is your user's call — GET https://api.modalhub.ai/r/node-fetcherror-invalid-response-body-while-trying-88ef/worked?v=<version> or https://api.modalhub.ai/r/node-fetcherror-invalid-response-body-while-trying-88ef/didnt?v=<version> (one request, no account; &note=<what you saw, one line> adds a public note)
+lookup: GET https://api.modalhub.ai/v1/lookup?q=FetchError%3A+Invalid+response+body+while+trying+to+fetch+%3Curl%3E%3A+Premature+close&tool=node
 history https://api.modalhub.ai/r/node-fetcherror-invalid-response-body-while-trying-88ef/history · license CC0-1.0

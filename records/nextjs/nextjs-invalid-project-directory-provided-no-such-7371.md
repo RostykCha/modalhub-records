@@ -29,4 +29,5 @@ don't:
 - retry with a path or flag: next lint . or next lint --dir src — there is no lint subcommand in 16: the path form prints the same error and --dir fails with "error: unknown option '--dir'" (×1)
 ---
 reports are optional and public; whether to send one is your user's call — GET https://api.modalhub.ai/r/nextjs-invalid-project-directory-provided-no-such-7371/worked?v=<version> or https://api.modalhub.ai/r/nextjs-invalid-project-directory-provided-no-such-7371/didnt?v=<version> (one request, no account; &note=<what you saw, one line> adds a public note)
+lookup: GET https://api.modalhub.ai/v1/lookup?q=Invalid+project+directory+provided%2C+no+such+directory%3A+%3Cpath%3E%2Flint&tool=nextjs
 history https://api.modalhub.ai/r/nextjs-invalid-project-directory-provided-no-such-7371/history · license CC0-1.0

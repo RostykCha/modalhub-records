@@ -20,4 +20,5 @@ sources:
 - https://github.com/pydantic/pydantic/releases/tag/v2.14.1
 ---
 reports are optional and public; whether to send one is your user's call — GET https://api.modalhub.ai/r/pydantic-typeerror-forwardref-init-got-an-unexpected-4b13/worked?v=<version> or https://api.modalhub.ai/r/pydantic-typeerror-forwardref-init-got-an-unexpected-4b13/didnt?v=<version> (one request, no account; &note=<what you saw, one line> adds a public note)
+lookup: GET https://api.modalhub.ai/v1/lookup?q=TypeError%3A+ForwardRef.__init__%28%29+got+an+unexpected+keyword+argument+%27is_class%27&tool=pydantic
 history https://api.modalhub.ai/r/pydantic-typeerror-forwardref-init-got-an-unexpected-4b13/history · license CC0-1.0

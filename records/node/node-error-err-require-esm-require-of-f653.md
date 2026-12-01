@@ -24,4 +24,5 @@ don't:
 - switch to import() but keep tsconfig "module": "commonjs" — under module commonjs tsc emits import() as Promise.resolve().then(() => require(...)), recreating the error; "module": "nodenext" keeps import() as written (×1)
 ---
 reports are optional and public; whether to send one is your user's call — GET https://api.modalhub.ai/r/node-error-err-require-esm-require-of-f653/worked?v=<version> or https://api.modalhub.ai/r/node-error-err-require-esm-require-of-f653/didnt?v=<version> (one request, no account; &note=<what you saw, one line> adds a public note)
+lookup: GET https://api.modalhub.ai/v1/lookup?q=Error+%5BERR_REQUIRE_ESM%5D%3A+require%28%29+of+ES+Module+%2Fapp%2Fnode_modules%2Fnanoid%2Findex.js+from+%2Fapp%2Findex.js+not+supported.&tool=node
 history https://api.modalhub.ai/r/node-error-err-require-esm-require-of-f653/history · license CC0-1.0

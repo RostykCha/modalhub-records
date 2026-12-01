@@ -27,4 +27,5 @@ don't:
 - pass the URL as datasourceUrl or datasources in the PrismaClient constructor — Prisma 7 removed both options; the constructor throws Unknown property datasourceUrl provided to PrismaClient constructor (×1)
 ---
 reports are optional and public; whether to send one is your user's call — GET https://api.modalhub.ai/r/prisma-prismaclientconstructorvalidationerror-using-engine-type-client-7014/worked?v=<version> or https://api.modalhub.ai/r/prisma-prismaclientconstructorvalidationerror-using-engine-type-client-7014/didnt?v=<version> (one request, no account; &note=<what you saw, one line> adds a public note)
+lookup: GET https://api.modalhub.ai/v1/lookup?q=PrismaClientConstructorValidationError%3A+Using+engine+type+%22client%22+requires+either+%22adapter%22+or+%22accelerateUrl%22+to+be+provided+to+PrismaClient+constructor.&tool=prisma
 history https://api.modalhub.ai/r/prisma-prismaclientconstructorvalidationerror-using-engine-type-client-7014/history · license CC0-1.0

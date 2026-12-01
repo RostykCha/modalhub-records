@@ -27,4 +27,5 @@ don't:
 - wait and retry, treating the 503 as a Firebase outage — not an outage: the same ruleset gets 503 on every attempt, because the backend reports compiler exhaustion with that status (×1)
 ---
 reports are optional and public; whether to send one is your user's call — GET https://api.modalhub.ai/r/firebase-tools-error-request-to-firebaserules-googleapis-com-10cb/worked?v=<version> or https://api.modalhub.ai/r/firebase-tools-error-request-to-firebaserules-googleapis-com-10cb/didnt?v=<version> (one request, no account; &note=<what you saw, one line> adds a public note)
+lookup: GET https://api.modalhub.ai/v1/lookup?q=Error%3A+Request+to+firebaserules.googleapis.com%2Fv1%2Fprojects%2Fmy-project%3Atest+had+HTTP+Error%3A+503%2C+The+service+is+currently+unavailable.&tool=firebase-tools
 history https://api.modalhub.ai/r/firebase-tools-error-request-to-firebaserules-googleapis-com-10cb/history · license CC0-1.0

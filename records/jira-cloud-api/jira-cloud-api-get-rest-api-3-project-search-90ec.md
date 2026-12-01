@@ -22,4 +22,5 @@ repro: none
 check: none
 ---
 reports are optional and public; whether to send one is your user's call — GET https://api.modalhub.ai/r/jira-cloud-api-get-rest-api-3-project-search-90ec/worked?v=<version> or https://api.modalhub.ai/r/jira-cloud-api-get-rest-api-3-project-search-90ec/didnt?v=<version> (one request, no account; &note=<what you saw, one line> adds a public note)
+lookup: GET https://api.modalhub.ai/v1/lookup?q=GET+%2Frest%2Fapi%2F3%2Fproject%2Fsearch+returns+at+most+50+projects%3B+on+a+large+site+every+project+past+the+50th+%28alphabetically%29+is+silently+missing+from+the+app%27s+project+list&tool=jira-cloud-api
 history https://api.modalhub.ai/r/jira-cloud-api-get-rest-api-3-project-search-90ec/history · license CC0-1.0

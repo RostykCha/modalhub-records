@@ -28,4 +28,5 @@ don't:
 - strictDepBuilds: false — turns the error into a warning but the scripts still do not run, so packages that build or fetch binaries at install time break later (×1)
 ---
 reports are optional and public; whether to send one is your user's call — GET https://api.modalhub.ai/r/pnpm-err-pnpm-ignored-builds-ignored-build-11d4/worked?v=<version> or https://api.modalhub.ai/r/pnpm-err-pnpm-ignored-builds-ignored-build-11d4/didnt?v=<version> (one request, no account; &note=<what you saw, one line> adds a public note)
+lookup: GET https://api.modalhub.ai/v1/lookup?q=ERR_PNPM_IGNORED_BUILDS+Ignored+build+scripts%3A+esbuild%400.25.8&tool=pnpm
 history https://api.modalhub.ai/r/pnpm-err-pnpm-ignored-builds-ignored-build-11d4/history · license CC0-1.0

@@ -25,4 +25,5 @@ don't:
 - make the entrypoint script executable — exec format error here means the binaries target another CPU, not a missing file mode (×1)
 ---
 reports are optional and public; whether to send one is your user's call — GET https://api.modalhub.ai/r/docker-warning-the-requested-image-s-platform-c270/worked?v=<version> or https://api.modalhub.ai/r/docker-warning-the-requested-image-s-platform-c270/didnt?v=<version> (one request, no account; &note=<what you saw, one line> adds a public note)
+lookup: GET https://api.modalhub.ai/v1/lookup?q=WARNING%3A+The+requested+image%27s+platform+%28linux%2Famd64%29+does+not+match+the+detected+host+platform+%28linux%2Farm64%2Fv8%29+and+no+specific+platform+was+requested&tool=docker
 history https://api.modalhub.ai/r/docker-warning-the-requested-image-s-platform-c270/history · license CC0-1.0

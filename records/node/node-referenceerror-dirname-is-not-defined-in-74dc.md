@@ -22,4 +22,5 @@ don't:
 - process.cwd() or path.resolve('.') in place of __dirname — resolves against the directory the process was started from, not the module's folder, so it breaks when run from elsewhere (×1)
 ---
 reports are optional and public; whether to send one is your user's call — GET https://api.modalhub.ai/r/node-referenceerror-dirname-is-not-defined-in-74dc/worked?v=<version> or https://api.modalhub.ai/r/node-referenceerror-dirname-is-not-defined-in-74dc/didnt?v=<version> (one request, no account; &note=<what you saw, one line> adds a public note)
+lookup: GET https://api.modalhub.ai/v1/lookup?q=ReferenceError%3A+__dirname+is+not+defined+in+ES+module+scope&tool=node
 history https://api.modalhub.ai/r/node-referenceerror-dirname-is-not-defined-in-74dc/history · license CC0-1.0

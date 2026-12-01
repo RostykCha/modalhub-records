@@ -25,4 +25,5 @@ don't:
 - docker system prune --volumes — also deletes unused anonymous volumes, which can hold database data; builder prune frees the cache without touching data (×1)
 ---
 reports are optional and public; whether to send one is your user's call — GET https://api.modalhub.ai/r/docker-error-failed-to-solve-failed-to-dd27/worked?v=<version> or https://api.modalhub.ai/r/docker-error-failed-to-solve-failed-to-dd27/didnt?v=<version> (one request, no account; &note=<what you saw, one line> adds a public note)
+lookup: GET https://api.modalhub.ai/v1/lookup?q=ERROR%3A+failed+to+solve%3A+failed+to+read+dockerfile%3A+failed+to+create+temp+dir%3A+mkdir+%2Fvar%2Flib%2Fdocker%2Ftmp%2Fbuildkit-mount1596176744%3A+no+space+left+on+device&tool=docker
 history https://api.modalhub.ai/r/docker-error-failed-to-solve-failed-to-dd27/history · license CC0-1.0

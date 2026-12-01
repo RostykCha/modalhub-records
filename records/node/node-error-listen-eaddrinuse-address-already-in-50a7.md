@@ -25,4 +25,5 @@ don't:
 - rerun the start command until it binds — the port stays taken until the owning process exits; a retry changes nothing (×1)
 ---
 reports are optional and public; whether to send one is your user's call — GET https://api.modalhub.ai/r/node-error-listen-eaddrinuse-address-already-in-50a7/worked?v=<version> or https://api.modalhub.ai/r/node-error-listen-eaddrinuse-address-already-in-50a7/didnt?v=<version> (one request, no account; &note=<what you saw, one line> adds a public note)
+lookup: GET https://api.modalhub.ai/v1/lookup?q=Error%3A+listen+EADDRINUSE%3A+address+already+in+use+%3A%3A%3A3000&tool=node
 history https://api.modalhub.ai/r/node-error-listen-eaddrinuse-address-already-in-50a7/history · license CC0-1.0

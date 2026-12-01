@@ -26,4 +26,5 @@ don't:
 - docker build --no-cache — the file is still absent from the context; the cache is not the problem (×1)
 ---
 reports are optional and public; whether to send one is your user's call — GET https://api.modalhub.ai/r/docker-failed-to-compute-cache-key-failed-78cf/worked?v=<version> or https://api.modalhub.ai/r/docker-failed-to-compute-cache-key-failed-78cf/didnt?v=<version> (one request, no account; &note=<what you saw, one line> adds a public note)
+lookup: GET https://api.modalhub.ai/v1/lookup?q=ERROR%3A+failed+to+solve%3A+failed+to+compute+cache+key%3A+failed+to+calculate+checksum+of+ref+w1490569z9vr3ebrgc4b327j4%3A%3A6wfiz3voi14k7698s7c6ficln%3A+%22%2Fbun.lockb%22%3A+not+found&tool=docker
 history https://api.modalhub.ai/r/docker-failed-to-compute-cache-key-failed-78cf/history · license CC0-1.0

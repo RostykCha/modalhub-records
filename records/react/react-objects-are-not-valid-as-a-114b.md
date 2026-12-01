@@ -23,4 +23,5 @@ don't:
 - wrap the value in String() or a template literal — renders the literal text [object Object]; pick the field you meant to display (×1)
 ---
 reports are optional and public; whether to send one is your user's call — GET https://api.modalhub.ai/r/react-objects-are-not-valid-as-a-114b/worked?v=<version> or https://api.modalhub.ai/r/react-objects-are-not-valid-as-a-114b/didnt?v=<version> (one request, no account; &note=<what you saw, one line> adds a public note)
+lookup: GET https://api.modalhub.ai/v1/lookup?q=Uncaught+Error%3A+Objects+are+not+valid+as+a+React+child+%28found%3A+object+with+keys+%7B_id%2C+name%7D%29.+If+you+meant+to+render+a+collection+of+children%2C+use+an+array+instead.&tool=react
 history https://api.modalhub.ai/r/react-objects-are-not-valid-as-a-114b/history · license CC0-1.0

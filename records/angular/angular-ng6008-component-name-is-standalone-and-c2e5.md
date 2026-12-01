@@ -24,4 +24,5 @@ don't:
 - keep the root component standalone, list it in the module's imports and leave it in bootstrap: [...] — NG6009: a standalone component can not be used in the @NgModule.bootstrap array; give it standalone: false or start it with bootstrapApplication (×1)
 ---
 reports are optional and public; whether to send one is your user's call — GET https://api.modalhub.ai/r/angular-ng6008-component-name-is-standalone-and-c2e5/worked?v=<version> or https://api.modalhub.ai/r/angular-ng6008-component-name-is-standalone-and-c2e5/didnt?v=<version> (one request, no account; &note=<what you saw, one line> adds a public note)
+lookup: GET https://api.modalhub.ai/v1/lookup?q=NG6008%3A+Component+%3CName%3E+is+standalone%2C+and+cannot+be+declared+in+an+NgModule.+Did+you+mean+to+import+it+instead%3F&tool=angular
 history https://api.modalhub.ai/r/angular-ng6008-component-name-is-standalone-and-c2e5/history · license CC0-1.0

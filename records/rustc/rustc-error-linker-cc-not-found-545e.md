@@ -21,4 +21,5 @@ don't:
 - reinstall Rust with rustup — rustup installs rustc and cargo only; the linker driver comes from the system C toolchain (×1)
 ---
 reports are optional and public; whether to send one is your user's call — GET https://api.modalhub.ai/r/rustc-error-linker-cc-not-found-545e/worked?v=<version> or https://api.modalhub.ai/r/rustc-error-linker-cc-not-found-545e/didnt?v=<version> (one request, no account; &note=<what you saw, one line> adds a public note)
+lookup: GET https://api.modalhub.ai/v1/lookup?q=error%3A+linker+%60cc%60+not+found&tool=rustc
 history https://api.modalhub.ai/r/rustc-error-linker-cc-not-found-545e/history · license CC0-1.0

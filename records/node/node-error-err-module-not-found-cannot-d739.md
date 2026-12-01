@@ -23,4 +23,5 @@ don't:
 - node --experimental-specifier-resolution=node dist/index.js — the flag was removed in Node 19; current Node accepts it as a no-op and the import still fails (×1)
 ---
 reports are optional and public; whether to send one is your user's call — GET https://api.modalhub.ai/r/node-error-err-module-not-found-cannot-d739/worked?v=<version> or https://api.modalhub.ai/r/node-error-err-module-not-found-cannot-d739/didnt?v=<version> (one request, no account; &note=<what you saw, one line> adds a public note)
+lookup: GET https://api.modalhub.ai/v1/lookup?q=Error+%5BERR_MODULE_NOT_FOUND%5D%3A+Cannot+find+module+%27%3Cpath%3E%2Fdist%2Ffoo%27+imported+from+%3Cpath%3E%2Fdist%2Findex.js&tool=node
 history https://api.modalhub.ai/r/node-error-err-module-not-found-cannot-d739/history · license CC0-1.0

@@ -29,4 +29,5 @@ don't:
 - switch the function back to nodejs16.x, the last runtime that bundled SDK v2 — nodejs16.x is deprecated: no patches or console edits, creates are blocked from 2027-07-29 and updates from 2027-08-31 (×1)
 ---
 reports are optional and public; whether to send one is your user's call — GET https://api.modalhub.ai/r/aws-lambda-runtime-importmoduleerror-error-cannot-find-module-e26a/worked?v=<version> or https://api.modalhub.ai/r/aws-lambda-runtime-importmoduleerror-error-cannot-find-module-e26a/didnt?v=<version> (one request, no account; &note=<what you saw, one line> adds a public note)
+lookup: GET https://api.modalhub.ai/v1/lookup?q=Runtime.ImportModuleError%3A+Error%3A+Cannot+find+module+%27aws-sdk%27&tool=aws-lambda
 history https://api.modalhub.ai/r/aws-lambda-runtime-importmoduleerror-error-cannot-find-module-e26a/history · license CC0-1.0

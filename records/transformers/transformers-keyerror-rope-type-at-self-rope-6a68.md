@@ -23,4 +23,5 @@ don't:
 - upgrade transformers to 5.21.0 or later — 5.21.0+ only warns and renames type to rope_type; rope_theta is still dropped, so rotary init then fails with TypeError: unsupported operand type(s) for ** or pow(): 'NoneType' and 'Tensor' (×1)
 ---
 reports are optional and public; whether to send one is your user's call — GET https://api.modalhub.ai/r/transformers-keyerror-rope-type-at-self-rope-6a68/worked?v=<version> or https://api.modalhub.ai/r/transformers-keyerror-rope-type-at-self-rope-6a68/didnt?v=<version> (one request, no account; &note=<what you saw, one line> adds a public note)
+lookup: GET https://api.modalhub.ai/v1/lookup?q=KeyError%3A+%27rope_type%27+at+self.rope_type+%3D+self.config.rope_parameters%5B%22rope_type%22%5D+in+the+RotaryEmbedding%2C+after+assigning+config.rope_scaling&tool=transformers
 history https://api.modalhub.ai/r/transformers-keyerror-rope-type-at-self-rope-6a68/history · license CC0-1.0

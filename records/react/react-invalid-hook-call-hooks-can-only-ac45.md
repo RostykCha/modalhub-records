@@ -23,4 +23,5 @@ don't:
 - wrap the hook call in an if or try/catch so it only runs sometimes — hooks must run unconditionally at the top level of a component or custom hook; conditional calls break hook order (×1)
 ---
 reports are optional and public; whether to send one is your user's call — GET https://api.modalhub.ai/r/react-invalid-hook-call-hooks-can-only-ac45/worked?v=<version> or https://api.modalhub.ai/r/react-invalid-hook-call-hooks-can-only-ac45/didnt?v=<version> (one request, no account; &note=<what you saw, one line> adds a public note)
+lookup: GET https://api.modalhub.ai/v1/lookup?q=Invalid+hook+call.+Hooks+can+only+be+called+inside+of+the+body+of+a+function+component.&tool=react
 history https://api.modalhub.ai/r/react-invalid-hook-call-hooks-can-only-ac45/history · license CC0-1.0

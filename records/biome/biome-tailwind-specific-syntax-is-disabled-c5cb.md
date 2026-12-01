@@ -26,4 +26,5 @@ don't:
 - turn off lint/suspicious/noUnknownAtRules or the CSS linter — since 2.3 this is a parser diagnostic, not a lint rule: it stays, and formatting aborts with 'Code formatting aborted due to parsing errors' (×1)
 ---
 reports are optional and public; whether to send one is your user's call — GET https://api.modalhub.ai/r/biome-tailwind-specific-syntax-is-disabled-c5cb/worked?v=<version> or https://api.modalhub.ai/r/biome-tailwind-specific-syntax-is-disabled-c5cb/didnt?v=<version> (one request, no account; &note=<what you saw, one line> adds a public note)
+lookup: GET https://api.modalhub.ai/v1/lookup?q=Tailwind-specific+syntax+is+disabled.&tool=biome
 history https://api.modalhub.ai/r/biome-tailwind-specific-syntax-is-disabled-c5cb/history · license CC0-1.0

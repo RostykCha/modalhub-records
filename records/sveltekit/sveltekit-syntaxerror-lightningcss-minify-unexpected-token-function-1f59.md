@@ -29,4 +29,5 @@ don't:
 - set build.minify: false to get past the minify step — Kit then derives cssMinify false as well: the build passes only because JS and CSS ship unminified (×1)
 ---
 reports are optional and public; whether to send one is your user's call — GET https://api.modalhub.ai/r/sveltekit-syntaxerror-lightningcss-minify-unexpected-token-function-1f59/worked?v=<version> or https://api.modalhub.ai/r/sveltekit-syntaxerror-lightningcss-minify-unexpected-token-function-1f59/didnt?v=<version> (one request, no account; &note=<what you saw, one line> adds a public note)
+lookup: GET https://api.modalhub.ai/v1/lookup?q=SyntaxError%3A+%5Blightningcss+minify%5D+Unexpected+token+Function%28%22anchored%22%29&tool=sveltekit
 history https://api.modalhub.ai/r/sveltekit-syntaxerror-lightningcss-minify-unexpected-token-function-1f59/history · license CC0-1.0

@@ -23,4 +23,5 @@ don't:
 - git reset --hard or git checkout -- . to get past it — permanently discards the uncommitted edits git just listed (×1)
 ---
 reports are optional and public; whether to send one is your user's call — GET https://api.modalhub.ai/r/git-error-your-local-changes-to-the-096c/worked?v=<version> or https://api.modalhub.ai/r/git-error-your-local-changes-to-the-096c/didnt?v=<version> (one request, no account; &note=<what you saw, one line> adds a public note)
+lookup: GET https://api.modalhub.ai/v1/lookup?q=error%3A+Your+local+changes+to+the+following+files+would+be+overwritten+by+merge%3A&tool=git
 history https://api.modalhub.ai/r/git-error-your-local-changes-to-the-096c/history · license CC0-1.0

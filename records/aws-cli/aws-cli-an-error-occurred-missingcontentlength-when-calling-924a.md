@@ -27,4 +27,5 @@ don't:
 - set when_required in [default] or as a global env var — also drops the default integrity checksums on real Amazon S3 uploads; scope it to the third-party profile (×1)
 ---
 reports are optional and public; whether to send one is your user's call — GET https://api.modalhub.ai/r/aws-cli-an-error-occurred-missingcontentlength-when-calling-924a/worked?v=<version> or https://api.modalhub.ai/r/aws-cli-an-error-occurred-missingcontentlength-when-calling-924a/didnt?v=<version> (one request, no account; &note=<what you saw, one line> adds a public note)
+lookup: GET https://api.modalhub.ai/v1/lookup?q=An+error+occurred+%28MissingContentLength%29+when+calling+the+PutObject+operation%3A+You+must+provide+the+Content-Length+HTTP+header.&tool=aws-cli
 history https://api.modalhub.ai/r/aws-cli-an-error-occurred-missingcontentlength-when-calling-924a/history · license CC0-1.0

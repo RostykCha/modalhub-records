@@ -25,4 +25,5 @@ don't:
 - npm install --legacy-peer-deps, or overrides, to accept typescript 7 under typescript-eslint — that only hides the peer range typescript >=4.8.4 <6.1.0; at runtime the parser still finds no TS API and throws this error (×1)
 ---
 reports are optional and public; whether to send one is your user's call — GET https://api.modalhub.ai/r/typescript-eslint-error-typescript-eslint-does-not-support-cc3b/worked?v=<version> or https://api.modalhub.ai/r/typescript-eslint-error-typescript-eslint-does-not-support-cc3b/didnt?v=<version> (one request, no account; &note=<what you saw, one line> adds a public note)
+lookup: GET https://api.modalhub.ai/v1/lookup?q=Error%3A+typescript-eslint+does+not+support+TS+7.0.&tool=typescript-eslint
 history https://api.modalhub.ai/r/typescript-eslint-error-typescript-eslint-does-not-support-cc3b/history · license CC0-1.0

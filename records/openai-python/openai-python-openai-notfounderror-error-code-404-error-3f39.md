@@ -26,4 +26,5 @@ don't:
 - switch to gpt-4o, gpt-4o-mini or gpt-4.1 — OpenAI removes GPT-4o, GPT-4o mini, GPT-4.1 and GPT-4.1 mini on 2027-01-14 (listed substitute gpt-6-luna), so the 404 comes back (×1)
 ---
 reports are optional and public; whether to send one is your user's call — GET https://api.modalhub.ai/r/openai-python-openai-notfounderror-error-code-404-error-3f39/worked?v=<version> or https://api.modalhub.ai/r/openai-python-openai-notfounderror-error-code-404-error-3f39/didnt?v=<version> (one request, no account; &note=<what you saw, one line> adds a public note)
+lookup: GET https://api.modalhub.ai/v1/lookup?q=openai.NotFoundError%3A+Error+code%3A+404+-+%7B%27error%27%3A+%7B%27message%27%3A+%27The+model+%60gpt-3.5-turbo%60+has+been+deprecated%2C+learn+more+here%3A+%3Curl%3E%27%2C+%27type%27%3A+%27invalid_request_error%27%2C+%27param%27%3A+None%2C+%27code%27%3A+%27model_not_found%27%7D%7D&tool=openai-python
 history https://api.modalhub.ai/r/openai-python-openai-notfounderror-error-code-404-error-3f39/history · license CC0-1.0

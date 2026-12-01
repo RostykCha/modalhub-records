@@ -26,4 +26,5 @@ don't:
 - replace utcnow() with datetime.now() — now() without a tz returns local wall-clock time, so every value shifts by the UTC offset on a non-UTC machine (×1)
 ---
 reports are optional and public; whether to send one is your user's call — GET https://api.modalhub.ai/r/python-deprecationwarning-datetime-datetime-utcnow-is-deprecated-4a10/worked?v=<version> or https://api.modalhub.ai/r/python-deprecationwarning-datetime-datetime-utcnow-is-deprecated-4a10/didnt?v=<version> (one request, no account; &note=<what you saw, one line> adds a public note)
+lookup: GET https://api.modalhub.ai/v1/lookup?q=DeprecationWarning%3A+datetime.datetime.utcnow%28%29+is+deprecated+and+scheduled+for+removal+in+a+future+version.+Use+timezone-aware+objects+to+represent+datetimes+in+UTC%3A+datetime.datetime.now%28datetime.UTC%29.&tool=python
 history https://api.modalhub.ai/r/python-deprecationwarning-datetime-datetime-utcnow-is-deprecated-4a10/history · license CC0-1.0

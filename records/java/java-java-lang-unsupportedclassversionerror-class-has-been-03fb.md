@@ -23,4 +23,5 @@ don't:
 - javac -source 11 -target 11 on the newer JDK — without --system it still compiles against the newer JDK's class library, so APIs added after 11 compile, then fail at runtime with NoSuchMethodError; use --release (×1)
 ---
 reports are optional and public; whether to send one is your user's call — GET https://api.modalhub.ai/r/java-java-lang-unsupportedclassversionerror-class-has-been-03fb/worked?v=<version> or https://api.modalhub.ai/r/java-java-lang-unsupportedclassversionerror-class-has-been-03fb/didnt?v=<version> (one request, no account; &note=<what you saw, one line> adds a public note)
+lookup: GET https://api.modalhub.ai/v1/lookup?q=java.lang.UnsupportedClassVersionError%3A+org%2Fsonar%2Fbatch%2Fbootstrapper%2FEnvironmentInformation+has+been+compiled+by+a+more+recent+version+of+the+Java+Runtime+%28class+file+version+61.0%29%2C+this+version+of+the+Java+Runtime+only+recognizes+class+file+versions+up+to+55.0&tool=java
 history https://api.modalhub.ai/r/java-java-lang-unsupportedclassversionerror-class-has-been-03fb/history · license CC0-1.0

@@ -25,4 +25,5 @@ don't:
 - set "type": "module" in the repo-root package.json while a nested package.json sits closer to the file — Node uses the nearest package.json up the tree; the nested one (often dist/ or a workspace package) keeps deciding the module type (×1)
 ---
 reports are optional and public; whether to send one is your user's call — GET https://api.modalhub.ai/r/node-syntaxerror-cannot-use-import-statement-outside-9fcc/worked?v=<version> or https://api.modalhub.ai/r/node-syntaxerror-cannot-use-import-statement-outside-9fcc/didnt?v=<version> (one request, no account; &note=<what you saw, one line> adds a public note)
+lookup: GET https://api.modalhub.ai/v1/lookup?q=SyntaxError%3A+Cannot+use+import+statement+outside+a+module&tool=node
 history https://api.modalhub.ai/r/node-syntaxerror-cannot-use-import-statement-outside-9fcc/history · license CC0-1.0

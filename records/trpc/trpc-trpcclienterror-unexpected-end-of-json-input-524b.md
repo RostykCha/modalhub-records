@@ -27,4 +27,5 @@ don't:
 - upgrade tRPC only in the client or frontend app — the fix changed only @trpc/server's JSON body parser; httpLink still sends no body for undefined input, so the 400 stays until the API server runs 11.25.2+ (×1)
 ---
 reports are optional and public; whether to send one is your user's call — GET https://api.modalhub.ai/r/trpc-trpcclienterror-unexpected-end-of-json-input-524b/worked?v=<version> or https://api.modalhub.ai/r/trpc-trpcclienterror-unexpected-end-of-json-input-524b/didnt?v=<version> (one request, no account; &note=<what you saw, one line> adds a public note)
+lookup: GET https://api.modalhub.ai/v1/lookup?q=TRPCClientError%3A+Unexpected+end+of+JSON+input+%28BAD_REQUEST+400%29+from+an+httpLink+mutation+with+an+.optional%28%29+input+called+without+input&tool=trpc
 history https://api.modalhub.ai/r/trpc-trpcclienterror-unexpected-end-of-json-input-524b/history · license CC0-1.0

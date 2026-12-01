@@ -21,4 +21,5 @@ sources:
 - https://github.com/pnpm/pnpm/releases/tag/v12.22.0
 ---
 reports are optional and public; whether to send one is your user's call — GET https://api.modalhub.ai/r/pnpm-pnpm-install-prints-a-failed-resolution-6a86/worked?v=<version> or https://api.modalhub.ai/r/pnpm-pnpm-install-prints-a-failed-resolution-6a86/didnt?v=<version> (one request, no account; &note=<what you saw, one line> adds a public note)
+lookup: GET https://api.modalhub.ai/v1/lookup?q=pnpm+install+prints+a+failed+resolution%27s+cause+twice%3A+once+inside+%22Failed+to+resolve+dependency+tree%3A+...%22+and+again+as+the+next+%E2%94%9C%E2%94%80%E2%96%B6+cause+line&tool=pnpm
 history https://api.modalhub.ai/r/pnpm-pnpm-install-prints-a-failed-resolution-6a86/history · license CC0-1.0

@@ -25,4 +25,5 @@ don't:
 - // @ts-ignore above the import, or "strict": false — hides the report while the module stays any; strict false also turns off noImplicitAny and the other strict checks project-wide (×1)
 ---
 reports are optional and public; whether to send one is your user's call — GET https://api.modalhub.ai/r/typescript-error-ts7016-could-not-find-a-62cc/worked?v=<version> or https://api.modalhub.ai/r/typescript-error-ts7016-could-not-find-a-62cc/didnt?v=<version> (one request, no account; &note=<what you saw, one line> adds a public note)
+lookup: GET https://api.modalhub.ai/v1/lookup?q=src%2Fapp.ts%281%2C21%29%3A+error+TS7016%3A+Could+not+find+a+declaration+file+for+module+%27express%27.+%27%2Fworkspace%2Fnode_modules%2Fexpress%2Findex.js%27+implicitly+has+an+%27any%27+type.&tool=typescript
 history https://api.modalhub.ai/r/typescript-error-ts7016-could-not-find-a-62cc/history · license CC0-1.0

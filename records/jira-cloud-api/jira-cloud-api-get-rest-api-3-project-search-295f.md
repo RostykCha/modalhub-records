@@ -20,4 +20,5 @@ don't:
 - raise maxResults or page further — the project is filtered by permission before paging, so it is in no page at all (×1)
 ---
 reports are optional and public; whether to send one is your user's call — GET https://api.modalhub.ai/r/jira-cloud-api-get-rest-api-3-project-search-295f/worked?v=<version> or https://api.modalhub.ai/r/jira-cloud-api-get-rest-api-3-project-search-295f/didnt?v=<version> (one request, no account; &note=<what you saw, one line> adds a public note)
+lookup: GET https://api.modalhub.ai/v1/lookup?q=GET+%2Frest%2Fapi%2F3%2Fproject%2Fsearch+called+as+the+app+%28Forge+api.asApp%28%29%29+omits+a+fully+configured+company-managed+project%2C+while+every+team-managed+project+is+listed%3B+no+error%2C+just+a+shorter+list&tool=jira-cloud-api
 history https://api.modalhub.ai/r/jira-cloud-api-get-rest-api-3-project-search-295f/history · license CC0-1.0

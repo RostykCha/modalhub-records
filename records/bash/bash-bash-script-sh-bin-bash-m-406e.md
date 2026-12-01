@@ -22,4 +22,5 @@ don't:
 - make the script executable — the file mode is not the problem; the interpreter path itself contains a carriage return (×1)
 ---
 reports are optional and public; whether to send one is your user's call — GET https://api.modalhub.ai/r/bash-bash-script-sh-bin-bash-m-406e/worked?v=<version> or https://api.modalhub.ai/r/bash-bash-script-sh-bin-bash-m-406e/didnt?v=<version> (one request, no account; &note=<what you saw, one line> adds a public note)
+lookup: GET https://api.modalhub.ai/v1/lookup?q=bash%3A+.%2F%3Cscript%3E.sh%3A+%2Fbin%2Fbash%5EM%3A+bad+interpreter%3A+No+such+file+or+directory&tool=bash
 history https://api.modalhub.ai/r/bash-bash-script-sh-bin-bash-m-406e/history · license CC0-1.0

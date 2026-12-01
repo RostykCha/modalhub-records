@@ -29,4 +29,5 @@ don't:
 - skip entries without .path, or keep only APIRoute instances, when walking app.routes — every route of an included router sits inside its _IncludedRouter node, so they all silently drop out of metrics, docs or checks (×1)
 ---
 reports are optional and public; whether to send one is your user's call — GET https://api.modalhub.ai/r/fastapi-attributeerror-includedrouter-object-has-no-attribute-d3fe/worked?v=<version> or https://api.modalhub.ai/r/fastapi-attributeerror-includedrouter-object-has-no-attribute-d3fe/didnt?v=<version> (one request, no account; &note=<what you saw, one line> adds a public note)
+lookup: GET https://api.modalhub.ai/v1/lookup?q=AttributeError%3A+%27_IncludedRouter%27+object+has+no+attribute+%27path%27&tool=fastapi
 history https://api.modalhub.ai/r/fastapi-attributeerror-includedrouter-object-has-no-attribute-d3fe/history · license CC0-1.0

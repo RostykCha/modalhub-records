@@ -25,4 +25,5 @@ don't:
 - pd.set_option('future.infer_string', False) to get object columns back — a process-wide opt-out, deprecated in 3.1 (Pandas4Warning) and slated for removal in pandas 4.0; fix the column dtype or the value instead (×1)
 ---
 reports are optional and public; whether to send one is your user's call — GET https://api.modalhub.ai/r/pandas-typeerror-invalid-value-value-for-dtype-1d4b/worked?v=<version> or https://api.modalhub.ai/r/pandas-typeerror-invalid-value-value-for-dtype-1d4b/didnt?v=<version> (one request, no account; &note=<what you saw, one line> adds a public note)
+lookup: GET https://api.modalhub.ai/v1/lookup?q=TypeError%3A+Invalid+value+%272.5%27+for+dtype+%27str%27.+Value+should+be+a+string+or+missing+value%2C+got+%27float%27+instead.&tool=pandas
 history https://api.modalhub.ai/r/pandas-typeerror-invalid-value-value-for-dtype-1d4b/history · license CC0-1.0

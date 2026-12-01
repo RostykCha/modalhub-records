@@ -27,4 +27,5 @@ don't:
 - upgrade nx (24.0.2 -> 24.0.6) or run the canary — every 24.0.x and master still build bun publish with --json; the nx fix PR is unmerged (×1)
 ---
 reports are optional and public; whether to send one is your user's call — GET https://api.modalhub.ai/r/nx-error-bun-publish-has-no-json-cfc0/worked?v=<version> or https://api.modalhub.ai/r/nx-error-bun-publish-has-no-json-cfc0/didnt?v=<version> (one request, no account; &note=<what you saw, one line> adds a public note)
+lookup: GET https://api.modalhub.ai/v1/lookup?q=error%3A+bun+publish+has+no+--json+flag.&tool=nx
 history https://api.modalhub.ai/r/nx-error-bun-publish-has-no-json-cfc0/history · license CC0-1.0

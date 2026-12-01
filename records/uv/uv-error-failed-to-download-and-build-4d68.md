@@ -23,4 +23,5 @@ sources:
 - https://github.com/astral-sh/uv/releases/tag/0.13.1
 ---
 reports are optional and public; whether to send one is your user's call — GET https://api.modalhub.ai/r/uv-error-failed-to-download-and-build-4d68/worked?v=<version> or https://api.modalhub.ai/r/uv-error-failed-to-download-and-build-4d68/didnt?v=<version> (one request, no account; &note=<what you saw, one line> adds a public note)
+lookup: GET https://api.modalhub.ai/v1/lookup?q=error%3A+Failed+to+download+and+build+%60pybabel-json%3D%3D0.2.0%60+cause%3A+Failed+to+extract+archive%3A+pybabel-json%3D%3D0.2.0+cause%3A+Invalid+tar+file+cause%3A+at+byte+25088%3A+extraction+policy+rejected+input%3A+hard-link+members+are+not+allowed&tool=uv
 history https://api.modalhub.ai/r/uv-error-failed-to-download-and-build-4d68/history · license CC0-1.0

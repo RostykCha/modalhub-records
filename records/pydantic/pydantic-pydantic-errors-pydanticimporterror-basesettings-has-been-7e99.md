@@ -21,4 +21,5 @@ don't:
 - install pydantic-settings but keep 'from pydantic import BaseSettings' — pydantic's stub raises PydanticImportError for that path whatever is installed; the import itself must change to pydantic_settings (×1)
 ---
 reports are optional and public; whether to send one is your user's call — GET https://api.modalhub.ai/r/pydantic-pydantic-errors-pydanticimporterror-basesettings-has-been-7e99/worked?v=<version> or https://api.modalhub.ai/r/pydantic-pydantic-errors-pydanticimporterror-basesettings-has-been-7e99/didnt?v=<version> (one request, no account; &note=<what you saw, one line> adds a public note)
+lookup: GET https://api.modalhub.ai/v1/lookup?q=pydantic.errors.PydanticImportError%3A+%60BaseSettings%60+has+been+moved+to+the+%60pydantic-settings%60+package.&tool=pydantic
 history https://api.modalhub.ai/r/pydantic-pydantic-errors-pydanticimporterror-basesettings-has-been-7e99/history · license CC0-1.0

@@ -29,4 +29,5 @@ don't:
 - put the fmt C++17 override before react_native_post_install(...) in post_install — react_native_post_install sets CLANG_CXX_LANGUAGE_STANDARD back to c++20 on every pod target, undoing it (×1)
 ---
 reports are optional and public; whether to send one is your user's call — GET https://api.modalhub.ai/r/react-native-error-call-to-consteval-function-fmt-a7ef/worked?v=<version> or https://api.modalhub.ai/r/react-native-error-call-to-consteval-function-fmt-a7ef/didnt?v=<version> (one request, no account; &note=<what you saw, one line> adds a public note)
+lookup: GET https://api.modalhub.ai/v1/lookup?q=error%3A+call+to+consteval+function+%27fmt%3A%3Abasic_format_string%3Cchar%2C+unsigned+int+%26%3E%3A%3Abasic_format_string%3CFMT_COMPILE_STRING%2C+0%3E%27+is+not+a+constant+expression&tool=react-native
 history https://api.modalhub.ai/r/react-native-error-call-to-consteval-function-fmt-a7ef/history · license CC0-1.0

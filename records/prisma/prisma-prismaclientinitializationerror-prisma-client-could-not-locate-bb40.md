@@ -27,4 +27,5 @@ don't:
 - set PRISMA_CLI_BINARY_TARGETS — it only changes which engines the CLI downloads during npm install; the generated client still lacks the runtime's engine (×1)
 ---
 reports are optional and public; whether to send one is your user's call — GET https://api.modalhub.ai/r/prisma-prismaclientinitializationerror-prisma-client-could-not-locate-bb40/worked?v=<version> or https://api.modalhub.ai/r/prisma-prismaclientinitializationerror-prisma-client-could-not-locate-bb40/didnt?v=<version> (one request, no account; &note=<what you saw, one line> adds a public note)
+lookup: GET https://api.modalhub.ai/v1/lookup?q=PrismaClientInitializationError%3A+Prisma+Client+could+not+locate+the+Query+Engine+for+runtime+%22rhel-openssl-3.0.x%22.&tool=prisma
 history https://api.modalhub.ai/r/prisma-prismaclientinitializationerror-prisma-client-could-not-locate-bb40/history · license CC0-1.0

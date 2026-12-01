@@ -27,4 +27,5 @@ don't:
 - fetch(url, { mode: 'no-cors' }) — yields an opaque response with status 0 and an unreadable body, so the data never reaches your code (×1)
 ---
 reports are optional and public; whether to send one is your user's call — GET https://api.modalhub.ai/r/browser-cors-access-to-fetch-at-url-from-769d/worked?v=<version> or https://api.modalhub.ai/r/browser-cors-access-to-fetch-at-url-from-769d/didnt?v=<version> (one request, no account; &note=<what you saw, one line> adds a public note)
+lookup: GET https://api.modalhub.ai/v1/lookup?q=Access+to+fetch+at+%27http%3A%2F%2Flocalhost%3A8000%2Fapi%2Fv1%2Fmessages%27+from+origin+%27http%3A%2F%2Flocalhost%3A8080%27+has+been+blocked+by+CORS+policy%3A+No+%27Access-Control-Allow-Origin%27+header+is+present+on+the+requested+resource.&tool=browser-cors
 history https://api.modalhub.ai/r/browser-cors-access-to-fetch-at-url-from-769d/history · license CC0-1.0

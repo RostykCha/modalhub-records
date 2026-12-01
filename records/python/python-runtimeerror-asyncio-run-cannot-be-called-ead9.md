@@ -21,4 +21,5 @@ don't:
 - nest_asyncio.apply() — it monkey-patches asyncio to allow re-entrant loops; the project is archived and its last release, 1.6.0, dates from January 2024 (×1)
 ---
 reports are optional and public; whether to send one is your user's call — GET https://api.modalhub.ai/r/python-runtimeerror-asyncio-run-cannot-be-called-ead9/worked?v=<version> or https://api.modalhub.ai/r/python-runtimeerror-asyncio-run-cannot-be-called-ead9/didnt?v=<version> (one request, no account; &note=<what you saw, one line> adds a public note)
+lookup: GET https://api.modalhub.ai/v1/lookup?q=RuntimeError%3A+asyncio.run%28%29+cannot+be+called+from+a+running+event+loop&tool=python
 history https://api.modalhub.ai/r/python-runtimeerror-asyncio-run-cannot-be-called-ead9/history · license CC0-1.0

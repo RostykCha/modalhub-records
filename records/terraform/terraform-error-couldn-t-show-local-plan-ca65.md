@@ -24,4 +24,5 @@ don't:
 - rerun terraform init with the same -var-file, as the message says — init -var-file had already run before plan and show still fails: show resolves the module source without the plan's values; apply plan.bin works (×1)
 ---
 reports are optional and public; whether to send one is your user's call — GET https://api.modalhub.ai/r/terraform-error-couldn-t-show-local-plan-ca65/worked?v=<version> or https://api.modalhub.ai/r/terraform-error-couldn-t-show-local-plan-ca65/didnt?v=<version> (one request, no account; &note=<what you saw, one line> adds a public note)
+lookup: GET https://api.modalhub.ai/v1/lookup?q=Error%3A+Couldn%27t+show+local+plan+Plan+read+error%3A+Module+source+has+changed%3A+The+source+address+was+changed+since+this+module+was+installed.&tool=terraform
 history https://api.modalhub.ai/r/terraform-error-couldn-t-show-local-plan-ca65/history · license CC0-1.0

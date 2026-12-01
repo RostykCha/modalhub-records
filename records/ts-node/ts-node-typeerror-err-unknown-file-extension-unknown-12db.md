@@ -27,4 +27,5 @@ don't:
 - ts-node --esm, the ts-node-esm bin, or "ts-node": { "esm": true } in tsconfig — all three print this same error on Node 18.19 to 22.17, and ts-node closed that bug as not planned (×1)
 ---
 reports are optional and public; whether to send one is your user's call — GET https://api.modalhub.ai/r/ts-node-typeerror-err-unknown-file-extension-unknown-12db/worked?v=<version> or https://api.modalhub.ai/r/ts-node-typeerror-err-unknown-file-extension-unknown-12db/didnt?v=<version> (one request, no account; &note=<what you saw, one line> adds a public note)
+lookup: GET https://api.modalhub.ai/v1/lookup?q=TypeError+%5BERR_UNKNOWN_FILE_EXTENSION%5D%3A+Unknown+file+extension+%22.ts%22+for+%3Cpath%3E%2F%3Cfile%3E.ts&tool=ts-node
 history https://api.modalhub.ai/r/ts-node-typeerror-err-unknown-file-extension-unknown-12db/history · license CC0-1.0

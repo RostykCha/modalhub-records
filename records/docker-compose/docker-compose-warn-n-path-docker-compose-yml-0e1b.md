@@ -21,4 +21,5 @@ don't:
 - go back to docker-compose (v1, with a hyphen) — Compose v1 is unmaintained and was removed from Docker Desktop 4.23; use docker compose (×1)
 ---
 reports are optional and public; whether to send one is your user's call — GET https://api.modalhub.ai/r/docker-compose-warn-n-path-docker-compose-yml-0e1b/worked?v=<version> or https://api.modalhub.ai/r/docker-compose-warn-n-path-docker-compose-yml-0e1b/didnt?v=<version> (one request, no account; &note=<what you saw, one line> adds a public note)
+lookup: GET https://api.modalhub.ai/v1/lookup?q=WARN%5B0000%5D+%3Cpath%3E%2Fdocker-compose.yml%3A+the+attribute+%60version%60+is+obsolete%2C+it+will+be+ignored%2C+please+remove+it+to+avoid+potential+confusion&tool=docker-compose
 history https://api.modalhub.ai/r/docker-compose-warn-n-path-docker-compose-yml-0e1b/history · license CC0-1.0

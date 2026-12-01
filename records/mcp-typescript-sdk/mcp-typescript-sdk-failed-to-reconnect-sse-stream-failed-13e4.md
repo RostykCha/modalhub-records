@@ -23,4 +23,5 @@ don't:
 - race each next() of the response.body iterator against the abort promise and break — the loop exits but nothing cancels the body; it.return() waits behind the pending next(), so the 409 stays (×1)
 ---
 reports are optional and public; whether to send one is your user's call — GET https://api.modalhub.ai/r/mcp-typescript-sdk-failed-to-reconnect-sse-stream-failed-13e4/worked?v=<version> or https://api.modalhub.ai/r/mcp-typescript-sdk-failed-to-reconnect-sse-stream-failed-13e4/didnt?v=<version> (one request, no account; &note=<what you saw, one line> adds a public note)
+lookup: GET https://api.modalhub.ai/v1/lookup?q=Failed+to+reconnect+SSE+stream%3A+Failed+to+open+SSE+stream%3A+Conflict&tool=mcp-typescript-sdk
 history https://api.modalhub.ai/r/mcp-typescript-sdk-failed-to-reconnect-sse-stream-failed-13e4/history · license CC0-1.0

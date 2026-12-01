@@ -24,4 +24,5 @@ don't:
 - upgrade transformers to 5.23.0, the newest release — 5.23.0 still stores and writes into the caller's dict; the copy fix was merged to main after 5.23.0 and is in no release yet (×1)
 ---
 reports are optional and public; whether to send one is your user's call — GET https://api.modalhub.ai/r/transformers-valueerror-max-new-tokens-is-defined-4bc3/worked?v=<version> or https://api.modalhub.ai/r/transformers-valueerror-max-new-tokens-is-defined-4bc3/didnt?v=<version> (one request, no account; &note=<what you saw, one line> adds a public note)
+lookup: GET https://api.modalhub.ai/v1/lookup?q=ValueError%3A+%27max_new_tokens%27+is+defined+twice%2C+once+in+%27generate_kwargs%27+and+once+as+a+direct+parameter%2C+please+use+only+one&tool=transformers
 history https://api.modalhub.ai/r/transformers-valueerror-max-new-tokens-is-defined-4bc3/history · license CC0-1.0

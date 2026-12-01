@@ -21,4 +21,5 @@ don't:
 - // @ts-expect-error on the line — TS 5.9 sees no error there, so the directive itself fails as unused (×1)
 ---
 reports are optional and public; whether to send one is your user's call — GET https://api.modalhub.ai/r/forge-cli-forge-deploy-error-typescript-errors-in-7f5a/worked?v=<version> or https://api.modalhub.ai/r/forge-cli-forge-deploy-error-typescript-errors-in-7f5a/didnt?v=<version> (one request, no account; &note=<what you saw, one line> adds a public note)
+lookup: GET https://api.modalhub.ai/v1/lookup?q=forge+deploy%3A+Error%3A+TypeScript+errors+in+the+app+caused+the+bundling+to+fail.+%5Btsl%5D+ERROR+in+src%2Flib%2Fx.ts%2898%2C17%29+TS2532%3A+Object+is+possibly+%27undefined%27+%E2%80%94+while+npm+run+build+and+tsc+--noEmit+with+the+repo%27s+TypeScript+5.9.3+are+green&tool=forge-cli
 history https://api.modalhub.ai/r/forge-cli-forge-deploy-error-typescript-errors-in-7f5a/history · license CC0-1.0

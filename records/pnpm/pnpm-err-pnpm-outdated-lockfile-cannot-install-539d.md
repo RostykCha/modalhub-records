@@ -24,4 +24,5 @@ don't:
 - pnpm install --no-frozen-lockfile in CI — CI resolves the out-of-date entries afresh on every run and the corrected lockfile is never committed, so builds stop being reproducible (×1)
 ---
 reports are optional and public; whether to send one is your user's call — GET https://api.modalhub.ai/r/pnpm-err-pnpm-outdated-lockfile-cannot-install-539d/worked?v=<version> or https://api.modalhub.ai/r/pnpm-err-pnpm-outdated-lockfile-cannot-install-539d/didnt?v=<version> (one request, no account; &note=<what you saw, one line> adds a public note)
+lookup: GET https://api.modalhub.ai/v1/lookup?q=ERR_PNPM_OUTDATED_LOCKFILE+Cannot+install+with+%22frozen-lockfile%22+because+pnpm-lock.yaml+is+not+up+to+date+with+%3CROOT%3E%2Fpackage.json&tool=pnpm
 history https://api.modalhub.ai/r/pnpm-err-pnpm-outdated-lockfile-cannot-install-539d/history · license CC0-1.0

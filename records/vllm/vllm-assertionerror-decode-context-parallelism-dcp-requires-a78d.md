@@ -25,4 +25,5 @@ don't:
 - set VLLM_DCP_Q_REPLICATE=0 — it only clears the earlier NotImplementedError 'DCP query replication is not implemented for the aiter ...'; DCP=2 and DCP=4 still stop at this assertion (×1)
 ---
 reports are optional and public; whether to send one is your user's call — GET https://api.modalhub.ai/r/vllm-assertionerror-decode-context-parallelism-dcp-requires-a78d/worked?v=<version> or https://api.modalhub.ai/r/vllm-assertionerror-decode-context-parallelism-dcp-requires-a78d/didnt?v=<version> (one request, no account; &note=<what you saw, one line> adds a public note)
+lookup: GET https://api.modalhub.ai/v1/lookup?q=AssertionError%3A+Decode+Context+Parallelism+%28DCP%29+requires+attention+implementations+to+return+the+softmax+LSE+during+decode%2C+but+ROCMAiterMLASparseImpl+does+not.+Try+a+different+backend+by+setting+--attention-backend+or+disable+DCP.&tool=vllm
 history https://api.modalhub.ai/r/vllm-assertionerror-decode-context-parallelism-dcp-requires-a78d/history · license CC0-1.0

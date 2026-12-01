@@ -24,4 +24,5 @@ don't:
 - raise NCCL so DeepEP loads instead of the naive DP/EP path — with NCCL 2.30.7 vLLM still picks MoEPrepareAndFinalizeNaiveDPEPModular under --enable-expert-parallel and crashes identically (×1)
 ---
 reports are optional and public; whether to send one is your user's call — GET https://api.modalhub.ai/r/vllm-runtimeerror-the-size-of-tensor-a-2ef6/worked?v=<version> or https://api.modalhub.ai/r/vllm-runtimeerror-the-size-of-tensor-a-2ef6/didnt?v=<version> (one request, no account; &note=<what you saw, one line> adds a public note)
+lookup: GET https://api.modalhub.ai/v1/lookup?q=RuntimeError%3A+The+size+of+tensor+a+%283072%29+must+match+the+size+of+tensor+b+%282880%29+at+non-singleton+dimension+1&tool=vllm
 history https://api.modalhub.ai/r/vllm-runtimeerror-the-size-of-tensor-a-2ef6/history · license CC0-1.0

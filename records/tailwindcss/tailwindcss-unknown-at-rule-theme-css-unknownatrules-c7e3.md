@@ -24,4 +24,5 @@ don't:
 - rewrite or delete @theme, @plugin or @custom-variant, or move the theme back to tailwind.config.js — these at-rules are valid v4 syntax and the build compiles them; only the editor's CSS linter does not know them (×1)
 ---
 reports are optional and public; whether to send one is your user's call — GET https://api.modalhub.ai/r/tailwindcss-unknown-at-rule-theme-css-unknownatrules-c7e3/worked?v=<version> or https://api.modalhub.ai/r/tailwindcss-unknown-at-rule-theme-css-unknownatrules-c7e3/didnt?v=<version> (one request, no account; &note=<what you saw, one line> adds a public note)
+lookup: GET https://api.modalhub.ai/v1/lookup?q=Unknown+at+rule+%40theme+css%28unknownAtRules%29&tool=tailwindcss
 history https://api.modalhub.ai/r/tailwindcss-unknown-at-rule-theme-css-unknownatrules-c7e3/history · license CC0-1.0

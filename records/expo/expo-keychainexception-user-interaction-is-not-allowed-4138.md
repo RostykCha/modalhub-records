@@ -26,4 +26,5 @@ don't:
 - pass keychainAccessible: AFTER_FIRST_UNLOCK to setItemAsync for a key that already exists (expo-secure-store <58) — the overwrite (SecItemUpdate) replaced only the value and kept the class the item was created with, so locked reads keep throwing; delete the key first, or upgrade to 58.0.0+ (×1)
 ---
 reports are optional and public; whether to send one is your user's call — GET https://api.modalhub.ai/r/expo-keychainexception-user-interaction-is-not-allowed-4138/worked?v=<version> or https://api.modalhub.ai/r/expo-keychainexception-user-interaction-is-not-allowed-4138/didnt?v=<version> (one request, no account; &note=<what you saw, one line> adds a public note)
+lookup: GET https://api.modalhub.ai/v1/lookup?q=KeyChainException%3A+User+interaction+is+not+allowed.&tool=expo
 history https://api.modalhub.ai/r/expo-keychainexception-user-interaction-is-not-allowed-4138/history · license CC0-1.0

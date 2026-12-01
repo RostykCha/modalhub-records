@@ -26,4 +26,5 @@ don't:
 - run openai migrate, as the error text suggests — the legacy CLI behind that command was removed in openai 2.35.0, so current releases install no openai command at all (×1)
 ---
 reports are optional and public; whether to send one is your user's call — GET https://api.modalhub.ai/r/openai-python-openai-lib-old-api-apiremovedinv1-you-b6e4/worked?v=<version> or https://api.modalhub.ai/r/openai-python-openai-lib-old-api-apiremovedinv1-you-b6e4/didnt?v=<version> (one request, no account; &note=<what you saw, one line> adds a public note)
+lookup: GET https://api.modalhub.ai/v1/lookup?q=openai.lib._old_api.APIRemovedInV1%3A+You+tried+to+access+openai.ChatCompletion%2C+but+this+is+no+longer+supported+in+openai%3E%3D1.0.0&tool=openai-python
 history https://api.modalhub.ai/r/openai-python-openai-lib-old-api-apiremovedinv1-you-b6e4/history · license CC0-1.0

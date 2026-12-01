@@ -25,4 +25,5 @@ don't:
 - set typescript.ignoreBuildErrors, or exclude .next/types from tsconfig — hides the check while params stays a Promise: the sync read still warns on 15 and is undefined on 16 (×1)
 ---
 reports are optional and public; whether to send one is your user's call — GET https://api.modalhub.ai/r/nextjs-type-error-type-params-param-string-0774/worked?v=<version> or https://api.modalhub.ai/r/nextjs-type-error-type-params-param-string-0774/didnt?v=<version> (one request, no account; &note=<what you saw, one line> adds a public note)
+lookup: GET https://api.modalhub.ai/v1/lookup?q=Type+error%3A+Type+%27%7B+params%3A+%7B+lang%3A+string%3B+%7D%3B+%7D%27+does+not+satisfy+the+constraint+%27PageProps%27.&tool=nextjs
 history https://api.modalhub.ai/r/nextjs-type-error-type-params-param-string-0774/history · license CC0-1.0

@@ -28,4 +28,5 @@ don't:
 - cargo clean or clear the registry cache, then rebuild — Cargo.lock (or a fresh resolve) selects the same release again, so the same edition-2024 manifest comes back (×1)
 ---
 reports are optional and public; whether to send one is your user's call — GET https://api.modalhub.ai/r/cargo-feature-edition2024-is-required-4d2e/worked?v=<version> or https://api.modalhub.ai/r/cargo-feature-edition2024-is-required-4d2e/didnt?v=<version> (one request, no account; &note=<what you saw, one line> adds a public note)
+lookup: GET https://api.modalhub.ai/v1/lookup?q=feature+%60edition2024%60+is+required&tool=cargo
 history https://api.modalhub.ai/r/cargo-feature-edition2024-is-required-4d2e/history · license CC0-1.0

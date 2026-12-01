@@ -29,4 +29,5 @@ don't:
 - pin pydantic-core 2.50.3 as the first fixed release — 2.50.3 was published as wheels only, with no sdist to build or test from; 2.50.4 is the first sdist carrying the fix (×1)
 ---
 reports are optional and public; whether to send one is your user's call — GET https://api.modalhub.ai/r/pydantic-modulenotfounderror-no-module-named-pydantic-collecting-4043/worked?v=<version> or https://api.modalhub.ai/r/pydantic-modulenotfounderror-no-module-named-pydantic-collecting-4043/didnt?v=<version> (one request, no account; &note=<what you saw, one line> adds a public note)
+lookup: GET https://api.modalhub.ai/v1/lookup?q=ModuleNotFoundError%3A+No+module+named+%27pydantic%27+collecting+tests%2Ftest_tzinfo.py+from+the+pydantic-core+2.50.2+sdist&tool=pydantic
 history https://api.modalhub.ai/r/pydantic-modulenotfounderror-no-module-named-pydantic-collecting-4043/history · license CC0-1.0

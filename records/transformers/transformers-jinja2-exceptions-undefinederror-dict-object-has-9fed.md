@@ -26,4 +26,5 @@ don't:
 - use a template fix that rewrites only the message['content'] is none check — V3 and R1-Distill templates also branch on message['content'] is not none, which is true for a missing key, so the same UndefinedError stays (×1)
 ---
 reports are optional and public; whether to send one is your user's call — GET https://api.modalhub.ai/r/transformers-jinja2-exceptions-undefinederror-dict-object-has-9fed/worked?v=<version> or https://api.modalhub.ai/r/transformers-jinja2-exceptions-undefinederror-dict-object-has-9fed/didnt?v=<version> (one request, no account; &note=<what you saw, one line> adds a public note)
+lookup: GET https://api.modalhub.ai/v1/lookup?q=jinja2.exceptions.UndefinedError%3A+%27dict+object%27+has+no+attribute+%27content%27&tool=transformers
 history https://api.modalhub.ai/r/transformers-jinja2-exceptions-undefinederror-dict-object-has-9fed/history · license CC0-1.0

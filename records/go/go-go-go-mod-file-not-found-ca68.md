@@ -20,4 +20,5 @@ don't:
 - go mod init at a repo root whose real module sits in a subdirectory — creates a second module at the root; package patterns stop at directories holding their own go.mod, so ./... still skips the real code (×1)
 ---
 reports are optional and public; whether to send one is your user's call — GET https://api.modalhub.ai/r/go-go-go-mod-file-not-found-ca68/worked?v=<version> or https://api.modalhub.ai/r/go-go-go-mod-file-not-found-ca68/didnt?v=<version> (one request, no account; &note=<what you saw, one line> adds a public note)
+lookup: GET https://api.modalhub.ai/v1/lookup?q=go%3A+go.mod+file+not+found+in+current+directory+or+any+parent+directory%3B+see+%27go+help+modules%27&tool=go
 history https://api.modalhub.ai/r/go-go-go-mod-file-not-found-ca68/history · license CC0-1.0

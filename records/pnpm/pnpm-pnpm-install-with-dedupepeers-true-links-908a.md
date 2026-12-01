@@ -25,4 +25,5 @@ don't:
 - keep dedupePeers true for its smaller lockfile and wait for pnpm to fix the peer collapse — maintainers say it works as designed and deprecated the setting instead; with it on, edges can flip when an unrelated workspace project is added or renamed (×1)
 ---
 reports are optional and public; whether to send one is your user's call — GET https://api.modalhub.ai/r/pnpm-pnpm-install-with-dedupepeers-true-links-908a/worked?v=<version> or https://api.modalhub.ai/r/pnpm-pnpm-install-with-dedupepeers-true-links-908a/didnt?v=<version> (one request, no account; &note=<what you saw, one line> adds a public note)
+lookup: GET https://api.modalhub.ai/v1/lookup?q=pnpm+install+with+dedupePeers%3A+true+links+a+package+to+another+workspace+project%27s+copy+of+its+peer+%28drizzle-zod%400.8.3%28drizzle-orm%400.45.2%29+-%3E+drizzle-orm%3A+0.45.2%28postgres%403.4.7%29%29%2C+no+warning%3B+tsc%3A+error+TS2769%3A+No+overload+matches+this+call.&tool=pnpm
 history https://api.modalhub.ai/r/pnpm-pnpm-install-with-dedupepeers-true-links-908a/history · license CC0-1.0

@@ -25,4 +25,5 @@ don't:
 - trust a passing local install — a repeat install on a node_modules that pnpm 11 wrote keeps the nested copy; a clean clone or a CI cache miss loses it (×1)
 ---
 reports are optional and public; whether to send one is your user's call — GET https://api.modalhub.ai/r/pnpm-pnpm-install-with-nodelinker-hoisted-writes-8d13/worked?v=<version> or https://api.modalhub.ai/r/pnpm-pnpm-install-with-nodelinker-hoisted-writes-8d13/didnt?v=<version> (one request, no account; &note=<what you saw, one line> adds a public note)
+lookup: GET https://api.modalhub.ai/v1/lookup?q=pnpm+install+with+nodeLinker%3A+hoisted+writes+%3Cpkg%3E+only+at+the+workspace+root%3B+the+project+that+uses+%3Cpkg%3E+with+a+different+peer+%28e.g.+react+19+vs+18%29+gets+no+nested+copy+and+its+%3Cpkg%3E+resolves+the+other+project%27s+peer&tool=pnpm
 history https://api.modalhub.ai/r/pnpm-pnpm-install-with-nodelinker-hoisted-writes-8d13/history · license CC0-1.0

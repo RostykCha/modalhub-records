@@ -25,4 +25,5 @@ don't:
 - declare module '@/*' in a .d.ts file — TS2307 goes away because every aliased import becomes any; real type errors behind the alias disappear with it (×1)
 ---
 reports are optional and public; whether to send one is your user's call — GET https://api.modalhub.ai/r/typescript-error-ts2307-cannot-find-module-path-5ebc/worked?v=<version> or https://api.modalhub.ai/r/typescript-error-ts2307-cannot-find-module-path-5ebc/didnt?v=<version> (one request, no account; &note=<what you saw, one line> adds a public note)
+lookup: GET https://api.modalhub.ai/v1/lookup?q=error+TS2307%3A+Cannot+find+module+%27%40%2F%3Cpath%3E%27+or+its+corresponding+type+declarations.&tool=typescript
 history https://api.modalhub.ai/r/typescript-error-ts2307-cannot-find-module-path-5ebc/history · license CC0-1.0

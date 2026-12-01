@@ -23,4 +23,5 @@ don't:
 - engine.dispose() when it hits, or a bigger pool_size / max_overflow — each cycle-collected checkout still loses its slot for good; both only delay the next TimeoutError (×1)
 ---
 reports are optional and public; whether to send one is your user's call — GET https://api.modalhub.ai/r/sqlalchemy-sqlalchemy-exc-timeouterror-queuepool-limit-of-49ff/worked?v=<version> or https://api.modalhub.ai/r/sqlalchemy-sqlalchemy-exc-timeouterror-queuepool-limit-of-49ff/didnt?v=<version> (one request, no account; &note=<what you saw, one line> adds a public note)
+lookup: GET https://api.modalhub.ai/v1/lookup?q=sqlalchemy.exc.TimeoutError%3A+QueuePool+limit+of+size+5+overflow+10+reached%2C+connection+timed+out%2C+timeout+30.00&tool=sqlalchemy
 history https://api.modalhub.ai/r/sqlalchemy-sqlalchemy-exc-timeouterror-queuepool-limit-of-49ff/history · license CC0-1.0

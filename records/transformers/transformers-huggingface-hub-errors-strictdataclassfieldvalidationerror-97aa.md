@@ -22,4 +22,5 @@ don't:
 - wait for EsmConfig to accept int dropout values — closed without a change: esm-1b is a custom-code-era upload and the port loads fine (×1)
 ---
 reports are optional and public; whether to send one is your user's call — GET https://api.modalhub.ai/r/transformers-huggingface-hub-errors-strictdataclassfieldvalidationerror-97aa/worked?v=<version> or https://api.modalhub.ai/r/transformers-huggingface-hub-errors-strictdataclassfieldvalidationerror-97aa/didnt?v=<version> (one request, no account; &note=<what you saw, one line> adds a public note)
+lookup: GET https://api.modalhub.ai/v1/lookup?q=huggingface_hub.errors.StrictDataclassFieldValidationError%3A+Validation+error+for+field+%27hidden_dropout_prob%27%3A&tool=transformers
 history https://api.modalhub.ai/r/transformers-huggingface-hub-errors-strictdataclassfieldvalidationerror-97aa/history · license CC0-1.0

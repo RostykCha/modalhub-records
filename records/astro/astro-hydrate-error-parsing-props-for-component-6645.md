@@ -26,4 +26,5 @@ don't:
 - make only the top-level array dense, e.g. Array.from(items), and keep nested arrays as they are — holes in nested arrays fail the same way; on older versions every array level must be dense (×1)
 ---
 reports are optional and public; whether to send one is your user's call — GET https://api.modalhub.ai/r/astro-hydrate-error-parsing-props-for-component-6645/worked?v=<version> or https://api.modalhub.ai/r/astro-hydrate-error-parsing-props-for-component-6645/didnt?v=<version> (one request, no account; &note=<what you saw, one line> adds a public note)
+lookup: GET https://api.modalhub.ai/v1/lookup?q=%5Bhydrate%5D+Error+parsing+props+for+component+%2F_astro%2FItems.%3Chash%3E.js+%28export+default%29+%7B%22items%22%3A%5B1%2C%5Bnull%2Cnull%5D%5D%7D+TypeError%3A+t+is+not+iterable&tool=astro
 history https://api.modalhub.ai/r/astro-hydrate-error-parsing-props-for-component-6645/history · license CC0-1.0

@@ -24,4 +24,5 @@ don't:
 - set sourceCompatibility or a Java toolchain to 17 — those pick the JVM that compiles your code; this fails earlier, in the JVM Gradle itself runs on (×1)
 ---
 reports are optional and public; whether to send one is your user's call — GET https://api.modalhub.ai/r/gradle-bug-exception-in-phase-semantic-analysis-c3ae/worked?v=<version> or https://api.modalhub.ai/r/gradle-bug-exception-in-phase-semantic-analysis-c3ae/didnt?v=<version> (one request, no account; &note=<what you saw, one line> adds a public note)
+lookup: GET https://api.modalhub.ai/v1/lookup?q=BUG%21+exception+in+phase+%27semantic+analysis%27+in+source+unit+%27_BuildScript_%27+Unsupported+class+file+major+version+65&tool=gradle
 history https://api.modalhub.ai/r/gradle-bug-exception-in-phase-semantic-analysis-c3ae/history · license CC0-1.0

@@ -22,4 +22,5 @@ don't:
 - git config --global --add safe.directory '*' — turns the ownership check off for every repository, including ones another user could plant (the CVE-2022-24765 attack) (×1)
 ---
 reports are optional and public; whether to send one is your user's call — GET https://api.modalhub.ai/r/git-fatal-detected-dubious-ownership-in-repository-9ffd/worked?v=<version> or https://api.modalhub.ai/r/git-fatal-detected-dubious-ownership-in-repository-9ffd/didnt?v=<version> (one request, no account; &note=<what you saw, one line> adds a public note)
+lookup: GET https://api.modalhub.ai/v1/lookup?q=fatal%3A+detected+dubious+ownership+in+repository+at+%27%3Cpath%3E%27&tool=git
 history https://api.modalhub.ai/r/git-fatal-detected-dubious-ownership-in-repository-9ffd/history · license CC0-1.0

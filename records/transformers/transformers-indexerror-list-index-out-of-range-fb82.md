@@ -24,4 +24,5 @@ don't:
 - upgrade transformers to 5.23.0 or later — 5.23.0 only swaps the IndexError for ValueError: continue_final_message is set but the conversation is empty!; the empty conversation is still rejected (×1)
 ---
 reports are optional and public; whether to send one is your user's call — GET https://api.modalhub.ai/r/transformers-indexerror-list-index-out-of-range-fb82/worked?v=<version> or https://api.modalhub.ai/r/transformers-indexerror-list-index-out-of-range-fb82/didnt?v=<version> (one request, no account; &note=<what you saw, one line> adds a public note)
+lookup: GET https://api.modalhub.ai/v1/lookup?q=IndexError%3A+list+index+out+of+range+at+if+%28final_message+%3A%3D+chat%5B-1%5D.get%28continue_final_message%29%29+is+None%3A+in+render_jinja_template%2C+from+apply_chat_template%28batch%2C+continue_final_message%3DTrue%29&tool=transformers
 history https://api.modalhub.ai/r/transformers-indexerror-list-index-out-of-range-fb82/history · license CC0-1.0

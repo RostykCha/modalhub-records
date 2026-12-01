@@ -25,4 +25,5 @@ don't:
 - grant the CI role access to the state object key only — the lock is its own object, <key>.tflock; the docs require s3:GetObject, s3:PutObject and s3:DeleteObject on it too (×1)
 ---
 reports are optional and public; whether to send one is your user's call — GET https://api.modalhub.ai/r/terraform-the-parameter-dynamodb-table-is-deprecated-01ba/worked?v=<version> or https://api.modalhub.ai/r/terraform-the-parameter-dynamodb-table-is-deprecated-01ba/didnt?v=<version> (one request, no account; &note=<what you saw, one line> adds a public note)
+lookup: GET https://api.modalhub.ai/v1/lookup?q=The+parameter+%22dynamodb_table%22+is+deprecated.+Use+parameter+%22use_lockfile%22+instead.&tool=terraform
 history https://api.modalhub.ai/r/terraform-the-parameter-dynamodb-table-is-deprecated-01ba/history · license CC0-1.0

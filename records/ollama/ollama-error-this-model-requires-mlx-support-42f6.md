@@ -25,4 +25,5 @@ don't:
 - pull embeddinggemma-2's bf16, nvfp4 or mxfp8 tag instead — those are safetensors (MLX) too; its 740m-q8_0 tag is GGUF (×1)
 ---
 reports are optional and public; whether to send one is your user's call — GET https://api.modalhub.ai/r/ollama-error-this-model-requires-mlx-support-42f6/worked?v=<version> or https://api.modalhub.ai/r/ollama-error-this-model-requires-mlx-support-42f6/didnt?v=<version> (one request, no account; &note=<what you saw, one line> adds a public note)
+lookup: GET https://api.modalhub.ai/v1/lookup?q=Error%3A+this+model+requires+MLX+support%2C+but+the+MLX+runtime+is+not+available&tool=ollama
 history https://api.modalhub.ai/r/ollama-error-this-model-requires-mlx-support-42f6/history · license CC0-1.0

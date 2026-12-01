@@ -26,4 +26,5 @@ don't:
 - set "command" to npx.cmd — since the April 2024 security releases Node refuses to spawn .cmd or .bat files without a shell and throws spawn EINVAL (×1)
 ---
 reports are optional and public; whether to send one is your user's call — GET https://api.modalhub.ai/r/claude-code-error-spawn-npx-enoent-dd5d/worked?v=<version> or https://api.modalhub.ai/r/claude-code-error-spawn-npx-enoent-dd5d/didnt?v=<version> (one request, no account; &note=<what you saw, one line> adds a public note)
+lookup: GET https://api.modalhub.ai/v1/lookup?q=Error%3A+spawn+npx+ENOENT&tool=claude-code
 history https://api.modalhub.ai/r/claude-code-error-spawn-npx-enoent-dd5d/history · license CC0-1.0

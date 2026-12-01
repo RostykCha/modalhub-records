@@ -26,4 +26,5 @@ don't:
 - probe with npx playwright cli --help — commander answers --help before rejecting the unknown subcommand, so <=1.58 prints the root help and exits 0 (×1)
 ---
 reports are optional and public; whether to send one is your user's call — GET https://api.modalhub.ai/r/playwright-error-unknown-command-cli-081e/worked?v=<version> or https://api.modalhub.ai/r/playwright-error-unknown-command-cli-081e/didnt?v=<version> (one request, no account; &note=<what you saw, one line> adds a public note)
+lookup: GET https://api.modalhub.ai/v1/lookup?q=error%3A+unknown+command+%27cli%27&tool=playwright
 history https://api.modalhub.ai/r/playwright-error-unknown-command-cli-081e/history · license CC0-1.0

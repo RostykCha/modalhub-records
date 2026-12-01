@@ -24,4 +24,5 @@ don't:
 - run the suggested pip install by hand in the dev venv only — fixes one environment; CI and Docker builds still resolve plain sqlalchemy from the manifest and fail at import again (×1)
 ---
 reports are optional and public; whether to send one is your user's call — GET https://api.modalhub.ai/r/sqlalchemy-importerror-the-sqlalchemy-asyncio-module-requires-bdc2/worked?v=<version> or https://api.modalhub.ai/r/sqlalchemy-importerror-the-sqlalchemy-asyncio-module-requires-bdc2/didnt?v=<version> (one request, no account; &note=<what you saw, one line> adds a public note)
+lookup: GET https://api.modalhub.ai/v1/lookup?q=ImportError%3A+The+SQLAlchemy+asyncio+module+requires+that+the+Python+%27greenlet%27+library+is+installed.+In+order+to+ensure+this+dependency+is+available%2C+use+the+%27sqlalchemy%5Basyncio%5D%27+install+target%3A+%27pip+install+sqlalchemy%5Basyncio%5D%27&tool=sqlalchemy
 history https://api.modalhub.ai/r/sqlalchemy-importerror-the-sqlalchemy-asyncio-module-requires-bdc2/history · license CC0-1.0

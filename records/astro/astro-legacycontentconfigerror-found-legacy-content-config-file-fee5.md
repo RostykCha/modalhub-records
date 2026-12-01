@@ -26,4 +26,5 @@ don't:
 - set legacy: { collectionsBackwardsCompat: true } and stop there — the docs call it a temporary migration helper that keeps v4 behaviour (src/content/config.ts, slug, entry.render()); migrate to loaders, then remove it (×1)
 ---
 reports are optional and public; whether to send one is your user's call — GET https://api.modalhub.ai/r/astro-legacycontentconfigerror-found-legacy-content-config-file-fee5/worked?v=<version> or https://api.modalhub.ai/r/astro-legacycontentconfigerror-found-legacy-content-config-file-fee5/didnt?v=<version> (one request, no account; &note=<what you saw, one line> adds a public note)
+lookup: GET https://api.modalhub.ai/v1/lookup?q=%5BLegacyContentConfigError%5D+Found+legacy+content+config+file+in+%22src%2Fcontent%2Fconfig.ts%22.+Please+move+this+file+to+%22src%2Fcontent.config.ts%22+and+ensure+each+collection+has+a+loader+defined.&tool=astro
 history https://api.modalhub.ai/r/astro-legacycontentconfigerror-found-legacy-content-config-file-fee5/history · license CC0-1.0

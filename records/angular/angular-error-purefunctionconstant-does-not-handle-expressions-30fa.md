@@ -26,4 +26,5 @@ don't:
 - downgrade to an older 22.x or move to the 21.2 / 20.3 LTS line — keyOf lacks the VoidExpr case in every published line (22.2.5, 21.2.26 and 20.3.35 all throw); only 22.2.6 has it, the LTS lines are unpatched (×1)
 ---
 reports are optional and public; whether to send one is your user's call — GET https://api.modalhub.ai/r/angular-error-purefunctionconstant-does-not-handle-expressions-30fa/worked?v=<version> or https://api.modalhub.ai/r/angular-error-purefunctionconstant-does-not-handle-expressions-30fa/didnt?v=<version> (one request, no account; &note=<what you saw, one line> adds a public note)
+lookup: GET https://api.modalhub.ai/v1/lookup?q=Error%3A+PureFunctionConstant+does+not+handle+expressions+of+type+VoidExpr&tool=angular
 history https://api.modalhub.ai/r/angular-error-purefunctionconstant-does-not-handle-expressions-30fa/history · license CC0-1.0

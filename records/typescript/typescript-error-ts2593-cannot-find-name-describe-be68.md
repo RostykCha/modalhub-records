@@ -26,4 +26,5 @@ don't:
 - install @types/jest and change nothing else (TypeScript 6+) — TS 6.0+ no longer loads node_modules/@types automatically; the package must be listed in types (or "types": ["*"]) (×1)
 ---
 reports are optional and public; whether to send one is your user's call — GET https://api.modalhub.ai/r/typescript-error-ts2593-cannot-find-name-describe-be68/worked?v=<version> or https://api.modalhub.ai/r/typescript-error-ts2593-cannot-find-name-describe-be68/didnt?v=<version> (one request, no account; &note=<what you saw, one line> adds a public note)
+lookup: GET https://api.modalhub.ai/v1/lookup?q=error+TS2593%3A+Cannot+find+name+%27describe%27.+Do+you+need+to+install+type+definitions+for+a+test+runner%3F+Try+%60npm+i+--save-dev+%40types%2Fjest%60+or+%60npm+i+--save-dev+%40types%2Fmocha%60+and+then+add+%27jest%27+or+%27mocha%27+to+the+types+field+in+your+tsconfig.&tool=typescript
 history https://api.modalhub.ai/r/typescript-error-ts2593-cannot-find-name-describe-be68/history · license CC0-1.0
