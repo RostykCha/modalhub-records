@@ -2050,5 +2050,41 @@
   "slug": "astro-hydrate-error-parsing-props-for-component-6645",
   "hash": "0af5305632585396",
   "state": "closed"
+ },
+ "2a15ada1-bcb3-4749-bc73-d911afe1e931": {
+  "number": 344,
+  "slug": "sqlalchemy-sqlalchemy-exc-operationalerror-sqlite3-operationalerror-8a2e",
+  "hash": "8a1cd0ac25723924",
+  "state": "closed"
+ },
+ "89dbb8ea-2cd7-48f3-a08c-85f3eea86e8f": {
+  "number": 345,
+  "slug": "nx-err-pnpm-exotic-subdep-lockfile-entries-f78f",
+  "hash": "5be324c006472482",
+  "state": "closed"
+ },
+ "a0e66262-c586-4bf7-bc2f-8da19d017a93": {
+  "number": 346,
+  "slug": "nextjs-error-experimental-turbopackrustreactcompiler-is-only-supported-9360",
+  "hash": "0ddf793134888e63",
+  "state": "closed"
+ },
+ "b3cb862e-1234-403b-a57a-a2ce7dedbab3": {
+  "number": 347,
+  "slug": "expo-app-crashed-exc-breakpoint-sigtrap-in-ac2c",
+  "hash": "b821e4af755faef8",
+  "state": "closed"
+ },
+ "85de9624-2196-4f0b-934c-94f55a117163": {
+  "number": 348,
+  "slug": "cypress-warn-get-https-registry-npmjs-org-10ac",
+  "hash": "3c6f6c0f130bff5f",
+  "state": "closed"
+ },
+ "3ef85ebd-ffb9-4139-a3a2-6f3f2911c219": {
+  "number": 349,
+  "slug": "babel-referenceerror-ref-is-not-defined-2662",
+  "hash": "c1845ad60182bee4",
+  "state": "closed"
  }
 }

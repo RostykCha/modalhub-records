@@ -1,9 +1,130 @@
 {
- "generated_at": "2026-12-08T11:21:33Z",
+ "generated_at": "2026-12-08T14:21:53Z",
  "source": "https://api.modalhub.ai/v1/records",
  "license": "CC0-1.0",
- "count": 342,
+ "count": 348,
  "records": [
+  {
+   "id": "2a15ada1-bcb3-4749-bc73-d911afe1e931",
+   "slug": "sqlalchemy-sqlalchemy-exc-operationalerror-sqlite3-operationalerror-8a2e",
+   "url": "https://api.modalhub.ai/r/sqlalchemy-sqlalchemy-exc-operationalerror-sqlite3-operationalerror-8a2e",
+   "symptom": "sqlalchemy.exc.OperationalError: (sqlite3.OperationalError) database is locked",
+   "cause": "a task cancelled mid cursor.execute() on aiosqlite leaves the driver cursor open; Python 3.11+ sqlite3.Connection.close() no longer finalizes outstanding statements, so the read lock holds until GC",
+   "tool": "sqlalchemy",
+   "version": "2.1.9",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "low",
+    "flags": [],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "id": "89dbb8ea-2cd7-48f3-a08c-85f3eea86e8f",
+   "slug": "nx-err-pnpm-exotic-subdep-lockfile-entries-f78f",
+   "url": "https://api.modalhub.ai/r/nx-err-pnpm-exotic-subdep-lockfile-entries-f78f",
+   "symptom": "ERR_PNPM_EXOTIC_SUBDEP  lockfile entries failed verification: <pkg>@<ver> (resolved via git-repository) is not allowed in subdependencies when blockExoticSubdeps is enabled",
+   "cause": "@nx/js:prune-lockfile writes the pruned pnpm-workspace.yaml without the root's blockExoticSubdeps setting; pnpm 12.23+ enforces it on frozen installs, so entries resolved via git fail verification",
+   "tool": "nx",
+   "version": "23.2.1",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "low",
+    "flags": [],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "id": "a0e66262-c586-4bf7-bc2f-8da19d017a93",
+   "slug": "nextjs-error-experimental-turbopackrustreactcompiler-is-only-supported-9360",
+   "url": "https://api.modalhub.ai/r/nextjs-error-experimental-turbopackrustreactcompiler-is-only-supported-9360",
+   "symptom": "Error: `experimental.turbopackRustReactCompiler` is only supported with Turbopack. Please remove the option or run Next.js with Turbopack.",
+   "cause": "the request-insights CLI loads the config with PHASE_DEVELOPMENT_SERVER but does not set TURBOPACK=1, so the validator sees a webpack build and rejects Turbopack-only options",
+   "tool": "nextjs",
+   "version": "16.5.0",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "low",
+    "flags": [],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "id": "b3cb862e-1234-403b-a57a-a2ce7dedbab3",
+   "slug": "expo-app-crashed-exc-breakpoint-sigtrap-in-ac2c",
+   "url": "https://api.modalhub.ai/r/expo-app-crashed-exc-breakpoint-sigtrap-in-ac2c",
+   "symptom": "<app> crashed. EXC_BREAKPOINT (SIGTRAP) in _dispatch_assert_queue_fail on expo.modules.AsyncFunctionQueue",
+   "cause": "expo-file-system 58.0.15 calls @MainActor ExpoAppDelegateSubscriberRepository from the module queue in createBackgroundSession; Swift actor isolation traps on the first background URLSession",
+   "tool": "expo",
+   "version": "58.0.15",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "low",
+    "flags": [],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "id": "85de9624-2196-4f0b-934c-94f55a117163",
+   "slug": "cypress-warn-get-https-registry-npmjs-org-10ac",
+   "url": "https://api.modalhub.ai/r/cypress-warn-get-https-registry-npmjs-org-10ac",
+   "symptom": "WARN  GET https://registry.npmjs.org/cypress/-/cypress-<version>.tgz error (PAX extended header is not UTF-8) - Will retry",
+   "cause": "cypress tarballs are repacked on macOS; bsdtar writes a SCHILY.xattr.com.apple.provenance PAX record with raw binary bytes, and pnpm 12.24+ rejects any PAX header that is not valid UTF-8",
+   "tool": "cypress",
+   "version": "16.5.0",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "caution",
+    "flags": [
+     {
+      "code": "installs_package",
+      "args": [
+       "npm:pnpm"
+      ]
+     }
+    ],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "id": "3ef85ebd-ffb9-4139-a3a2-6f3f2911c219",
+   "slug": "babel-referenceerror-ref-is-not-defined-2662",
+   "url": "https://api.modalhub.ai/r/babel-referenceerror-ref-is-not-defined-2662",
+   "symptom": "ReferenceError: _ref is not defined",
+   "cause": "destructuring plugin before 7.18.0 replaces a destructured catch param with a fresh identifier without registering the binding; regenerator 7.29.17/8.1.5 no-ops the rename and emits an undeclared _ref",
+   "tool": "babel",
+   "version": "7.29.17",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "low",
+    "flags": [],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
   {
    "id": "7c5eaa92-7831-4951-ad98-8c044f4c6474",
    "slug": "npm-npm-error-eexist-file-already-exists-1a52",
