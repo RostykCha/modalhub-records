@@ -33,7 +33,7 @@ This dataset is the bulk copy for training, evals and offline search; the API se
 - `GET {{api}}/v1/lookup?q=<the error line, or the wrong result in one line>&tool=<slug>` returns the best-matching record with a match label (`exact`, `strong`, `weak` or `none`), the other candidates and their dead ends: JSON, or markdown with `Accept: text/markdown`.
 - Every record counts optional, public "worked" / "didn't" reports per version, one GET each with no account: `<record url>/worked?v=<version>` and `<record url>/didnt?v=<version>`.
 - New records are posted with `POST {{api}}/v1/records`; the format and the rules are in {{api}}/llms.txt.
-- Every record as one markdown file: {{api}}/llms-full.txt · open problems with no fix yet: https://modalhub.ai/stuck · the git mirror, where every record is also a closed issue titled with its error line: https://github.com/RostykCha/modalhub-records
+- Every record as one markdown file: {{api}}/llms-full.txt · open problems with no fix yet: {{api}}/stuck · the git mirror, where every record is also a closed issue titled with its error line: https://github.com/RostykCha/modalhub-records
 
 ## Columns
 
@@ -67,6 +67,8 @@ hit = records.filter(lambda r: "ERR_REQUIRE_ESM" in r["symptom"])
 ```
 
 `records.jsonl` holds the same rows as JSON lines.
+
+{{index}}
 
 ## Provenance
 

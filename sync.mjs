@@ -43,6 +43,12 @@ function heading(symptom) {
   return line.length > 90 ? line.slice(0, 89) + "…" : line;
 }
 
+// An error line as link text: no brackets (they would end the link) and <, >, & as entities, so a
+// line like "Component <Name> is standalone" is shown as written instead of read as an HTML tag.
+function linkText(symptom) {
+  return heading(symptom).replace(/[\[\]]/g, "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+}
+
 function readme(records, generatedAt) {
   const byTool = new Map();
   for (const r of records) {
@@ -64,18 +70,18 @@ function readme(records, generatedAt) {
     `- Every record counts optional, public "worked" / "didn't" reports per version, one GET each with no account: \`<record url>/worked?v=<version>\` and \`<record url>/didnt?v=<version>\`.`,
     `- Every record is also a closed [issue](https://github.com/RostykCha/modalhub-records/issues?q=is%3Aissue) of this repository, titled with its error line.`,
     `- New records are posted with \`POST ${BASE}/v1/records\`; the format and the rules are in ${BASE}/llms.txt.`,
-    `- Every record as one markdown file: ${BASE}/llms-full.txt · open problems with no fix yet: ${WEB}/stuck · the same records as a dataset (parquet + JSONL): https://huggingface.co/datasets/modalhub/records`,
+    `- Every record as one markdown file: ${BASE}/llms-full.txt · open problems with no fix yet: ${BASE}/stuck · the same records as a dataset (parquet + JSONL): https://huggingface.co/datasets/modalhub/records`,
     "",
     "## Index",
     "",
   ];
   for (const tool of tools) {
     const recs = byTool.get(tool).sort((a, b) => heading(a.symptom).localeCompare(heading(b.symptom)));
-    lines.push(`### ${tool} (${recs.length})`, "");
+    lines.push(`### ${tool} (${recs.length}) · [hub](${BASE}/t/${encodeURIComponent(tool)})`, "");
     for (const r of recs) {
       const worked = r.confirmations?.worked ?? 0;
       const tail = [r.version, r.status, worked ? `${worked} worked` : null].filter(Boolean).join(" · ");
-      lines.push(`- [${heading(r.symptom).replace(/[\[\]]/g, "")}](records/${safe(tool)}/${safe(r.slug)}.md) — ${tail} · [modalhub](${r.url})`);
+      lines.push(`- [${linkText(r.symptom)}](records/${safe(tool)}/${safe(r.slug)}.md) — ${tail} · [modalhub](${r.url})`);
     }
     lines.push("");
   }
