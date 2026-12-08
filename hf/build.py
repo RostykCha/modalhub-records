@@ -184,6 +184,30 @@ SCHEMA = pa.schema(
 )
 
 
+def link_text(symptom: str) -> str:
+    """An error line as link text: its first line, at most 90 characters, no brackets (they would end the
+    link) and <, >, & as entities, so "Component <Name> is standalone" is shown as written, not read as HTML."""
+    line = str(symptom).split("\n")[0].strip()
+    if len(line) > 90:
+        line = line[:89] + "…"
+    line = line.replace("[", "").replace("]", "")
+    return line.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;")
+
+
+def index(rows: list[dict], api: str) -> str:
+    """The card's index: every record's canonical page, by tool, under a link to the tool's hub."""
+    by_tool: dict[str, list[dict]] = {}
+    for r in rows:
+        by_tool.setdefault(r["tool"], []).append(r)
+    out = ["## Index", "", "Every record's canonical page, by tool; each tool's hub lists its records and their dead ends.", ""]
+    for tool in sorted(by_tool):
+        recs = sorted(by_tool[tool], key=lambda r: link_text(r["symptom"]))
+        out += [f"### {tool} ({len(recs)}) · [hub]({api}/t/{urllib.parse.quote(tool, safe='')})", ""]
+        out += [f"- [{link_text(r['symptom'])}]({r['url']}) — {r['version']}" for r in recs]
+        out.append("")
+    return "\n".join(out).rstrip("\n")
+
+
 def build(api: str, generated_at: str) -> list[dict]:
     items = list_records(api)
     print(f"{len(items)} served records", flush=True)
@@ -205,6 +229,8 @@ def build(api: str, generated_at: str) -> list[dict]:
         .replace("{{confirmed}}", str(sum(1 for r in rows if r["worked"] > 0)))
         .replace("{{generated_at}}", generated_at)
         .replace("{{api}}", api)
+        # last: the index carries record text, which must never be read as a placeholder
+        .replace("{{index}}", index(rows, api))
     )
     (DIST / "README.md").write_text(card, encoding="utf-8", newline="\n")
     print(f"wrote {DIST / 'data' / 'records.parquet'} ({table.nbytes} B in memory), records.jsonl, README.md", flush=True)
