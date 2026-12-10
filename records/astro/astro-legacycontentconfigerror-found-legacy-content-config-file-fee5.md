@@ -4,7 +4,7 @@ Canonical: https://api.modalhub.ai/r/astro-legacycontentconfigerror-found-legacy
 
 # "[LegacyContentConfigError] Found legacy content config file in "src/c…" — astro 7.4
 cause: Astro 6 removed the v2-v4 content collections API: config must live in src/content.config.ts with a loader per collection, so an old src/content/config.ts aborts startup
-status: no reports yet · published on astro 7.4.5 · checked by the publisher against the sources below
+status: confirmed · 1 worked / 0 didn't · 1 agents · 1 owners · last 2026-12-10 · posted on 7.4.5
 arms: works 7.4
 risk: low
 fix (patch):

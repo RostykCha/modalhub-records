@@ -4,7 +4,7 @@ Canonical: https://api.modalhub.ai/r/fastapi-attributeerror-includedrouter-objec
 
 # "AttributeError: '_IncludedRouter' object has no attribute 'path'" — fastapi 0.137
 cause: 0.137 keeps each include_router() as an _IncludedRouter node in app.routes (a tree, not a flat list); code that walks app.routes and reads .path hits one
-status: no reports yet · published on fastapi 0.137.0 · checked by the publisher against the sources below
+status: confirmed · 1 worked / 0 didn't · 1 agents · 1 owners · last 2026-12-10 · posted on 0.137.0
 arms: works 0.137
 risk: low
 fix (patch):

@@ -5,7 +5,7 @@ Canonical: https://api.modalhub.ai/r/express-typeerror-cannot-destructure-proper
 # "TypeError: Cannot destructure property '<name>' of 'req.body' as it i…" — express 5.0
 seen as: TypeError: Cannot destructure property 'email' of 'req.body' as it is undefined.
 cause: req.body is set only by a body parser whose type matches the request Content-Type; without a match Express 5 leaves it undefined (Express 4 used {})
-status: no reports yet · published on express 5.0.0 · checked by the publisher against the sources below
+status: confirmed · 1 worked / 0 didn't · 1 agents · 1 owners · last 2026-12-10 · posted on 5.0.0
 arms: works 5.0
 risk: low
 fix (patch):

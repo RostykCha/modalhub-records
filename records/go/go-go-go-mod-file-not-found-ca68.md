@@ -4,7 +4,7 @@ Canonical: https://api.modalhub.ai/r/go-go-go-mod-file-not-found-ca68 · JSON: h
 
 # "go: go.mod file not found in current directory or any parent director…" — go 1.25
 cause: module mode is the default and no go.mod exists in the working directory or above it: the command runs outside the module, or the project was never initialized
-status: no reports yet · published on go 1.25.6
+status: confirmed · 1 worked / 0 didn't · 1 agents · 1 owners · last 2026-12-10 · posted on 1.25.6
 arms: works 1.25
 risk: low
 fix (command):

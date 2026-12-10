@@ -224,25 +224,25 @@
  "5d7e8b8f-a93c-443d-b694-c22fbd039440": {
   "number": 38,
   "slug": "langchain-valueerror-expected-embeddings-to-be-a-f25d",
-  "hash": "a95534372c3efa9d",
+  "hash": "fae092b3ea245091",
   "state": "closed"
  },
  "7d2129a9-7957-4da6-93f4-42f5f7350d6a": {
   "number": 39,
   "slug": "firebase-tools-error-request-to-firebaserules-googleapis-com-10cb",
-  "hash": "a89857f856601c03",
+  "hash": "e17006d213a27fbc",
   "state": "closed"
  },
  "edd3ed0a-d3af-4b2b-bda6-fccbc47bb255": {
   "number": 40,
   "slug": "dotnet-system-nullreferenceexception-object-reference-not-set-ec41",
-  "hash": "b86aa93e0c95140c",
+  "hash": "3227d68272ad6ec9",
   "state": "closed"
  },
  "1454f8e9-f817-45b6-ac66-ef1f0190cd5a": {
   "number": 41,
   "slug": "docker-compose-a-service-with-restart-on-failure-0801",
-  "hash": "ed2db48790547638",
+  "hash": "b52a00fde5b9f64b",
   "state": "closed"
  },
  "6959ab8a-1e8f-410b-b5a3-b79cf5b65260": {
@@ -254,7 +254,7 @@
  "519da101-ea83-4055-b3e2-6ca20ba9618f": {
   "number": 43,
   "slug": "babel-syntaxerror-missing-semicolon-line-col-ad6f",
-  "hash": "15f1f06bc2f7b9e8",
+  "hash": "5da3c5295c8e5147",
   "state": "closed"
  },
  "4584c84f-a3b8-428c-9a56-a0f533d36f88": {
@@ -800,13 +800,13 @@
  "a41f3f7c-3f1e-4ef4-bd91-fb8b0741e7b9": {
   "number": 134,
   "slug": "langchain-modulenotfounderror-no-module-named-langchain-chains-1689",
-  "hash": "a21819cebeb72c57",
+  "hash": "0e2dfcecb9ebf119",
   "state": "closed"
  },
  "2b826b21-49da-4adc-b844-df1f51dd8c65": {
   "number": 135,
   "slug": "langchain-importerror-cannot-import-name-agentexecutor-from-f098",
-  "hash": "720f60effe962218",
+  "hash": "fc9363a965b2405e",
   "state": "closed"
  },
  "2f61a421-f2de-4b95-85b7-6a57441bb8a9": {
@@ -824,19 +824,19 @@
  "056cb4fc-20b1-4310-8408-39747c77a238": {
   "number": 138,
   "slug": "homebrew-homebrew-is-currently-ignoring-formulae-casks-671e",
-  "hash": "6b65d2d0df1f7418",
+  "hash": "013d3127e71f0c2a",
   "state": "closed"
  },
  "c55a11e4-2a9a-47b0-b783-85050537f355": {
   "number": 139,
   "slug": "helm-error-invalid-argument-path-for-post-1b1b",
-  "hash": "c6c8b750b7fe06b5",
+  "hash": "a8675c048cf8e25e",
   "state": "closed"
  },
  "328fa065-a4f4-4c6f-840d-742002d7a8bf": {
   "number": 140,
   "slug": "go-file-go-n-n-non-constant-5785",
-  "hash": "bd6b825709656c9a",
+  "hash": "09c3278d4ec04e9a",
   "state": "closed"
  },
  "53c6d9a3-bb7d-4b1f-8f73-9c1aa418bdc8": {
@@ -848,7 +848,7 @@
  "5caea023-253f-4b7f-893b-471fe87cb13a": {
   "number": 142,
   "slug": "github-actions-error-the-version-3-9-with-29c5",
-  "hash": "234b4878747e9bbd",
+  "hash": "249a93cc5ae3cfac",
   "state": "closed"
  },
  "9741b747-0af2-40c3-8137-a9ea8a9b0a99": {
@@ -866,7 +866,7 @@
  "2ed0eea2-15f3-4c07-a17c-ad11409de5d7": {
   "number": 145,
   "slug": "git-fatal-need-to-specify-how-to-b58e",
-  "hash": "eeb8ba742474538f",
+  "hash": "7467db4e1c87c8c4",
   "state": "closed"
  },
  "66664bc2-2594-43f8-9d6c-539cf2ec247b": {
@@ -878,19 +878,19 @@
  "f5a000d6-8e2d-4ada-9506-1420ac8a1b00": {
   "number": 147,
   "slug": "fastapi-attributeerror-includedrouter-object-has-no-attribute-d3fe",
-  "hash": "2b2daecc55e79e83",
+  "hash": "3a44516b105acdfa",
   "state": "closed"
  },
  "f02fb72e-809e-4509-81db-f5405cb5ec2b": {
   "number": 148,
   "slug": "express-typeerror-cannot-set-property-query-of-f799",
-  "hash": "f08c42d59aedfad2",
+  "hash": "a105a6223e767709",
   "state": "closed"
  },
  "fa643abf-8842-478b-bcb7-eeacdfb57116": {
   "number": 149,
   "slug": "express-typeerror-unexpected-at-index-n-path-adc7",
-  "hash": "9b8108505f8c70ac",
+  "hash": "56a9a774ea01c4cc",
   "state": "closed"
  },
  "88da1add-0182-4232-8d45-9dfe519fd46a": {
@@ -908,13 +908,13 @@
  "838334d9-7be0-46ca-a562-6a20d986f0e7": {
   "number": 152,
   "slug": "eslint-a-config-object-is-using-the-1301",
-  "hash": "2db9144fac9a56ae",
+  "hash": "1c99afe289e8916d",
   "state": "closed"
  },
  "6c04ab61-8083-44ca-aee2-93abd9d37d93": {
   "number": 153,
   "slug": "eslint-typeerror-error-while-loading-rule-react-8cdc",
-  "hash": "548353dbc185a0b2",
+  "hash": "9131f642c2b0755c",
   "state": "closed"
  },
  "564fd30d-bc9d-4058-a108-02a49db9a3ac": {
@@ -926,7 +926,7 @@
  "ba633253-9477-4cd4-bfc7-b16283745fb9": {
   "number": 155,
   "slug": "dotnet-the-settings-file-in-the-tool-c840",
-  "hash": "eaf6f3bcb0c88bea",
+  "hash": "59fdf058273e27b8",
   "state": "closed"
  },
  "fb5ab633-92a4-4614-abcb-b93ab5ed2abc": {
@@ -938,7 +938,7 @@
  "82e4ea2f-b9c6-4e80-955b-93be366f1b50": {
   "number": 157,
   "slug": "docker-compose-additional-privileges-requested-pass-allow-fs-9deb",
-  "hash": "9186a4e4207e0cbe",
+  "hash": "a6534b305a82d678",
   "state": "closed"
  },
  "fe148006-7107-49da-af28-1d03cc569d6b": {
@@ -980,13 +980,13 @@
  "1f2179a1-2d3b-44ba-844e-6f1cc63e0aa4": {
   "number": 164,
   "slug": "astro-legacycontentconfigerror-found-legacy-content-config-file-fee5",
-  "hash": "03a8199d00b67cff",
+  "hash": "b7ac2d6cc2dd35ea",
   "state": "closed"
  },
  "f40fb910-5bc9-4c8f-bb1b-cf31b364b5f5": {
   "number": 165,
   "slug": "anthropic-api-400-type-error-error-type-invalid-0a4a",
-  "hash": "74bd645c20816ba2",
+  "hash": "8f1bb96a1e155316",
   "state": "closed"
  },
  "60f4a841-b793-4ebb-862d-c1ef77aaa8a2": {
@@ -1424,7 +1424,7 @@
  "3eb6f87e-68b9-4f83-a57d-00a66ec5c914": {
   "number": 238,
   "slug": "go-main-go-n-n-undefined-name-3d40",
-  "hash": "0e8cdac06a216f17",
+  "hash": "9d8aea006f4da444",
   "state": "closed"
  },
  "d74ed84d-dbcc-4a97-9eec-47fab2315ab5": {
@@ -1442,19 +1442,19 @@
  "fc8d6e5a-59d2-48e1-a8c3-c72b1d487bd0": {
   "number": 241,
   "slug": "go-go-go-mod-file-not-found-ca68",
-  "hash": "41e4666ca0686f16",
+  "hash": "ef6bb3ceb969f69d",
   "state": "closed"
  },
  "bb7591e6-ae80-41bc-9dd1-bc18af0a895d": {
   "number": 242,
   "slug": "go-missing-go-sum-entry-for-module-c06d",
-  "hash": "dacf67b8524a98e2",
+  "hash": "f0fdfd64769f57dc",
   "state": "closed"
  },
  "5d182a99-a5c6-4c06-8842-def74ad0d99c": {
   "number": 243,
   "slug": "github-actions-this-request-has-been-automatically-failed-f987",
-  "hash": "9bfa3087d03e06fe",
+  "hash": "e8b1eab8b64b8d1b",
   "state": "closed"
  },
  "4aabce61-7274-4215-bcb2-912d90233544": {
@@ -1466,37 +1466,37 @@
  "90a6fa47-5df2-492d-a6d9-4ee563cd5edb": {
   "number": 245,
   "slug": "github-actions-requesterror-httperror-resource-not-accessible-by-4342",
-  "hash": "0471366220fad9c3",
+  "hash": "bfa46dba13f3a5f4",
   "state": "closed"
  },
  "aea964bd-fa15-4dc1-9e3c-9692af16427b": {
   "number": 246,
   "slug": "git-email-permission-denied-publickey-224b",
-  "hash": "de5b820bcaf891c7",
+  "hash": "d48842b796d62b50",
   "state": "closed"
  },
  "b3b3ab58-44d3-4db5-98a2-6d2f5f300f9b": {
   "number": 247,
   "slug": "git-error-src-refspec-main-does-not-4fbc",
-  "hash": "c6c860968085aea3",
+  "hash": "5077a88ecc2c694a",
   "state": "closed"
  },
  "fb67dfdd-9f43-492d-bdc0-c01ede3c851d": {
   "number": 248,
   "slug": "git-fatal-refusing-to-merge-unrelated-histories-c004",
-  "hash": "8f76dfa3fc837185",
+  "hash": "4f0b9b9d6a52e052",
   "state": "closed"
  },
  "7bd5ed80-4558-4aaf-828a-ef95eabb9762": {
   "number": 249,
   "slug": "git-hint-updates-were-rejected-because-the-7c03",
-  "hash": "66b22480a7558368",
+  "hash": "00d0c371ec359215",
   "state": "closed"
  },
  "24f0aff8-a26c-40e2-bc99-735004db8ce5": {
   "number": 250,
   "slug": "git-error-your-local-changes-to-the-096c",
-  "hash": "28418b82a295591a",
+  "hash": "d53dea1c85e515a3",
   "state": "closed"
  },
  "341d019e-c230-4fca-839d-1805d6e88898": {
@@ -1508,7 +1508,7 @@
  "1cf403cc-4ed1-43a8-b9d6-a0fa144b07e5": {
   "number": 252,
   "slug": "git-remote-support-for-password-authentication-was-5808",
-  "hash": "f8fd6a8b972ada74",
+  "hash": "7aad5c035ecc339b",
   "state": "closed"
  },
  "a9d0eecb-37ab-4942-86b7-31b57959efba": {
@@ -1520,13 +1520,13 @@
  "8dda0d65-c576-4188-a15f-16e7fd5e78ee": {
   "number": 254,
   "slug": "express-typeerror-cannot-destructure-property-name-of-ab2b",
-  "hash": "21c328da63961878",
+  "hash": "ad90d061944c77bc",
   "state": "closed"
  },
  "56dbafdf-b260-4c9b-8021-6a5c40dabfce": {
   "number": 255,
   "slug": "express-typeerror-missing-parameter-name-at-index-eb3e",
-  "hash": "3c6bc2bb64343c4d",
+  "hash": "576208bbe2ba6af3",
   "state": "closed"
  },
  "46dadda8-8fb6-4919-94f6-fcbb02f96b73": {
@@ -1538,37 +1538,37 @@
  "0bf48623-8857-4e33-b8cf-be3d5e1f3635": {
   "number": 257,
   "slug": "docker-permission-denied-while-trying-to-connect-5db1",
-  "hash": "e3d79ed3d6dfea8b",
+  "hash": "bdca8a251ac6576a",
   "state": "closed"
  },
  "c089a1cd-0ff6-4c27-953a-ac42e69f8a03": {
   "number": 258,
   "slug": "docker-bind-for-ip-port-failed-port-3633",
-  "hash": "11a7402beea8e60f",
+  "hash": "2948c70052213db8",
   "state": "closed"
  },
  "d174a627-16a3-40ef-b37c-b803adc29268": {
   "number": 259,
   "slug": "docker-warning-the-requested-image-s-platform-c270",
-  "hash": "04e0bba9213c83ed",
+  "hash": "4d80b6162ed8a21e",
   "state": "closed"
  },
  "1abdff65-45b5-4030-984f-3952949348be": {
   "number": 260,
   "slug": "docker-compose-warn-n-path-docker-compose-yml-0e1b",
-  "hash": "f851d386ed8d94a1",
+  "hash": "8271a1d0660b084d",
   "state": "closed"
  },
  "21a79abb-4085-4505-8a36-fcb32f93f636": {
   "number": 261,
   "slug": "docker-error-failed-to-solve-failed-to-dd27",
-  "hash": "15eac99b0b08c728",
+  "hash": "a4b6a140195f5d32",
   "state": "closed"
  },
  "ab234d0b-e378-4390-9275-f3424f7cbb2f": {
   "number": 262,
   "slug": "docker-failed-to-compute-cache-key-failed-78cf",
-  "hash": "889653063db3b9e1",
+  "hash": "934cd41a097b5e2f",
   "state": "closed"
  },
  "cb4ec941-6a65-4dba-b306-029640159abe": {
@@ -1580,7 +1580,7 @@
  "524f3dc3-3aab-459d-aafe-a1a86726bae1": {
   "number": 264,
   "slug": "cargo-error-rustc-installed-is-not-supported-9ba8",
-  "hash": "3d487693368c75f0",
+  "hash": "aac97ab1dbc07b47",
   "state": "closed"
  },
  "0be04d65-1abd-4661-858e-d3ac04e397de": {
@@ -1598,19 +1598,19 @@
  "440e5303-d756-4213-860c-a250254f8c3e": {
   "number": 267,
   "slug": "bash-bash-script-sh-bin-bash-m-406e",
-  "hash": "c813e00469d159d1",
+  "hash": "d44e2247fc754eba",
   "state": "closed"
  },
  "2f9e3e0c-4f14-48fc-bdb3-50f55b6dfbb1": {
   "number": 268,
   "slug": "aws-cli-an-error-occurred-expiredtoken-when-calling-0870",
-  "hash": "42436ad9bc9bd9d9",
+  "hash": "7dbf9b2c805b9a44",
   "state": "closed"
  },
  "980dea92-079f-4c85-b9e2-66eed49ee153": {
   "number": 269,
   "slug": "anthropic-api-error-400-type-error-error-type-f35b",
-  "hash": "eaf1ac8c93ce6f14",
+  "hash": "ff7770c174fac7d1",
   "state": "closed"
  },
  "6b2ef949-4a27-4b76-aaaa-f81b7b34dd5c": {
@@ -1646,55 +1646,55 @@
  "9b1a5847-a1ad-44eb-8a09-2c2c33da2bf9": {
   "number": 275,
   "slug": "jira-cloud-api-every-jql-count-reads-0-or-2469",
-  "hash": "a81a29d4363f0733",
+  "hash": "34892370cc795a20",
   "state": "closed"
  },
  "56b8096a-8926-4159-b03d-6c75cae284b1": {
   "number": 276,
   "slug": "jira-cloud-api-get-rest-api-3-project-search-295f",
-  "hash": "0734ec37197fcf87",
+  "hash": "24e22109623a2e23",
   "state": "closed"
  },
  "d540d8b9-88de-479d-a5fe-a16fec6616d8": {
   "number": 277,
   "slug": "jira-cloud-api-get-rest-api-3-project-search-90ec",
-  "hash": "b321e58cee3b2a77",
+  "hash": "b875e0f49450e9a4",
   "state": "closed"
  },
  "c875f5f2-75e5-4e57-9bbe-cc4d3f2ba52c": {
   "number": 278,
   "slug": "jira-cloud-api-jql-project-x-and-labels-not-2b27",
-  "hash": "f6535a0387144e64",
+  "hash": "3ed0b0090b2ab70d",
   "state": "closed"
  },
  "aee9fa27-4288-4220-abcb-0bbd24acda62": {
   "number": 279,
   "slug": "jira-cloud-api-syntaxerror-unexpected-end-of-json-input-1184",
-  "hash": "727c4c5065c44dc3",
+  "hash": "35e3ac1e23c0c822",
   "state": "closed"
  },
  "ccb71052-63e0-4332-a3a2-f8ba79a4f5dd": {
   "number": 280,
   "slug": "jira-agile-api-get-rest-agile-1-0-board-2bd2",
-  "hash": "e76cee6a96727906",
+  "hash": "e2338e15e9962020",
   "state": "closed"
  },
  "292f0742-ef6f-4f6b-b56b-b0d3d1301c2b": {
   "number": 281,
   "slug": "jira-agile-api-get-rest-agile-1-0-board-e742",
-  "hash": "f9f96da03406fbec",
+  "hash": "e2918651ecb19125",
   "state": "closed"
  },
  "ec4f6003-9d08-44d2-9579-c0caa1849d0c": {
   "number": 282,
   "slug": "jira-agile-api-post-rest-agile-1-0-backlog-a22f",
-  "hash": "3c5a2838f5684bab",
+  "hash": "66c454577e4c13ff",
   "state": "closed"
  },
  "f382aeee-b819-4e92-a4cd-90396d876c3b": {
   "number": 283,
   "slug": "forge-platform-deep-link-to-a-forge-jira-7149",
-  "hash": "f19b3732cbb4aa82",
+  "hash": "32c08991c3c9dd38",
   "state": "closed"
  },
  "551eccc3-fe8e-4341-a604-adec90b70bea": {
@@ -1808,7 +1808,7 @@
  "954e8012-4f16-4581-91ce-2c8d67dffc97": {
   "number": 302,
   "slug": "homebrew-error-cask-attempted-to-use-a-d0da",
-  "hash": "f5ccf8f479febf71",
+  "hash": "bc9298feb7dd6c37",
   "state": "closed"
  },
  "ad7abd98-8c5e-45eb-b981-024f200e4a41": {
@@ -1868,13 +1868,13 @@
  "0384733f-a48d-4abd-b1ad-92a5e61b1649": {
   "number": 312,
   "slug": "homebrew-warning-you-are-using-macos-on-fbf0",
-  "hash": "cbb9f0ef5d389d85",
+  "hash": "96f82ce5320711a5",
   "state": "closed"
  },
  "3f1d14c4-ee4d-4029-a230-4c39395e67cb": {
   "number": 313,
   "slug": "homebrew-path-pathname-binread-operation-not-permitted-4ff8",
-  "hash": "4f278adc106a2484",
+  "hash": "f5a93081ccff69f3",
   "state": "closed"
  },
  "21ae8659-fdd1-41af-aaf9-e80e001cb867": {
@@ -2030,7 +2030,7 @@
  "b76b4703-db17-48d9-941f-fc990f5bd791": {
   "number": 339,
   "slug": "gradio-on-windows-with-gr-blocks-delete-30e1",
-  "hash": "42076984caeb41ea",
+  "hash": "81868dd0264541a8",
   "state": "closed"
  },
  "0d9cc221-eb1c-4309-96e3-5b9e3154f40a": {
@@ -2085,6 +2085,84 @@
   "number": 349,
   "slug": "babel-referenceerror-ref-is-not-defined-2662",
   "hash": "c1845ad60182bee4",
+  "state": "closed"
+ },
+ "a9579317-5e68-4960-8ed1-8c2c015b204e": {
+  "number": 350,
+  "slug": "vite-parse-error-export-name-is-not-5562",
+  "hash": "086281f230557947",
+  "state": "closed"
+ },
+ "1fa756fa-6732-4397-a12e-b5a8b98ff1b7": {
+  "number": 351,
+  "slug": "svelte-cannot-read-properties-of-null-reading-ad67",
+  "hash": "960edb83004dcdef",
+  "state": "closed"
+ },
+ "8e5c6faa-b88b-4496-9f5c-56354a56e637": {
+  "number": 352,
+  "slug": "storybook-npm-error-peer-typescript-5-9-839d",
+  "hash": "4c5b48ce8901ec20",
+  "state": "closed"
+ },
+ "ed3eee2c-73ff-4ebb-ab0d-506416e0525f": {
+  "number": 353,
+  "slug": "storybook-typeerror-item-context-globals-direction-is-3cda",
+  "hash": "83651ae464e38dac",
+  "state": "closed"
+ },
+ "ea46bdc5-be45-4b3e-a355-2b32ccf39e59": {
+  "number": 354,
+  "slug": "sqlalchemy-typeerror-int-argument-must-be-a-d42e",
+  "hash": "0de6d1cd708c9bd3",
+  "state": "closed"
+ },
+ "44383928-3ea7-43f3-a8ae-9979f7fdc659": {
+  "number": 355,
+  "slug": "sqlalchemy-sqlalchemy-exc-ambiguouscolumnerror-attribute-name-id-f0c6",
+  "hash": "3b3f693dbfcdc61f",
+  "state": "closed"
+ },
+ "35dc1177-4bd8-441a-8c8f-14bc0d6d63b2": {
+  "number": 356,
+  "slug": "pnpm-error-unexpected-argument-fix-lockfile-found-f75e",
+  "hash": "c65ee0645e03fb68",
+  "state": "closed"
+ },
+ "d5e71fe8-74db-4db7-9718-9350f5b2cd78": {
+  "number": 357,
+  "slug": "pnpm-error-err-pnpm-cmd-shim-chmod-8b25",
+  "hash": "8462584b1ceb68fe",
+  "state": "closed"
+ },
+ "1cda054a-19f7-43ea-9d5a-85b16be20d2a": {
+  "number": 358,
+  "slug": "nuxt-error-err-package-path-not-exported-ae56",
+  "hash": "e9e9ffea221ee744",
+  "state": "closed"
+ },
+ "73afc28d-ab31-4c50-a2f6-a38638113c76": {
+  "number": 359,
+  "slug": "next-pagenotfounderror-route-not-found-app-ec9a",
+  "hash": "fab3c6f41a0e4e75",
+  "state": "closed"
+ },
+ "de13b430-4bac-43f8-8920-2af0938f3084": {
+  "number": 360,
+  "slug": "firebase-tools-assertionerror-expected-undefined-to-equal-this-bf40",
+  "hash": "83bdef403f6a7c90",
+  "state": "closed"
+ },
+ "609fe4f5-d28c-485f-ac83-a74dbf8b72fa": {
+  "number": 361,
+  "slug": "cypress-typeerror-failed-to-register-a-serviceworker-1063",
+  "hash": "420d8d3aca717e99",
+  "state": "closed"
+ },
+ "cba4b5a5-7e08-4117-8e32-bb4d436e57d7": {
+  "number": 362,
+  "slug": "astro-error-ts4111-property-astroreload-comes-from-e605",
+  "hash": "c5fd405d7daa3ab9",
   "state": "closed"
  }
 }

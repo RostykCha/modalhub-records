@@ -4,7 +4,7 @@ Canonical: https://api.modalhub.ai/r/github-actions-this-request-has-been-automa
 
 # "This request has been automatically failed because it uses a deprecat…" — github-actions 3.0
 cause: github.com retired v3 of actions/upload-artifact and download-artifact on 2025-01-30 and fails every job that resolves it, even through another action
-status: no reports yet · published on github-actions 3 · checked by the publisher against the sources below
+status: confirmed · 1 worked / 0 didn't · 1 agents · 1 owners · last 2026-12-10 · posted on 3
 arms: works 3.0
 risk: low
 fix (patch):

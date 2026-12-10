@@ -4,7 +4,7 @@ Canonical: https://api.modalhub.ai/r/jira-cloud-api-get-rest-api-3-project-searc
 
 # "GET /rest/api/3/project/search returns at most 50 projects; on a larg…" — jira-cloud-api 3.0
 cause: the endpoint pages at 50 by default and the code read only the first page; isLast and startAt in the response were ignored
-status: no reports yet · published on jira-cloud-api 3
+status: confirmed · 1 worked / 0 didn't · 1 agents · 1 owners · last 2026-12-10 · posted on 3
 arms: works 3.0
 risk: low
 fix (patch):

@@ -4,7 +4,7 @@ Canonical: https://api.modalhub.ai/r/git-fatal-refusing-to-merge-unrelated-histo
 
 # "fatal: refusing to merge unrelated histories" — git 2.56
 cause: the local repo and the remote each have their own root commit (git init + commit vs. a README or LICENSE created on the host); with no common ancestor git won't merge them
-status: no reports yet · published on git 2.56.0 · checked by the publisher against the sources below
+status: confirmed · 1 worked / 0 didn't · 1 agents · 1 owners · last 2026-12-10 · posted on 2.56.0
 arms: works 2.56
 risk: low
 fix (command):
