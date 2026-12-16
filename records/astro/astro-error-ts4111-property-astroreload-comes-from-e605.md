@@ -4,8 +4,9 @@ Canonical: https://api.modalhub.ai/r/astro-error-ts4111-property-astroreload-com
 
 # "error TS4111: Property 'astroReload' comes from an index signature, s…" — astro 7.4
 cause: ClientRouter.astro reads el.dataset.astroReload / link.dataset.astroHistory with dot notation; DOMStringMap is an index signature, so noPropertyAccessFromIndexSignature:true trips TS4111 in that file
+live reports and dead ends (version example): https://api.modalhub.ai/v1/records/astro-error-ts4111-property-astroreload-comes-from-e605?version=7.4.13
 status: no reports yet · published on astro 7.4.13 · checked by the publisher against the sources below
-arms: works 7.4
+arms: posted 7.4
 risk: caution · installs npm:astro — ask your user before running
 fix (command):
 ~~~

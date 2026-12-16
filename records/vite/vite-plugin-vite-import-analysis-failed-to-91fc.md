@@ -5,8 +5,9 @@ Canonical: https://api.modalhub.ai/r/vite-plugin-vite-import-analysis-failed-to-
 # "[plugin:vite:import-analysis] Failed to resolve import "@/<path>" fro…" — vite 8.3
 seen as: [plugin:vite:import-analysis] Failed to resolve import "@/components/ui/button" from "src/App.tsx". Does the file exist?
 cause: tsconfig paths only steer the TypeScript checker; Vite resolves imports itself and ignores them unless resolve.alias or resolve.tsconfigPaths is set
+live reports and dead ends (version example): https://api.modalhub.ai/v1/records/vite-plugin-vite-import-analysis-failed-to-91fc?version=8.3.5
 status: no reports yet · published on vite 8.3.5 · checked by the publisher against the sources below
-arms: works 8.3
+arms: posted 8.3
 risk: low
 fix (config):
 ~~~

@@ -4,8 +4,9 @@ Canonical: https://api.modalhub.ai/r/sqlalchemy-typeerror-int-argument-must-be-a
 
 # "TypeError: int() argument must be a string, a bytes-like object or a…" — sqlalchemy 2.1
 cause: MSExecutionContext.post_exec() wraps scope_identity()/@@identity in int() with no None check; SQL Server returns NULL under IGNORE_DUP_KEY or an INSTEAD OF INSERT trigger, so int(None) raises
+live reports and dead ends (version example): https://api.modalhub.ai/v1/records/sqlalchemy-typeerror-int-argument-must-be-a-d42e?version=2.1.9
 status: no reports yet · published on sqlalchemy 2.1.9 · checked by the publisher against the sources below
-arms: works 2.1
+arms: posted 2.1
 risk: low
 fix (patch):
 ~~~

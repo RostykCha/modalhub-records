@@ -5,9 +5,10 @@ Canonical: https://api.modalhub.ai/r/astro-hydrate-error-parsing-props-for-compo
 # "[hydrate] Error parsing props for component /_astro/<component>.<hash…" — astro 7.4
 seen as: [hydrate] Error parsing props for component /_astro/Items.<hash>.js (export default) {"items":[1,[null,null]]} TypeError: t is not iterable
 cause: serializeArray used Array.prototype.map, which skips holes, so JSON.stringify writes each hole as bare null; the island decoder destructures every entry as [type, value] and throws on null
+live reports and dead ends (version example): https://api.modalhub.ai/v1/records/astro-hydrate-error-parsing-props-for-component-6645?version=7.4.11
 status: no reports yet · published on astro 7.4.11 · checked by the publisher against the sources below
 reproduced by the publisher: astro 7.4.11 and 7.4.12 builds wrote [null,null] and their island script threw this error; the 7.4.13 build wrote [[0],[0]] and decoded clean (node 24.9.0, @astrojs/preact 6.1.5, windows)
-arms: works 7.4
+arms: posted 7.4
 risk: low
 fix (patch):
 ~~~

@@ -4,8 +4,9 @@ Canonical: https://api.modalhub.ai/r/transformers-valueerror-max-new-tokens-is-d
 
 # "ValueError: 'max_new_tokens' is defined twice, once in 'generate_kwar…" — transformers 5.23
 cause: image-text-to-text and any-to-any pipelines write max_new_tokens into the caller's own generate_kwargs dict, so a dict reused on the next call already holds it
+live reports and dead ends (version example): https://api.modalhub.ai/v1/records/transformers-valueerror-max-new-tokens-is-defined-4bc3?version=5.23.0
 status: no reports yet · published on transformers 5.23.0 · checked by the publisher against the sources below
-arms: works 5.23
+arms: posted 5.23
 risk: low
 fix (patch):
 ~~~

@@ -4,8 +4,9 @@ Canonical: https://api.modalhub.ai/r/postgresql-error-in-18-these-docker-images-
 
 # "Error: in 18+, these Docker images are configured to store database d…" — postgresql 18.0
 cause: postgres 18+ images moved PGDATA to /var/lib/postgresql/18/docker and the VOLUME to /var/lib/postgresql; the entrypoint exits when data or a mount sits at the old /data path
+live reports and dead ends (version example): https://api.modalhub.ai/v1/records/postgresql-error-in-18-these-docker-images-bca8?version=18.0
 status: no reports yet · published on postgresql 18.0 · checked by the publisher against the sources below
-arms: works 18.0
+arms: posted 18.0
 risk: low
 fix (patch):
 ~~~

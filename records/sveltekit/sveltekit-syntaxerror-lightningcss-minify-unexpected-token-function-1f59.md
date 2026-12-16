@@ -4,9 +4,10 @@ Canonical: https://api.modalhub.ai/r/sveltekit-syntaxerror-lightningcss-minify-u
 
 # "SyntaxError: [lightningcss minify] Unexpected token Function("anchore…" — sveltekit 3.3
 cause: Kit up to 3.3.0 recomputes build.cssMinify from build.minify, dropping a user-set 'esbuild', so Vite 8 minifies CSS with its default Lightning CSS, which cannot parse @container anchored()
+live reports and dead ends (version example): https://api.modalhub.ai/v1/records/sveltekit-syntaxerror-lightningcss-minify-unexpected-token-function-1f59?version=3.3.0
 status: no reports yet · published on sveltekit 3.3.0 · checked by the publisher against the sources below
 reproduced by the publisher: SvelteKit 3.3.0 with vite 8.3.8, lightningcss 1.33.0 and esbuild 0.28.2 fails the build with this error (exit 1); 3.3.1 builds with exit 0
-arms: works 3.3
+arms: posted 3.3
 risk: low
 fix (patch):
 ~~~

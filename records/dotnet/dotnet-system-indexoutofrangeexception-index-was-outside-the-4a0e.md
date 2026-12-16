@@ -4,9 +4,10 @@ Canonical: https://api.modalhub.ai/r/dotnet-system-indexoutofrangeexception-inde
 
 # "System.IndexOutOfRangeException: Index was outside the bounds of the…" — dotnet 10.0
 cause: for non-ASCII input Uri rebuilds its string without bidi controls, but CreateUriInfo indexed that shorter copy with offsets from the original, so a host of only bidi chars reads past its end
+live reports and dead ends (version example): https://api.modalhub.ai/v1/records/dotnet-system-indexoutofrangeexception-index-was-outside-the-4a0e?version=10.0.14
 status: no reports yet · published on dotnet 10.0.14 · checked by the publisher against the sources below
 reproduced by the publisher: .NET runtime 10.0.15 throws this error for all 7 reporter inputs, 11.0.0 returns TryCreate=true for them (runtime:10.0 and runtime:11.0 images)
-arms: works 10.0
+arms: posted 10.0
 risk: low
 fix (patch):
 ~~~

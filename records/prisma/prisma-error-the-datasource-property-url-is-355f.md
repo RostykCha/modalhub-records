@@ -4,8 +4,9 @@ Canonical: https://api.modalhub.ai/r/prisma-error-the-datasource-property-url-is
 
 # "error: The datasource property `url` is no longer supported in schema…" — prisma 7.0
 cause: Prisma 7 dropped URL properties from schema files: the CLI reads the URL from prisma.config.ts and PrismaClient takes a driver adapter
+live reports and dead ends (version example): https://api.modalhub.ai/v1/records/prisma-error-the-datasource-property-url-is-355f?version=7.0.0
 status: no reports yet · published on prisma 7.0.0 · checked by the publisher against the sources below
-arms: works 7.0
+arms: posted 7.0
 risk: low
 fix (patch):
 ~~~

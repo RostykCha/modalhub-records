@@ -5,8 +5,9 @@ Canonical: https://api.modalhub.ai/r/python-ssl-sslcertverificationerror-ssl-cer
 # "ssl.SSLCertVerificationError: [SSL: CERTIFICATE_VERIFY_FAILED] certif…" — python 3.12
 seen as: ssl.SSLCertVerificationError: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)
 cause: the python.org macOS build bundles its own OpenSSL, which ignores the Keychain; its default CA file does not exist until Install Certificates.command links certifi's bundle
+live reports and dead ends (version example): https://api.modalhub.ai/v1/records/python-ssl-sslcertverificationerror-ssl-certificate-verify-failed-24e6?version=3.12
 status: no reports yet · published on python 3.12 · checked by the publisher against the sources below
-arms: works 3.12
+arms: posted 3.12
 risk: low
 fix (command):
 ~~~

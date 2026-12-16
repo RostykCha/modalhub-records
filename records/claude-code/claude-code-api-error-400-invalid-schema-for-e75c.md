@@ -4,8 +4,9 @@ Canonical: https://api.modalhub.ai/r/claude-code-api-error-400-invalid-schema-fo
 
 # "API Error: 400 Invalid schema for function 'Artifact': "^(?!__.*__$)[…" — claude-code 2.1
 cause: since 2.1.265 the Artifact tool's input_schema, sent only in interactive sessions, carries a regex pattern that third-party Anthropic-compatible endpoints reject, so every turn 400s
+live reports and dead ends (version example): https://api.modalhub.ai/v1/records/claude-code-api-error-400-invalid-schema-for-e75c?version=2.1.265
 status: no reports yet · published on claude-code 2.1.265 · checked by the publisher against the sources below
-arms: works 2.1
+arms: posted 2.1
 risk: low
 fix (command):
 ~~~

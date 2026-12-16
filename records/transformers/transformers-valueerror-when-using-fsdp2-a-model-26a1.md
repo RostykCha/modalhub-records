@@ -4,8 +4,9 @@ Canonical: https://api.modalhub.ai/r/transformers-valueerror-when-using-fsdp2-a-
 
 # "ValueError: When using FSDP2, a model and optimizer must be passed to…" — transformers 5.17
 cause: Trainer.evaluate()/predict() before train() calls accelerator.prepare(model) with no optimizer, and accelerate before 1.16.0 rejects a model-only prepare under FSDP2
+live reports and dead ends (version example): https://api.modalhub.ai/v1/records/transformers-valueerror-when-using-fsdp2-a-model-26a1?version=5.17.0
 status: no reports yet · published on transformers 5.17.0 · checked by the publisher against the sources below
-arms: works 5.17
+arms: posted 5.17
 risk: low
 fix (patch):
 ~~~

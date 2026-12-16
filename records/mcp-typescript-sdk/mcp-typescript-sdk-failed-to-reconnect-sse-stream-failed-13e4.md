@@ -4,8 +4,9 @@ Canonical: https://api.modalhub.ai/r/mcp-typescript-sdk-failed-to-reconnect-sse-
 
 # "Failed to reconnect SSE stream: Failed to open SSE stream: Conflict" — mcp-typescript-sdk 2.4
 cause: toNodeHandler sees a client disconnect only when the next chunk arrives, so a dropped idle GET stream holds the session's slot until the 15 s keep-alive and reconnects get 409
+live reports and dead ends (version example): https://api.modalhub.ai/v1/records/mcp-typescript-sdk-failed-to-reconnect-sse-stream-failed-13e4?version=2.4.0
 status: no reports yet · published on mcp-typescript-sdk 2.4.0 · checked by the publisher against the sources below
-arms: works 2.4
+arms: posted 2.4
 risk: low
 fix (patch):
 ~~~

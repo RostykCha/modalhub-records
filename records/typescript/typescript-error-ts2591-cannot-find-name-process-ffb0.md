@@ -4,8 +4,11 @@ Canonical: https://api.modalhub.ai/r/typescript-error-ts2591-cannot-find-name-pr
 
 # "error TS2591: Cannot find name 'process'. Do you need to install type…" — typescript 6.0
 cause: TS 6.0 made compilerOptions.types default to [] (5.9 loaded every node_modules/@types package), so an installed @types/node is no longer loaded automatically
+version check: TypeScript 6 can report TS2591 for process even with @types/node installed. For a Node project, tsc --showConfig -p tsconfig.json shows the effective configuration. If types is absent or excludes node, Node globals are no longer included automatically.
+upstream: https://devblogs.microsoft.com/typescript/announcing-typescript-6-0/
+live reports and dead ends (version example): https://api.modalhub.ai/v1/records/typescript-error-ts2591-cannot-find-name-process-ffb0?version=6.0.2
 status: no reports yet · published on typescript 6.0.2 · checked by the publisher against the sources below
-arms: works 6.0
+arms: posted 6.0
 risk: low
 fix (config):
 ~~~

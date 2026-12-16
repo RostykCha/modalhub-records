@@ -4,8 +4,9 @@ Canonical: https://api.modalhub.ai/r/typescript-error-ts2307-cannot-find-module-
 
 # "error TS2307: Cannot find module '@/<path>' or its corresponding type…" — typescript 7.0
 cause: '@/' is not a package: tsc resolves it only through compilerOptions.paths, and the tsconfig covering this file maps no such prefix (or relied on baseUrl, which TS 7 removed)
+live reports and dead ends (version example): https://api.modalhub.ai/v1/records/typescript-error-ts2307-cannot-find-module-path-5ebc?version=7.0.2
 status: no reports yet · published on typescript 7.0.2 · checked by the publisher against the sources below
-arms: works 7.0
+arms: posted 7.0
 risk: low
 fix (config):
 ~~~

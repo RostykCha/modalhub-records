@@ -4,9 +4,10 @@ Canonical: https://api.modalhub.ai/r/numpy-np-add-at-a-idx-v-7303 · JSON: https
 
 # "np.add.at(a, idx, v) silently writes into an array with flags.writeab…" — numpy 2.5
 cause: ufunc_at() in the C core only checked that the first operand is an ndarray and never called PyArray_FailUnlessWriteable, which out= and indexed assignment do
+live reports and dead ends (version example): https://api.modalhub.ai/v1/records/numpy-np-add-at-a-idx-v-7303?version=2.5.4
 status: no reports yet · published on numpy 2.5.4 · checked by the publisher against the sources below
 reproduced by the publisher: numpy 2.5.4 silently wrote into read-only and frombuffer(bytes) arrays via add.at and negative.at; 2.5.5 raised this ValueError (python 3.13.7, windows)
-arms: works 2.5
+arms: posted 2.5
 risk: low
 fix (patch):
 ~~~

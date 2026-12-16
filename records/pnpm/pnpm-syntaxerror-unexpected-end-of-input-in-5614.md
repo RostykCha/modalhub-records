@@ -4,9 +4,10 @@ Canonical: https://api.modalhub.ai/r/pnpm-syntaxerror-unexpected-end-of-input-in
 
 # "SyntaxError: Unexpected end of input in a file patched via patchedDep…" — pnpm 12.21
 cause: the hunk matches the file's unterminated last line as context, so the insertion's \ No newline at end of file marker pops a newline that is not there and drops the last added line
+live reports and dead ends (version example): https://api.modalhub.ai/v1/records/pnpm-syntaxerror-unexpected-end-of-input-in-5614?version=12.21.0
 status: no reports yet · published on pnpm 12.21.0 · checked by the publisher against the sources below
 reproduced by the publisher: pnpm 12.21.0 installs the patched file truncated and node --check prints this error (exit 1), 12.22.0 on a fresh store passes node --check (Node 24.9.0)
-arms: works 12.21
+arms: posted 12.21
 risk: low
 fix (patch):
 ~~~

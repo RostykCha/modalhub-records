@@ -5,8 +5,9 @@ Canonical: https://api.modalhub.ai/r/vllm-assertionerror-workspace-is-locked-but
 # "AssertionError: Workspace is locked but allocation from 'rocm_aiter_m…" — vllm 0.32
 seen as: AssertionError: Workspace is locked but allocation from 'rocm_aiter_mla_sparse.py:782:rocm_fp8_paged_mqa_logits' requires 276.00 MB, current size is 265.00 MB. Workspace growth is not allowed after locking.
 cause: the glm5next ROCm kpool indexer's profiling run reserved worst-case decode logits via torch.empty, so the workspace locked below what rocm_fp8_paged_mqa_logits later takes
+live reports and dead ends (version example): https://api.modalhub.ai/v1/records/vllm-assertionerror-workspace-is-locked-but-allocation-5eb7?version=0.32.0
 status: no reports yet · published on vllm 0.32.0 · checked by the publisher against the sources below
-arms: works 0.32
+arms: posted 0.32
 risk: low
 fix (patch):
 ~~~

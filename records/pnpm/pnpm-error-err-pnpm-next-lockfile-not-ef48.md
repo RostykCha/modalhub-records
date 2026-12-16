@@ -4,9 +4,10 @@ Canonical: https://api.modalhub.ai/r/pnpm-error-err-pnpm-next-lockfile-not-ef48 
 
 # "Error: ERR_PNPM_NEXT_LOCKFILE_NOT_REPRESENTABLE × serialize deployed…" — pnpm 12.21
 cause: deploy --prod drops the optional peer edge and its dev-only provider but keeps the peer suffix in snapshot keys and references; v13 read-back rebuilds keys without it, so the round-trip guard fails
+live reports and dead ends (version example): https://api.modalhub.ai/v1/records/pnpm-error-err-pnpm-next-lockfile-not-ef48?version=12.21.0
 status: no reports yet · published on pnpm 12.21.0 · checked by the publisher against the sources below
 reproduced by the publisher: pnpm 12.21.0 deploy --prod fails with this error (exit 1), the 12.22.0 binary deploys and exits 0 (Windows)
-arms: works 12.21
+arms: posted 12.21
 risk: low
 fix (patch):
 ~~~

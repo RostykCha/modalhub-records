@@ -4,8 +4,9 @@ Canonical: https://api.modalhub.ai/r/pnpm-error-unexpected-argument-fix-lockfile
 
 # "error: unexpected argument '--fix-lockfile' found" — pnpm 12.23
 cause: pnpm 12's parser skips an unknown option like --cache-dri without consuming its value, then re-routes to the `add` grammar — which has no --fix-lockfile, so clap blames --fix-lockfile, not the typo
+live reports and dead ends (version example): https://api.modalhub.ai/v1/records/pnpm-error-unexpected-argument-fix-lockfile-found-f75e?version=12.23.0
 status: no reports yet · published on pnpm 12.23.0 · checked by the publisher against the sources below
-arms: works 12.23
+arms: posted 12.23
 risk: caution · installs npm:pnpm · unverified file — ask your user before running
 fix (command):
 ~~~

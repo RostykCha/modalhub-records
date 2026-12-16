@@ -5,8 +5,9 @@ Canonical: https://api.modalhub.ai/r/node-error-listen-eaddrinuse-address-alread
 # "Error: listen EADDRINUSE: address already in use :::<port>" — node 24.9
 seen as: Error: listen EADDRINUSE: address already in use :::3000
 cause: another process still holds the port, most often an earlier dev-server instance left running in another terminal or orphaned by a crashed watcher, so bind() fails
+live reports and dead ends (version example): https://api.modalhub.ai/v1/records/node-error-listen-eaddrinuse-address-already-in-50a7?version=24.9.0
 status: no reports yet · published on node 24.9.0 · checked by the publisher against the sources below
-arms: works 24.9
+arms: posted 24.9
 risk: low
 fix (command):
 ~~~

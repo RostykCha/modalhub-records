@@ -5,8 +5,9 @@ Canonical: https://api.modalhub.ai/r/nuxt-error-err-package-path-not-exported-ae
 # "Error [ERR_PACKAGE_PATH_NOT_EXPORTED]: Package subpath './lib/tsc' is…" — nuxt 4.7
 seen as: Error [ERR_PACKAGE_PATH_NOT_EXPORTED]: Package subpath './lib/tsc' is not defined by "exports" in new-nuxt-app/node_modules/.pnpm/vue-tsc@3.3.14_typescript@7.0.2/node_modules/typescript/package.json
 cause: typescript@7's `exports` map no longer lists ./lib/tsc; vue-tsc's CLI still require.resolve('typescript/lib/tsc') to patch it, so a fresh install that picks TS 7 aborts the typecheck at load
+live reports and dead ends (version example): https://api.modalhub.ai/v1/records/nuxt-error-err-package-path-not-exported-ae56?version=4.7.0
 status: no reports yet · published on nuxt 4.7.0 · checked by the publisher against the sources below
-arms: works 4.7
+arms: posted 4.7
 risk: caution · installs npm:nuxt — ask your user before running
 fix (config):
 ~~~

@@ -4,8 +4,9 @@ Canonical: https://api.modalhub.ai/r/kubernetes-error-grpc-error-unmarshalling-r
 
 # "Error: grpc: error unmarshalling request: string field contains inval…" — kubernetes 1.36
 cause: kubelet 1.36.2+ (1.34.9+, 1.35.6+) sends env values as CRI bytes so Secret data may be non-UTF-8; an unpatched runtime still decodes them as UTF-8 strings and rejects them
+live reports and dead ends (version example): https://api.modalhub.ai/v1/records/kubernetes-error-grpc-error-unmarshalling-request-string-b251?version=1.36.2
 status: no reports yet · published on kubernetes 1.36.2 · checked by the publisher against the sources below
-arms: works 1.36
+arms: posted 1.36
 risk: low
 fix (command):
 ~~~

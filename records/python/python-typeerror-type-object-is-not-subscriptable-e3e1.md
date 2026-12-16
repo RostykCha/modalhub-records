@@ -4,8 +4,9 @@ Canonical: https://api.modalhub.ai/r/python-typeerror-type-object-is-not-subscri
 
 # "TypeError: 'type' object is not subscriptable" — python 3.8
 cause: builtin generics such as list[int] and dict[str, int] arrived in Python 3.9 (PEP 585); 3.8 evaluates the annotation at def time and list has no __class_getitem__
+live reports and dead ends (version example): https://api.modalhub.ai/v1/records/python-typeerror-type-object-is-not-subscriptable-e3e1?version=3.8
 status: no reports yet · published on python 3.8 · checked by the publisher against the sources below
-arms: works 3.8
+arms: posted 3.8
 risk: low
 fix (patch):
 ~~~

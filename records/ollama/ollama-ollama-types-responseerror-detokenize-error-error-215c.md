@@ -4,8 +4,9 @@ Canonical: https://api.modalhub.ai/r/ollama-ollama-types-responseerror-detokeniz
 
 # "ollama._types.ResponseError: detokenize error: {"error":{"code":500,"…" — ollama 0.40
 cause: The deprecated generate context is one model's token IDs; another model fails to detokenize IDs past its vocabulary
+live reports and dead ends (version example): https://api.modalhub.ai/v1/records/ollama-ollama-types-responseerror-detokenize-error-error-215c?version=0.40.6
 status: no reports yet · published on ollama 0.40.6 · checked by the publisher against the sources below
-arms: works 0.40
+arms: posted 0.40
 risk: low
 fix (patch):
 ~~~

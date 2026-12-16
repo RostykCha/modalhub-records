@@ -4,8 +4,9 @@ Canonical: https://api.modalhub.ai/r/react-accessing-element-ref-was-removed-in-
 
 # "Accessing element.ref was removed in React 19. ref is now a regular p…" — react 19.0
 cause: React 19 moved ref into props; element.ref is now a dev-only getter that logs this when code, typically a cloneElement wrapper, reads it
+live reports and dead ends (version example): https://api.modalhub.ai/v1/records/react-accessing-element-ref-was-removed-in-195c?version=19.0.0
 status: no reports yet · published on react 19.0.0 · checked by the publisher against the sources below
-arms: works 19.0
+arms: posted 19.0
 risk: low
 fix (patch):
 ~~~

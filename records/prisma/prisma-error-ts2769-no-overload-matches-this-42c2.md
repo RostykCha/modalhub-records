@@ -5,8 +5,9 @@ Canonical: https://api.modalhub.ai/r/prisma-error-ts2769-no-overload-matches-thi
 # "error TS2769: No overload matches this call. The last overload gave t…" — prisma 8.0
 seen as: error TS2769: No overload matches this call. The last overload gave the following error. Type '{ en: string; de: string; }' is not assignable to type 'string'.
 cause: before rc.19 the ORM's create/update inputs were built on the read row (FieldOutputTypes, the codec's output type) and never read FieldInputTypes; the db.sql lane reads the input type
+live reports and dead ends (version example): https://api.modalhub.ai/v1/records/prisma-error-ts2769-no-overload-matches-this-42c2?version=8.0.0-rc.12
 status: no reports yet · published on prisma 8.0.0-rc.12 · checked by the publisher against the sources below
-arms: works 8.0
+arms: posted 8.0
 risk: low
 fix (patch):
 ~~~

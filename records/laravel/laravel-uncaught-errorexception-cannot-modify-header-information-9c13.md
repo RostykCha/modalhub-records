@@ -4,8 +4,9 @@ Canonical: https://api.modalhub.ai/r/laravel-uncaught-errorexception-cannot-modi
 
 # "Uncaught ErrorException: Cannot modify header information - headers a…" — laravel 13.39
 cause: the afterResponse() job throws after the response went out; HandleExceptions reports it, then renders an error response, and Symfony 8 sendHeaders() calls header() even once headers_sent()
+live reports and dead ends (version example): https://api.modalhub.ai/v1/records/laravel-uncaught-errorexception-cannot-modify-header-information-9c13?version=13.39.0
 status: no reports yet · published on laravel 13.39.0 · checked by the publisher against the sources below
-arms: works 13.39
+arms: posted 13.39
 risk: low
 fix (patch):
 ~~~

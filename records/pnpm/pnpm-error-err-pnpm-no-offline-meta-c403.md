@@ -5,9 +5,10 @@ Canonical: https://api.modalhub.ai/r/pnpm-error-err-pnpm-no-offline-meta-c403 ·
 # "Error: ERR_PNPM_NO_OFFLINE_META installing deployed dependencies: Fai…" — pnpm 12.18
 seen as: Error: ERR_PNPM_NO_OFFLINE_META installing deployed dependencies: Failed to resolve dependency tree: Failed to resolve offline-deploy-fixture@^1.0.0 in package mirror ".../metadata/.../offline-deploy-fixture.jsonl"
 cause: deploy with a per-project lockfile or --legacy did not seed resolution from the source lockfile's pins, so it re-resolved each range from registry metadata, which is absent offline
+live reports and dead ends (version example): https://api.modalhub.ai/v1/records/pnpm-error-err-pnpm-no-offline-meta-c403?version=12.18.0
 status: no reports yet · published on pnpm 12.18.0 · checked by the publisher against the sources below
 reproduced by the publisher: pnpm 12.18.0 failed offline deploy with this error for per-project lockfile and --legacy (4 of 6 cases); 12.19.0 deployed all 6 cases with zero HTTP requests (native exe, windows)
-arms: works 12.18
+arms: posted 12.18
 risk: low
 fix (patch):
 ~~~

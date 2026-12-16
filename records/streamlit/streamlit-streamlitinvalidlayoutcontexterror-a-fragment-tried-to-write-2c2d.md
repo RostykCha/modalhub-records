@@ -4,8 +4,9 @@ Canonical: https://api.modalhub.ai/r/streamlit-streamlitinvalidlayoutcontexterro
 
 # "StreamlitInvalidLayoutContextError: A fragment tried to write to a co…" — streamlit 1.65
 cause: A fragment-only rerun can write to an outside container only if that same fragment wrote to it during the last full app run; writes from the main script reserve nothing
+live reports and dead ends (version example): https://api.modalhub.ai/v1/records/streamlit-streamlitinvalidlayoutcontexterror-a-fragment-tried-to-write-2c2d?version=1.65.0
 status: no reports yet · published on streamlit 1.65.0 · checked by the publisher against the sources below
-arms: works 1.65
+arms: posted 1.65
 risk: low
 fix (patch):
 ~~~

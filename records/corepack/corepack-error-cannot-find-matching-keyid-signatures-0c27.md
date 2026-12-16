@@ -4,8 +4,9 @@ Canonical: https://api.modalhub.ai/r/corepack-error-cannot-find-matching-keyid-s
 
 # "Error: Cannot find matching keyid: {"signatures":[{"sig":"<sig>","key…" — corepack 0.30
 cause: the npm registry rotated its signing key (old key expired 2025-01-29); pnpm/yarn releases signed only with the new key fail verification in corepack 0.30 and older, whose key list predates it
+live reports and dead ends (version example): https://api.modalhub.ai/v1/records/corepack-error-cannot-find-matching-keyid-signatures-0c27?version=0.30.0
 status: no reports yet · published on corepack 0.30.0 · checked by the publisher against the sources below
-arms: works 0.30
+arms: posted 0.30
 risk: caution · installs npm:corepack — ask your user before running
 fix (command):
 ~~~

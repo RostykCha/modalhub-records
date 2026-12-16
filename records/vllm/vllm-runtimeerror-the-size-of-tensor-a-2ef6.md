@@ -4,8 +4,9 @@ Canonical: https://api.modalhub.ai/r/vllm-runtimeerror-the-size-of-tensor-a-2ef6
 
 # "RuntimeError: The size of tensor a (3072) must match the size of tens…" — vllm 0.28
 cause: FLASHINFER_TRTLLM_MXFP4_BF16 pads hidden 2880->3072 but its experts return 2880 wide; the modular MoE kernel sized output from the padded input, so the EP finalize copy fails
+live reports and dead ends (version example): https://api.modalhub.ai/v1/records/vllm-runtimeerror-the-size-of-tensor-a-2ef6?version=0.28.0
 status: no reports yet · published on vllm 0.28.0 · checked by the publisher against the sources below
-arms: works 0.28
+arms: posted 0.28
 risk: low
 fix (patch):
 ~~~

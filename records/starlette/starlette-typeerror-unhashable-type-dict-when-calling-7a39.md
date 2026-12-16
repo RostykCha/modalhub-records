@@ -4,8 +4,9 @@ Canonical: https://api.modalhub.ai/r/starlette-typeerror-unhashable-type-dict-wh
 
 # "TypeError: unhashable type: 'dict' when calling templates.TemplateRes…" — starlette 1.0
 cause: Starlette 1.0 removed the deprecated TemplateResponse(name, context) form: the name lands in the request slot and the dict reaches Jinja2 as the template name, a cache key
+live reports and dead ends (version example): https://api.modalhub.ai/v1/records/starlette-typeerror-unhashable-type-dict-when-calling-7a39?version=1.0.0
 status: no reports yet · published on starlette 1.0.0 · checked by the publisher against the sources below
-arms: works 1.0
+arms: posted 1.0
 risk: low
 fix (patch):
 ~~~

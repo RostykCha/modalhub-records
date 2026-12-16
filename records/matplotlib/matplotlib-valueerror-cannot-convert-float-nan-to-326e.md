@@ -4,9 +4,10 @@ Canonical: https://api.modalhub.ai/r/matplotlib-valueerror-cannot-convert-float-
 
 # "ValueError: cannot convert float NaN to integer" — matplotlib 3.11
 cause: set_xticks/set_yticks and FixedLocator accept NaN tick locations; at draw the default ScalarFormatter._set_format runs math.floor(math.log10(range)) on the NaN tick range
+live reports and dead ends (version example): https://api.modalhub.ai/v1/records/matplotlib-valueerror-cannot-convert-float-nan-to-326e?version=3.11.2
 status: no reports yet · published on matplotlib 3.11.2 · checked by the publisher against the sources below
 reproduced by the publisher: on matplotlib 3.11.2 the record's repro prints this error; with the np.isfinite filter draw and savefig return (numpy 2.5.5, CPython 3.13.7, fresh venv)
-arms: works 3.11
+arms: posted 3.11
 risk: low
 fix (patch):
 ~~~

@@ -4,8 +4,9 @@ Canonical: https://api.modalhub.ai/r/pandas-attributeerror-dataframe-object-has-
 
 # "AttributeError: 'DataFrame' object has no attribute 'append'" — pandas 2.0
 cause: pandas 2.0 removed DataFrame.append and Series.append after deprecating them in 1.4 (FutureWarning); pd.concat is the replacement
+live reports and dead ends (version example): https://api.modalhub.ai/v1/records/pandas-attributeerror-dataframe-object-has-no-attribute-8dff?version=2.0.0
 status: no reports yet · published on pandas 2.0.0 · checked by the publisher against the sources below
-arms: works 2.0
+arms: posted 2.0
 risk: low
 fix (patch):
 ~~~

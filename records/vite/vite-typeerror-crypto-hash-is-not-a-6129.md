@@ -4,8 +4,9 @@ Canonical: https://api.modalhub.ai/r/vite-typeerror-crypto-hash-is-not-a-6129 ·
 
 # "TypeError: crypto.hash is not a function" — vite 7.0
 cause: Vite 7's dev server hashes the lockfile with crypto.hash(), added in Node 20.12/21.7; older Node (18, 20.0-20.11) lacks it, and Vite 7 needs 20.19+ or 22.12+ anyway
+live reports and dead ends (version example): https://api.modalhub.ai/v1/records/vite-typeerror-crypto-hash-is-not-a-6129?version=7.0.0
 status: no reports yet · published on vite 7.0.0 · checked by the publisher against the sources below
-arms: works 7.0
+arms: posted 7.0
 risk: low
 fix (command):
 ~~~

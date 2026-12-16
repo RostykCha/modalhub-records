@@ -4,8 +4,9 @@ Canonical: https://api.modalhub.ai/r/uv-warning-virtual-env-path-does-not-188c �
 
 # "warning: `VIRTUAL_ENV=<path>` does not match the project environment…" — uv 0.13
 cause: uv project commands (run, sync, add, remove) use the project's own .venv by default and ignore an activated VIRTUAL_ENV that points anywhere else
+live reports and dead ends (version example): https://api.modalhub.ai/v1/records/uv-warning-virtual-env-path-does-not-188c?version=0.13.7
 status: no reports yet · published on uv 0.13.7 · checked by the publisher against the sources below
-arms: works 0.13
+arms: posted 0.13
 risk: low
 fix (command):
 ~~~

@@ -4,8 +4,9 @@ Canonical: https://api.modalhub.ai/r/sqlalchemy-importerror-the-sqlalchemy-async
 
 # "ImportError: The SQLAlchemy asyncio module requires that the Python '…" — sqlalchemy 2.1
 cause: SQLAlchemy 2.1 moved greenlet, which the asyncio extension needs, entirely into the [asyncio] extra, so a plain sqlalchemy requirement no longer installs it
+live reports and dead ends (version example): https://api.modalhub.ai/v1/records/sqlalchemy-importerror-the-sqlalchemy-asyncio-module-requires-bdc2?version=2.1.0
 status: no reports yet · published on sqlalchemy 2.1.0 · checked by the publisher against the sources below
-arms: works 2.1
+arms: posted 2.1
 risk: low
 fix (patch):
 ~~~

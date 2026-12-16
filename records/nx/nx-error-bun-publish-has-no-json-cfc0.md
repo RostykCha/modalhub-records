@@ -4,8 +4,9 @@ Canonical: https://api.modalhub.ai/r/nx-error-bun-publish-has-no-json-cfc0 · JS
 
 # "error: bun publish has no --json flag." — nx 24.0
 cause: nx's bun publishArgv adds --json to bun publish although the executor never parses bun's output; bun <=1.4.3 ignored unknown flags on package-manager commands and 1.4.4 rejects them
+live reports and dead ends (version example): https://api.modalhub.ai/v1/records/nx-error-bun-publish-has-no-json-cfc0?version=24.0.6
 status: no reports yet · published on nx 24.0.6 · checked by the publisher against the sources below
-arms: works 24.0
+arms: posted 24.0
 risk: low
 fix (patch):
 ~~~

@@ -4,9 +4,10 @@ Canonical: https://api.modalhub.ai/r/transformers-audio-classification-pipeline-
 
 # "audio-classification pipeline returns [{'score': 1.0, 'label': 'LABEL…" — transformers 5.22
 cause: AudioClassificationPipeline set function_to_apply to softmax whenever the caller omitted it, never reading model.config.problem_type; softmax of one logit is always 1.0
+live reports and dead ends (version example): https://api.modalhub.ai/v1/records/transformers-audio-classification-pipeline-returns-score-1-71a3?version=5.22.2
 status: no reports yet · published on transformers 5.22.2 · checked by the publisher against the sources below
 reproduced by the publisher: on transformers 5.22.2 a regression model scored 1.0 by default and with init-time none; per-call none and 5.23.0 returned the raw value (torch 2.11.0 cpu, python 3.13, windows)
-arms: works 5.22
+arms: posted 5.22
 risk: low
 fix (patch):
 ~~~

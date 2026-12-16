@@ -4,8 +4,9 @@ Canonical: https://api.modalhub.ai/r/webpack-error-error-hex-digital-envelope-ro
 
 # "Error: error:0308010C:digital envelope routines::unsupported" — webpack 4.44
 cause: Node 17+ bundles OpenSSL 3, which disables MD4; webpack 4 and webpack 5 before 5.61 hash with crypto.createHash('md4'), so the build throws ERR_OSSL_EVP_UNSUPPORTED
+live reports and dead ends (version example): https://api.modalhub.ai/v1/records/webpack-error-error-hex-digital-envelope-routines-5136?version=4.44.2
 status: no reports yet · published on webpack 4.44.2 · checked by the publisher against the sources below
-arms: works 4.44
+arms: posted 4.44
 risk: caution · installs npm:webpack — ask your user before running
 fix (command):
 ~~~

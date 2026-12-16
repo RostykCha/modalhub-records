@@ -4,8 +4,9 @@ Canonical: https://api.modalhub.ai/r/vllm-assertionerror-decode-context-parallel
 
 # "AssertionError: Decode Context Parallelism (DCP) requires attention i…" — vllm 0.29
 cause: on ROCm a sparse-MLA (DSA) model gets only ROCM_AITER_MLA_SPARSE, whose impl never returns the decode softmax LSE that DCP needs to merge each rank's partial attention
+live reports and dead ends (version example): https://api.modalhub.ai/v1/records/vllm-assertionerror-decode-context-parallelism-dcp-requires-a78d?version=0.29.0
 status: no reports yet · published on vllm 0.29.0 · checked by the publisher against the sources below
-arms: works 0.29
+arms: posted 0.29
 risk: low
 fix (config):
 ~~~

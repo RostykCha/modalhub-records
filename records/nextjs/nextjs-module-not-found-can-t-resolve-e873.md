@@ -4,8 +4,9 @@ Canonical: https://api.modalhub.ai/r/nextjs-module-not-found-can-t-resolve-e873 
 
 # "Module not found: Can't resolve 'fs'" — nextjs 16.4
 cause: a module that imports fs is reachable from a 'use client' file, so it is bundled for the browser, where Node built-ins do not exist
+live reports and dead ends (version example): https://api.modalhub.ai/v1/records/nextjs-module-not-found-can-t-resolve-e873?version=16.4.3
 status: no reports yet · published on nextjs 16.4.3 · checked by the publisher against the sources below
-arms: works 16.4
+arms: posted 16.4
 risk: low
 fix (patch):
 ~~~

@@ -4,8 +4,9 @@ Canonical: https://api.modalhub.ai/r/numpy-typeerror-only-0-dimensional-arrays-c
 
 # "TypeError: only 0-dimensional arrays can be converted to Python scala…" — numpy 2.4
 cause: NumPy 2.4 expired the 1.25 deprecation: float(), int(), complex() and math.* on an array with ndim > 0 now raise, even when it holds a single element
+live reports and dead ends (version example): https://api.modalhub.ai/v1/records/numpy-typeerror-only-0-dimensional-arrays-can-3c8f?version=2.4.0
 status: no reports yet · published on numpy 2.4.0 · checked by the publisher against the sources below
-arms: works 2.4
+arms: posted 2.4
 risk: low
 fix (patch):
 ~~~

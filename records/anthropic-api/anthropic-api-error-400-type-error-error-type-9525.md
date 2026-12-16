@@ -5,8 +5,9 @@ Canonical: https://api.modalhub.ai/r/anthropic-api-error-400-type-error-error-ty
 # "Error: 400 {"type":"error","error":{"type":"invalid_request_error","m…" — anthropic-api 1.0
 seen as: Error: 400 {"type":"error","error":{"type":"invalid_request_error","message":"This model does not support assistant message prefill. The conversation must end with a user message."},"request_id":"req_018EeWyXxfu5pfWkrYcMdjWG"}
 cause: Claude Opus 4.6, Sonnet 4.6 and every later model reject a messages array that ends on an assistant turn (prefill); only Opus 4.5, Sonnet 4.5, Haiku 4.5 and older models continue one
+live reports and dead ends (version example): https://api.modalhub.ai/v1/records/anthropic-api-error-400-type-error-error-type-9525?version=1
 status: no reports yet · published on anthropic-api 1 · checked by the publisher against the sources below
-arms: works 1.0
+arms: posted 1.0
 risk: low
 fix (patch):
 ~~~

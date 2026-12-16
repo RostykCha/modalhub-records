@@ -4,8 +4,9 @@ Canonical: https://api.modalhub.ai/r/pandas-attributeerror-nonetype-object-has-n
 
 # "AttributeError: 'NoneType' object has no attribute 'total_seconds'" — pandas 3.1
 cause: python-dateutil 3.0 rewrote tz.tzfile without _trans_list, so pandas no longer detects dateutil zones and get_dst_info calls utcoffset(None), which is None for them
+live reports and dead ends (version example): https://api.modalhub.ai/v1/records/pandas-attributeerror-nonetype-object-has-no-attribute-d98f?version=3.1.0
 status: no reports yet · published on pandas 3.1.0 · checked by the publisher against the sources below
-arms: works 3.1
+arms: posted 3.1
 risk: caution · installs pypi:pandas — ask your user before running
 fix (command):
 ~~~

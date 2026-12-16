@@ -4,8 +4,9 @@ Canonical: https://api.modalhub.ai/r/vllm-runtimeerror-cuda-error-the-provided-p
 
 # "RuntimeError: CUDA error: the provided PTX was compiled with an unsup…" — vllm 0.34
 cause: the kernel PTX was emitted by a CUDA toolkit newer than the installed driver supports (here a source build with nvcc 13.5 on an older driver), so the driver's PTX JIT rejects it
+live reports and dead ends (version example): https://api.modalhub.ai/v1/records/vllm-runtimeerror-cuda-error-the-provided-ptx-c825?version=0.34.0
 status: no reports yet · published on vllm 0.34.0 · checked by the publisher against the sources below
-arms: works 0.34
+arms: posted 0.34
 risk: low
 fix (command):
 ~~~

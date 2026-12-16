@@ -5,8 +5,9 @@ Canonical: https://api.modalhub.ai/r/postgresql-psql-error-connection-to-server-
 # "psql: error: connection to server on socket "/var/run/postgresql/.s.P…" — postgresql 16.4
 seen as: psql: error: connection to server on socket "/var/run/postgresql/.s.PGSQL.5432" failed: FATAL: role "ubuntu" does not exist
 cause: psql and libpq default the role name to the OS user name, and a fresh cluster holds only its bootstrap superuser (usually postgres), so no role by that name exists
+live reports and dead ends (version example): https://api.modalhub.ai/v1/records/postgresql-psql-error-connection-to-server-on-bb71?version=16.4
 status: no reports yet · published on postgresql 16.4 · checked by the publisher against the sources below
-arms: works 16.4
+arms: posted 16.4
 risk: caution · sudo — ask your user before running
 fix (command):
 ~~~

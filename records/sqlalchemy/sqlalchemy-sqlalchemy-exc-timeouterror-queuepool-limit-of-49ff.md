@@ -5,8 +5,9 @@ Canonical: https://api.modalhub.ai/r/sqlalchemy-sqlalchemy-exc-timeouterror-queu
 # "sqlalchemy.exc.TimeoutError: QueuePool limit of size <n> overflow <n>…" — sqlalchemy 2.1
 seen as: sqlalchemy.exc.TimeoutError: QueuePool limit of size 5 overflow 10 reached, connection timed out, timeout 30.00
 cause: On CPython 3.15, 2.1.0rc2-2.1.6 never return a connection the GC collects in a reference cycle, e.g. a Session dropped unclosed mid-transaction, so its pool slot is gone
+live reports and dead ends (version example): https://api.modalhub.ai/v1/records/sqlalchemy-sqlalchemy-exc-timeouterror-queuepool-limit-of-49ff?version=2.1.6
 status: no reports yet · published on sqlalchemy 2.1.6 · checked by the publisher against the sources below
-arms: works 2.1
+arms: posted 2.1
 risk: caution · installs pypi:sqlalchemy — ask your user before running
 fix (command):
 ~~~

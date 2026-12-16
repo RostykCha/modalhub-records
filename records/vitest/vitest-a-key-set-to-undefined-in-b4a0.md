@@ -4,8 +4,9 @@ Canonical: https://api.modalhub.ai/r/vitest-a-key-set-to-undefined-in-b4a0 · JS
 
 # "a key set to undefined in test.env reads as the string 'undefined' in…" — vitest 5.1
 cause: setupEnv copies every test.env key into the worker's import.meta.env proxy, whose set trap assigns process.env[key]; Node stringifies values assigned to process.env, so undefined becomes "undefined"
+live reports and dead ends (version example): https://api.modalhub.ai/v1/records/vitest-a-key-set-to-undefined-in-b4a0?version=5.1.0
 status: no reports yet · published on vitest 5.1.0 · checked by the publisher against the sources below
-arms: works 5.1
+arms: posted 5.1
 risk: low
 fix (patch):
 ~~~

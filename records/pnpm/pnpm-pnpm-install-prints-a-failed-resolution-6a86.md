@@ -4,8 +4,9 @@ Canonical: https://api.modalhub.ai/r/pnpm-pnpm-install-prints-a-failed-resolutio
 
 # "pnpm install prints a failed resolution's cause twice: once inside "F…" — pnpm 12.20
 cause: pnpm 12 drops a cause that the line above restates, but compared each cause only with the last line it kept; the middle level had folded into the outer line, so its own cause printed again
+live reports and dead ends (version example): https://api.modalhub.ai/v1/records/pnpm-pnpm-install-prints-a-failed-resolution-6a86?version=12.20.0
 status: no reports yet · published on pnpm 12.20.0 · checked by the publisher against the sources below
-arms: works 12.20
+arms: posted 12.20
 risk: low
 fix (patch):
 ~~~

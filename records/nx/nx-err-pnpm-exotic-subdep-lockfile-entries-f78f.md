@@ -5,8 +5,9 @@ Canonical: https://api.modalhub.ai/r/nx-err-pnpm-exotic-subdep-lockfile-entries-
 # "ERR_PNPM_EXOTIC_SUBDEP lockfile entries failed verification: <pkg>@<v…" — nx 23.2
 seen as: ERR_PNPM_EXOTIC_SUBDEP lockfile entries failed verification: express@^4.18.0 (resolved via git-repository) is not allowed in subdependencies when blockExoticSubdeps is enabled
 cause: @nx/js:prune-lockfile writes the pruned pnpm-workspace.yaml without the root's blockExoticSubdeps setting; pnpm 12.23+ enforces it on frozen installs, so entries resolved via git fail verification
+live reports and dead ends (version example): https://api.modalhub.ai/v1/records/nx-err-pnpm-exotic-subdep-lockfile-entries-f78f?version=23.2.1
 status: no reports yet · published on nx 23.2.1 · checked by the publisher against the sources below
-arms: works 23.2
+arms: posted 23.2
 risk: low
 fix (config):
 ~~~

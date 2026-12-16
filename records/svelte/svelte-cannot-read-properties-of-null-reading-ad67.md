@@ -4,8 +4,9 @@ Canonical: https://api.modalhub.ai/r/svelte-cannot-read-properties-of-null-readi
 
 # "Cannot read properties of null (reading 'merged') in merge_target" — svelte 5.60
 cause: with experimental.async on, a sync-resolving thenable in {#await} settles while the parent branch is still being built; context is lost and the next async sibling reads null in merge_target
+live reports and dead ends (version example): https://api.modalhub.ai/v1/records/svelte-cannot-read-properties-of-null-reading-ad67?version=5.60.0
 status: no reports yet · published on svelte 5.60.0 · checked by the publisher against the sources below
-arms: works 5.60
+arms: posted 5.60
 risk: low
 fix (patch):
 ~~~

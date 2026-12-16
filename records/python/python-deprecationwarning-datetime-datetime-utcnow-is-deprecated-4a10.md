@@ -4,8 +4,9 @@ Canonical: https://api.modalhub.ai/r/python-deprecationwarning-datetime-datetime
 
 # "DeprecationWarning: datetime.datetime.utcnow() is deprecated and sche…" — python 3.12
 cause: utcnow() returns a naive datetime that many datetime methods treat as local time; 3.12 deprecated it and utcfromtimestamp() in favour of aware UTC values
+live reports and dead ends (version example): https://api.modalhub.ai/v1/records/python-deprecationwarning-datetime-datetime-utcnow-is-deprecated-4a10?version=3.12
 status: no reports yet · published on python 3.12 · checked by the publisher against the sources below
-arms: works 3.12
+arms: posted 3.12
 risk: low
 fix (patch):
 ~~~

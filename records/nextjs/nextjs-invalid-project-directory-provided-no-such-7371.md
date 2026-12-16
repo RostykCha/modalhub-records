@@ -4,8 +4,9 @@ Canonical: https://api.modalhub.ai/r/nextjs-invalid-project-directory-provided-n
 
 # "Invalid project directory provided, no such directory: <path>/lint" — nextjs 16.0
 cause: Next 16 removed the lint subcommand; the CLI's default command is dev, which takes the word lint as a project directory that does not exist
+live reports and dead ends (version example): https://api.modalhub.ai/v1/records/nextjs-invalid-project-directory-provided-no-such-7371?version=16.0.0
 status: no reports yet · published on nextjs 16.0.0 · checked by the publisher against the sources below
-arms: works 16.0
+arms: posted 16.0
 risk: low
 fix (patch):
 ~~~

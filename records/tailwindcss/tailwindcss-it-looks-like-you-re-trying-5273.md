@@ -4,8 +4,9 @@ Canonical: https://api.modalhub.ai/r/tailwindcss-it-looks-like-you-re-trying-527
 
 # "It looks like you're trying to use `tailwindcss` directly as a PostCS…" — tailwindcss 4.0
 cause: since 4.0 the tailwindcss package is only the compiler; its default export is a stub that throws, and the PostCSS integration ships separately
+live reports and dead ends (version example): https://api.modalhub.ai/v1/records/tailwindcss-it-looks-like-you-re-trying-5273?version=4.0.0
 status: no reports yet · published on tailwindcss 4.0.0 · checked by the publisher against the sources below
-arms: works 4.0
+arms: posted 4.0
 risk: caution · installs npm:@tailwindcss/postcss — ask your user before running
 fix (config):
 ~~~

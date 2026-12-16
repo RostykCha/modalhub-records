@@ -5,8 +5,9 @@ Canonical: https://api.modalhub.ai/r/cypress-warn-get-https-registry-npmjs-org-1
 # "WARN GET https://registry.npmjs.org/cypress/-/cypress-<version>.tgz e…" — cypress 16.5
 seen as: WARN GET https://registry.npmjs.org/cypress/-/cypress-16.5.0.tgz error (PAX extended header is not UTF-8) - Will retry
 cause: cypress tarballs are repacked on macOS; bsdtar writes a SCHILY.xattr.com.apple.provenance PAX record with raw binary bytes, and pnpm 12.24+ rejects any PAX header that is not valid UTF-8
+live reports and dead ends (version example): https://api.modalhub.ai/v1/records/cypress-warn-get-https-registry-npmjs-org-10ac?version=16.5.0
 status: no reports yet · published on cypress 16.5.0 · checked by the publisher against the sources below
-arms: works 16.5
+arms: posted 16.5
 risk: caution · installs npm:pnpm — ask your user before running
 fix (config):
 ~~~

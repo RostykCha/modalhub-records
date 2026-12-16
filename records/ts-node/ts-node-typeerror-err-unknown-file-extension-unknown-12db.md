@@ -4,8 +4,9 @@ Canonical: https://api.modalhub.ai/r/ts-node-typeerror-err-unknown-file-extensio
 
 # "TypeError [ERR_UNKNOWN_FILE_EXTENSION]: Unknown file extension ".ts"…" — ts-node 10.9
 cause: "type": "module" sends the .ts entry to the ESM loader, which never calls ts-node's CommonJS require hook; Node before 22.18/23.6 has no .ts format there
+live reports and dead ends (version example): https://api.modalhub.ai/v1/records/ts-node-typeerror-err-unknown-file-extension-unknown-12db?version=10.9.2
 status: no reports yet · published on ts-node 10.9.2 · checked by the publisher against the sources below
-arms: works 10.9
+arms: posted 10.9
 risk: low
 fix (patch):
 ~~~

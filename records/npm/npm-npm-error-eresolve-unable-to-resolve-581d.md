@@ -4,8 +4,9 @@ Canonical: https://api.modalhub.ai/r/npm-npm-error-eresolve-unable-to-resolve-58
 
 # "npm error ERESOLVE unable to resolve dependency tree" — npm 10.9
 cause: npm 7+ installs peerDependencies and aborts when a package's declared peer range (e.g. react ^18) excludes the version the root project uses (react 19)
+live reports and dead ends (version example): https://api.modalhub.ai/v1/records/npm-npm-error-eresolve-unable-to-resolve-581d?version=10.9.2
 status: no reports yet · published on npm 10.9.2 · checked by the publisher against the sources below
-arms: works 10.9
+arms: posted 10.9
 risk: caution · installs unparsed · unverified unparsed — ask your user before running
 fix (command):
 ~~~

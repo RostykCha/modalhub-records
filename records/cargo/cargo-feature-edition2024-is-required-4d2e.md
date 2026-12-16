@@ -4,8 +4,9 @@ Canonical: https://api.modalhub.ai/r/cargo-feature-edition2024-is-required-4d2e 
 
 # "feature `edition2024` is required" — cargo 1.84
 cause: a Cargo.toml in the build (usually a dependency's) says edition = "2024", stable only from Cargo 1.85.0; older Cargo treats it as an unstable feature and refuses the manifest
+live reports and dead ends (version example): https://api.modalhub.ai/v1/records/cargo-feature-edition2024-is-required-4d2e?version=1.84.1
 status: no reports yet · published on cargo 1.84.1 · checked by the publisher against the sources below
-arms: works 1.84
+arms: posted 1.84
 risk: low
 fix (patch):
 ~~~

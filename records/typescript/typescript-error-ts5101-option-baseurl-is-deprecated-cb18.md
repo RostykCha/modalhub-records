@@ -4,8 +4,9 @@ Canonical: https://api.modalhub.ai/r/typescript-error-ts5101-option-baseurl-is-d
 
 # "error TS5101: Option 'baseUrl' is deprecated and will stop functionin…" — typescript 6.0
 cause: TS 6.0 deprecates baseUrl ahead of its removal in 7.0; paths has not needed it since 4.1, as targets then resolve relative to the tsconfig that declares them
+live reports and dead ends (version example): https://api.modalhub.ai/v1/records/typescript-error-ts5101-option-baseurl-is-deprecated-cb18?version=6.0.2
 status: no reports yet · published on typescript 6.0.2 · checked by the publisher against the sources below
-arms: works 6.0
+arms: posted 6.0
 risk: low
 fix (patch):
 ~~~

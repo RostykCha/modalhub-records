@@ -5,8 +5,9 @@ Canonical: https://api.modalhub.ai/r/github-actions-node-js-20-is-deprecated-the
 # "Node.js 20 is deprecated. The following actions target Node.js 20 but…" — github-actions 2.338
 seen as: Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4, actions/setup-node@v4.
 cause: the runner now runs every node20 JavaScript action on Node 24 and lists each action whose action.yml still declares runs.using: node20
+live reports and dead ends (version example): https://api.modalhub.ai/v1/records/github-actions-node-js-20-is-deprecated-the-8a1f?version=2.338.2
 status: no reports yet · published on github-actions 2.338.2 · checked by the publisher against the sources below
-arms: works 2.338
+arms: posted 2.338
 risk: low
 fix (patch):
 ~~~

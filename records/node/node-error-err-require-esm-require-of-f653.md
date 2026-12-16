@@ -5,8 +5,9 @@ Canonical: https://api.modalhub.ai/r/node-error-err-require-esm-require-of-f653 
 # "Error [ERR_REQUIRE_ESM]: require() of ES Module <path>/node_modules/<…" — node 22.11
 seen as: Error [ERR_REQUIRE_ESM]: require() of ES Module /app/node_modules/nanoid/index.js from /app/index.js not supported.
 cause: the dependency ships ES modules only ("type": "module" or .mjs) and this Node cannot load ESM through CommonJS require(); that was unflagged only in Node 22.12 and 20.19
+live reports and dead ends (version example): https://api.modalhub.ai/v1/records/node-error-err-require-esm-require-of-f653?version=22.11.0
 status: no reports yet · published on node 22.11.0 · checked by the publisher against the sources below
-arms: works 22.11
+arms: posted 22.11
 risk: low
 fix (patch):
 ~~~

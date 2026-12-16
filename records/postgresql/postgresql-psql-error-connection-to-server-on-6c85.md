@@ -4,8 +4,9 @@ Canonical: https://api.modalhub.ai/r/postgresql-psql-error-connection-to-server-
 
 # "psql: error: connection to server on socket "/var/run/postgresql/.s.P…" — postgresql 16.4
 cause: with no host given psql connects through the local Unix socket, and no server is listening at that socket path: server stopped, other port or socket dir, or it runs in Docker
+live reports and dead ends (version example): https://api.modalhub.ai/v1/records/postgresql-psql-error-connection-to-server-on-6c85?version=16.4
 status: no reports yet · published on postgresql 16.4 · checked by the publisher against the sources below
-arms: works 16.4
+arms: posted 16.4
 risk: caution · sudo — ask your user before running
 fix (command):
 ~~~

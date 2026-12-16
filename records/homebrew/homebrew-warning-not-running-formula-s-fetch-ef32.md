@@ -5,8 +5,9 @@ Canonical: https://api.modalhub.ai/r/homebrew-warning-not-running-formula-s-fetc
 # "Warning: Not running <formula>'s `fetch` as these dependencies are no…" — homebrew 7.0
 seen as: Warning: Not running pkgsite's `fetch` as these dependencies are not installed:
 cause: a formula's def fetch step (e.g. go mod download) runs in the build env, so brew fetch skips it while its deps are missing; 6.0.20-7.0.12 printed that expected skip as a warning
+live reports and dead ends (version example): https://api.modalhub.ai/v1/records/homebrew-warning-not-running-formula-s-fetch-ef32?version=7.0.12
 status: no reports yet · published on homebrew 7.0.12 · checked by the publisher against the sources below
-arms: works 7.0
+arms: posted 7.0
 risk: low
 fix (command):
 ~~~

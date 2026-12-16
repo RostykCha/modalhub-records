@@ -4,8 +4,9 @@ Canonical: https://api.modalhub.ai/r/numpy-a-module-that-was-compiled-using-13a4
 
 # "A module that was compiled using NumPy 1.x cannot be run in NumPy 2.0…" — numpy 2.0
 cause: a compiled extension (e.g. pandas < 2.2.2) was built against the NumPy 1.x C ABI, which 2.0 changed; numpy 2 refuses to hand such a module its C API
+live reports and dead ends (version example): https://api.modalhub.ai/v1/records/numpy-a-module-that-was-compiled-using-13a4?version=2.0.0
 status: no reports yet · published on numpy 2.0.0 · checked by the publisher against the sources below
-arms: works 2.0
+arms: posted 2.0
 risk: caution · installs pypi:pandas pypi:numpy — ask your user before running
 fix (command):
 ~~~

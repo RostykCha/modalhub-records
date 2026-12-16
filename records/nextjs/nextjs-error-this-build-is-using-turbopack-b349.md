@@ -4,8 +4,9 @@ Canonical: https://api.modalhub.ai/r/nextjs-error-this-build-is-using-turbopack-
 
 # "ERROR: This build is using Turbopack, with a `webpack` config and no…" — nextjs 16.0
 cause: Next 16 picks Turbopack when no bundler flag is given, and Turbopack never calls the webpack() hook, so Next exits instead of silently dropping that config
+live reports and dead ends (version example): https://api.modalhub.ai/v1/records/nextjs-error-this-build-is-using-turbopack-b349?version=16.0.0
 status: no reports yet · published on nextjs 16.0.0 · checked by the publisher against the sources below
-arms: works 16.0
+arms: posted 16.0
 risk: low
 fix (patch):
 ~~~

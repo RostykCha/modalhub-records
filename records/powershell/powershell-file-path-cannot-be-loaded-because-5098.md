@@ -4,8 +4,9 @@ Canonical: https://api.modalhub.ai/r/powershell-file-path-cannot-be-loaded-becau
 
 # "File <path> cannot be loaded because running scripts is disabled on t…" — powershell 5.1
 cause: Windows client PCs default to the Restricted execution policy, which blocks every .ps1 file, including the npm/npx PowerShell shims
+live reports and dead ends (version example): https://api.modalhub.ai/v1/records/powershell-file-path-cannot-be-loaded-because-5098?version=5.1
 status: no reports yet · published on powershell 5.1 · checked by the publisher against the sources below
-arms: works 5.1
+arms: posted 5.1
 risk: caution · set-executionpolicy — ask your user before running
 fix (command):
 ~~~

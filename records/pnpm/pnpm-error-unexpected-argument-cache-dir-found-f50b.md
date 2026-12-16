@@ -4,8 +4,9 @@ Canonical: https://api.modalhub.ai/r/pnpm-error-unexpected-argument-cache-dir-fo
 
 # "error: unexpected argument '--cache-dir' found" — pnpm 12.15
 cause: pnpm 12's Rust CLI left cache-dir out of the settings it lifts out of argv as bare flags, so its clap parser rejects --cache-dir as an unknown argument
+live reports and dead ends (version example): https://api.modalhub.ai/v1/records/pnpm-error-unexpected-argument-cache-dir-found-f50b?version=12.15.0
 status: no reports yet · published on pnpm 12.15.0 · checked by the publisher against the sources below
-arms: works 12.15
+arms: posted 12.15
 risk: caution · installs unparsed · unverified unparsed file — ask your user before running
 fix (command):
 ~~~

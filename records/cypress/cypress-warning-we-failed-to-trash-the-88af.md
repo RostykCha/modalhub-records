@@ -4,8 +4,9 @@ Canonical: https://api.modalhub.ai/r/cypress-warning-we-failed-to-trash-the-88af
 
 # "Warning: We failed to trash the existing run results. then Error: spa…" — cypress 16.3
 cause: the darwin-arm64 binary bundles trash's macos-trash helper built for x86_64 only; without Rosetta macOS refuses to spawn it (EBADARCH, -86), so the old screenshots, videos and downloads stay
+live reports and dead ends (version example): https://api.modalhub.ai/v1/records/cypress-warning-we-failed-to-trash-the-88af?version=16.3.0
 status: no reports yet · published on cypress 16.3.0 · checked by the publisher against the sources below
-arms: works 16.3
+arms: posted 16.3
 risk: low
 fix (config):
 ~~~

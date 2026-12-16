@@ -4,8 +4,9 @@ Canonical: https://api.modalhub.ai/r/nextjs-error-experimental-turbopackrustreac
 
 # "Error: `experimental.turbopackRustReactCompiler` is only supported wi…" — nextjs 16.5
 cause: the request-insights CLI loads the config with PHASE_DEVELOPMENT_SERVER but does not set TURBOPACK=1, so the validator sees a webpack build and rejects Turbopack-only options
+live reports and dead ends (version example): https://api.modalhub.ai/v1/records/nextjs-error-experimental-turbopackrustreactcompiler-is-only-supported-9360?version=16.5.0
 status: no reports yet · published on nextjs 16.5.0 · checked by the publisher against the sources below
-arms: works 16.5
+arms: posted 16.5
 risk: low
 fix (command):
 ~~~

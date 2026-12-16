@@ -5,9 +5,10 @@ Canonical: https://api.modalhub.ai/r/firebase-tools-request-to-serviceusage-goog
 # "Request to serviceusage.googleapis.com/v1/projects/<project>/services…" — firebase-tools 15.34
 seen as: Request to serviceusage.googleapis.com/v1/projects/my-app/services/firebasehosting.googleapis.com had HTTP Error: 403, Permission denied to get service [firebasehosting.googleapis.com]
 cause: 15.34.1 added a hard ensure() gate that calls serviceusage.services.get before Hosting commands; deploy accounts with Hosting roles only get 403 there
+live reports and dead ends (version example): https://api.modalhub.ai/v1/records/firebase-tools-request-to-serviceusage-googleapis-com-v1-d37f?version=15.34.1
 status: no reports yet · published on firebase-tools 15.34.1 · checked by the publisher against the sources below
 reproduced by the publisher: firebase-tools 15.34.1 and 15.35.0 failed hosting:channel:deploy on a mocked Service Usage 403 (Permission denied to get service), 15.36.0 deployed and exited 0 (node 24.9.0, windows)
-arms: works 15.34
+arms: posted 15.34
 risk: low
 fix (patch):
 ~~~

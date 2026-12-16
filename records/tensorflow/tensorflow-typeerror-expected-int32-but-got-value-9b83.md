@@ -5,9 +5,10 @@ Canonical: https://api.modalhub.ai/r/tensorflow-typeerror-expected-int32-but-got
 # "TypeError: Expected int32, but got <value> of type 'float'." — tensorflow 2.21
 seen as: TypeError: Expected int32, but got 0.99 of type 'float'.
 cause: under tf.function, tf.while_loop turns a NumPy int32 loop var into an int32 Tensor, so 0.99 ** i is tf.pow(float, int32) and the float cannot convert to int32
+live reports and dead ends (version example): https://api.modalhub.ai/v1/records/tensorflow-typeerror-expected-int32-but-got-value-9b83?version=2.21.0
 status: no reports yet · published on tensorflow 2.21.0 · checked by the publisher against the sources below
 reproduced by the publisher: on tensorflow 2.21.0 and tf-nightly 2.23.0.dev20261122 the repro raised this TypeError under tf.function and jit_compile, and the cast fix returned 2.9701 in all modes (python 3.13.7, windows)
-arms: works 2.21
+arms: posted 2.21
 risk: low
 fix (patch):
 ~~~

@@ -4,8 +4,9 @@ Canonical: https://api.modalhub.ai/r/pytorch-pickle-unpicklingerror-weights-only
 
 # "_pickle.UnpicklingError: Weights only load failed. This file can stil…" — pytorch 2.6
 cause: torch 2.6 flipped the weights_only default of torch.load to True; its restricted unpickler refuses every pickled class or function outside an allowlist
+live reports and dead ends (version example): https://api.modalhub.ai/v1/records/pytorch-pickle-unpicklingerror-weights-only-load-failed-21ef?version=2.6.0
 status: no reports yet · published on pytorch 2.6.0 · checked by the publisher against the sources below
-arms: works 2.6
+arms: posted 2.6
 risk: low
 fix (patch):
 ~~~

@@ -4,8 +4,9 @@ Canonical: https://api.modalhub.ai/r/spring-boot-error-package-org-springframewo
 
 # "error: package org.springframework.boot.test.autoconfigure.web.servle…" — spring-boot 4.0
 cause: Boot 4 split spring-boot-test-autoconfigure into per-technology modules; MockMvc and @WebMvcTest support moved to spring-boot-webmvc-test under a new package
+live reports and dead ends (version example): https://api.modalhub.ai/v1/records/spring-boot-error-package-org-springframework-boot-test-4fdb?version=4.0.0
 status: no reports yet · published on spring-boot 4.0.0 · checked by the publisher against the sources below
-arms: works 4.0
+arms: posted 4.0
 risk: low
 fix (patch):
 ~~~

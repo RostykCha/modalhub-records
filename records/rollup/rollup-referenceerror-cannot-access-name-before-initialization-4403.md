@@ -5,8 +5,9 @@ Canonical: https://api.modalhub.ai/r/rollup-referenceerror-cannot-access-name-be
 # "ReferenceError: Cannot access '<name>' before initialization when loa…" — rollup 4.68
 seen as: ReferenceError: Cannot access 'c' before initialization
 cause: the namespace re-exports a binding from a module that initializes later in the cycle; Rollup copied it by value when building the namespace object, reading the const before its declaration
+live reports and dead ends (version example): https://api.modalhub.ai/v1/records/rollup-referenceerror-cannot-access-name-before-initialization-4403?version=4.68.0
 status: no reports yet · published on rollup 4.68.0 · checked by the publisher against the sources below
-arms: works 4.68
+arms: posted 4.68
 risk: low
 fix (patch):
 ~~~

@@ -4,8 +4,9 @@ Canonical: https://api.modalhub.ai/r/terraform-the-parameter-dynamodb-table-is-d
 
 # "The parameter "dynamodb_table" is deprecated. Use parameter "use_lock…" — terraform 1.11
 cause: Terraform 1.11 made S3-native locking (a <key>.tflock object) GA and deprecated DynamoDB locking, so the s3 backend warns on every run while dynamodb_table is set
+live reports and dead ends (version example): https://api.modalhub.ai/v1/records/terraform-the-parameter-dynamodb-table-is-deprecated-01ba?version=1.11.0
 status: no reports yet · published on terraform 1.11.0 · checked by the publisher against the sources below
-arms: works 1.11
+arms: posted 1.11
 risk: low
 fix (patch):
 ~~~

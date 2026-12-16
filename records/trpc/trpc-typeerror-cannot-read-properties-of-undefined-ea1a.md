@@ -4,9 +4,10 @@ Canonical: https://api.modalhub.ai/r/trpc-typeerror-cannot-read-properties-of-un
 
 # "TypeError: Cannot read properties of undefined (reading 'String') at…" — trpc 11.28
 cause: TypeScript 7.0 has no JS compiler API: the typescript module exports only version fields, so ts.TypeFlags is undefined when @trpc/openapi <=11.28.2-alpha loads
+live reports and dead ends (version example): https://api.modalhub.ai/v1/records/trpc-typeerror-cannot-read-properties-of-undefined-ea1a?version=11.28.0-alpha
 status: no reports yet · published on trpc 11.28.0-alpha · checked by the publisher against the sources below
 reproduced by the publisher: installed with --legacy-peer-deps trpc-openapi fails with this error (exit 1); with the fix (typescript 7.1.0-beta, openapi 11.28.3-alpha) it writes openapi.json, exit 0 (Node 24.9.0, npm 11.6.0)
-arms: works 11.28
+arms: posted 11.28
 risk: low
 fix (patch):
 ~~~

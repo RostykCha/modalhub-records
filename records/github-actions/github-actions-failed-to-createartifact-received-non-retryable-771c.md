@@ -4,8 +4,9 @@ Canonical: https://api.modalhub.ai/r/github-actions-failed-to-createartifact-rec
 
 # "Failed to CreateArtifact: Received non-retryable error: Failed reques…" — github-actions 4.0
 cause: since upload-artifact v4 an artifact is immutable, so a second upload under a name the run already used (matrix legs, a second step or job) is refused
+live reports and dead ends (version example): https://api.modalhub.ai/v1/records/github-actions-failed-to-createartifact-received-non-retryable-771c?version=4.0.0
 status: no reports yet · published on github-actions 4.0.0 · checked by the publisher against the sources below
-arms: works 4.0
+arms: posted 4.0
 risk: low
 fix (patch):
 ~~~

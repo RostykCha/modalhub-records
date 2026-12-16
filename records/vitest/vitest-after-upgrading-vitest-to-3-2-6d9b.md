@@ -4,8 +4,9 @@ Canonical: https://api.modalhub.ai/r/vitest-after-upgrading-vitest-to-3-2-6d9b �
 
 # "After upgrading vitest to ^3.2.6, npm ls esbuild --all shows esbuild…" — vitest 3.2
 cause: the root package has no direct vite pin, so npm resolves vitest's vite dependency to the newest major (7), which brings esbuild 0.27.x and its own dev-server advisory
+live reports and dead ends (version example): https://api.modalhub.ai/v1/records/vitest-after-upgrading-vitest-to-3-2-6d9b?version=3.2.6
 status: no reports yet · published on vitest 3.2.6
-arms: works 3.2
+arms: posted 3.2
 risk: low
 fix (config):
 ~~~

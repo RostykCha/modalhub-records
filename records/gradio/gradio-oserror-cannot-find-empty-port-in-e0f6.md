@@ -5,9 +5,10 @@ Canonical: https://api.modalhub.ai/r/gradio-oserror-cannot-find-empty-port-in-e0
 # "OSError: Cannot find empty port in range: <start>-<end>. You can spec…" — gradio 6.31
 seen as: OSError: Cannot find empty port in range: 7865-7865. You can specify a different port by setting the GRADIO_SERVER_PORT environment variable or passing the `server_port` parameter to `launch()`.
 cause: Windows reserves excluded port ranges (Hyper-V, WSL, Docker); bind() there fails with WinError 10013 though nothing listens, and gradio reports it as no empty port
+live reports and dead ends (version example): https://api.modalhub.ai/v1/records/gradio-oserror-cannot-find-empty-port-in-e0f6?version=6.31.0
 status: no reports yet · published on gradio 6.31.0 · checked by the publisher against the sources below
 reproduced by the publisher: on gradio 6.31.0 a port inside a Windows excluded range raised this error (raw bind gave WinError 10013) and a port outside every range launched (python 3.13.7, windows 11)
-arms: works 6.31
+arms: posted 6.31
 risk: low
 fix (patch):
 ~~~

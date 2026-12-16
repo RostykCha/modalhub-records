@@ -4,8 +4,9 @@ Canonical: https://api.modalhub.ai/r/storybook-typeerror-item-context-globals-di
 
 # "TypeError: item[context.globals.direction] is not iterable." — storybook 11.0
 cause: SB 11 no longer seeds initial globals from globalTypes.<name>.defaultValue; decorators that index by context.globals.<name> then see undefined and the lookup result is not iterable
+live reports and dead ends (version example): https://api.modalhub.ai/v1/records/storybook-typeerror-item-context-globals-direction-is-3cda?version=11.0.0-beta.2
 status: no reports yet · published on storybook 11.0.0-beta.2 · checked by the publisher against the sources below
-arms: works 11.0
+arms: posted 11.0
 risk: caution · installs npm:storybook — ask your user before running
 fix (config):
 ~~~

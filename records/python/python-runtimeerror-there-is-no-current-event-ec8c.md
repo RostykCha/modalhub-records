@@ -4,8 +4,9 @@ Canonical: https://api.modalhub.ai/r/python-runtimeerror-there-is-no-current-eve
 
 # "RuntimeError: There is no current event loop in thread 'MainThread'." — python 3.14
 cause: 3.14 made asyncio.get_event_loop() raise when no loop is set instead of creating one (3.12-3.13 only warned), so the get_event_loop() + run_until_complete idiom breaks
+live reports and dead ends (version example): https://api.modalhub.ai/v1/records/python-runtimeerror-there-is-no-current-event-ec8c?version=3.14.0
 status: no reports yet · published on python 3.14.0 · checked by the publisher against the sources below
-arms: works 3.14
+arms: posted 3.14
 risk: low
 fix (patch):
 ~~~

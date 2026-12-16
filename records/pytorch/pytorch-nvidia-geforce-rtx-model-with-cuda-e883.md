@@ -5,8 +5,9 @@ Canonical: https://api.modalhub.ai/r/pytorch-nvidia-geforce-rtx-model-with-cuda-
 # "NVIDIA GeForce RTX <model> with CUDA capability sm_120 is not compati…" — pytorch 2.6
 seen as: NVIDIA GeForce RTX 5090 with CUDA capability sm_120 is not compatible with the current PyTorch installation.
 cause: the installed torch build has no sm_120 (RTX 50-series, Blackwell) kernels: only CUDA 12.8+ builds of torch 2.7.0 and later compile them
+live reports and dead ends (version example): https://api.modalhub.ai/v1/records/pytorch-nvidia-geforce-rtx-model-with-cuda-e883?version=2.6.0
 status: no reports yet · published on pytorch 2.6.0 · checked by the publisher against the sources below
-arms: works 2.6
+arms: posted 2.6
 risk: low
 fix (patch):
 ~~~

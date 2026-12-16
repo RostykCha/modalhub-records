@@ -4,9 +4,10 @@ Canonical: https://api.modalhub.ai/r/nestjs-typeerror-cannot-read-properties-of-
 
 # "TypeError: Cannot read properties of null (reading 'producer') — thro…" — nestjs 12.5
 cause: close() nulls client, _consumer and _producer without stopping an in-flight connect(), which reads this.client again after awaiting consumer.connect() and bindTopics()
+live reports and dead ends (version example): https://api.modalhub.ai/v1/records/nestjs-typeerror-cannot-read-properties-of-null-6a79?version=12.5.0
 status: no reports yet · published on nestjs 12.5.0 · checked by the publisher against the sources below
 reproduced by the publisher: @nestjs/microservices 12.5.0 gives this error when close() runs during connect, 12.5.1 rejects with Error: Connection closed instead (Node 24.9.0, fake kafkajs, no broker)
-arms: works 12.5
+arms: posted 12.5
 risk: low
 fix (patch):
 ~~~

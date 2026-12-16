@@ -4,8 +4,9 @@ Canonical: https://api.modalhub.ai/r/tailwindcss-unknown-at-rule-theme-css-unkno
 
 # "Unknown at rule @theme css(unknownAtRules)" — tailwindcss 4.0
 cause: VS Code lints .css files with its built-in CSS language service, which does not know Tailwind v4 directives; the CSS itself is valid and builds
+live reports and dead ends (version example): https://api.modalhub.ai/v1/records/tailwindcss-unknown-at-rule-theme-css-unknownatrules-c7e3?version=4.0.0
 status: no reports yet · published on tailwindcss 4.0.0 · checked by the publisher against the sources below
-arms: works 4.0
+arms: posted 4.0
 risk: low
 fix (config):
 ~~~

@@ -4,8 +4,9 @@ Canonical: https://api.modalhub.ai/r/pip-error-externally-managed-environment-a6
 
 # "error: externally-managed-environment" — pip 23.0
 cause: pip 23.0+ honours PEP 668: an EXTERNALLY-MANAGED marker in the interpreter's stdlib dir (Debian/Ubuntu, Homebrew, uv-managed Pythons) blocks installs outside a venv
+live reports and dead ends (version example): https://api.modalhub.ai/v1/records/pip-error-externally-managed-environment-a62f?version=23.0
 status: no reports yet · published on pip 23.0 · checked by the publisher against the sources below
-arms: works 23.0
+arms: posted 23.0
 risk: low
 fix (command):
 ~~~

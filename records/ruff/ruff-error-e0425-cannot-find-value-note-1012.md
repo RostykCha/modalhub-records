@@ -4,8 +4,9 @@ Canonical: https://api.modalhub.ai/r/ruff-error-e0425-cannot-find-value-note-101
 
 # "error[E0425]: cannot find value `NOTE_PCTRLMASK` in crate `libc`" — ruff 0.17
 cause: no FreeBSD wheel, so the sdist compiles; its Cargo.lock pairs libc 0.2.190, which removed FreeBSD's NOTE_PCTRLMASK, with mio 1.0.4, which still lists it in kqueue Debug output
+live reports and dead ends (version example): https://api.modalhub.ai/v1/records/ruff-error-e0425-cannot-find-value-note-1012?version=0.17.4
 status: no reports yet · published on ruff 0.17.4 · checked by the publisher against the sources below
-arms: works 0.17
+arms: posted 0.17
 risk: low
 fix (patch):
 ~~~

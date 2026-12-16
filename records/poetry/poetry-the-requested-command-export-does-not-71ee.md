@@ -4,8 +4,9 @@ Canonical: https://api.modalhub.ai/r/poetry-the-requested-command-export-does-no
 
 # "The requested command export does not exist." — poetry 2.1
 cause: Poetry 2.0 stopped bundling poetry-plugin-export, the plugin that provides export, and Poetry loads plugins from its own environment, not from the project's
+live reports and dead ends (version example): https://api.modalhub.ai/v1/records/poetry-the-requested-command-export-does-not-71ee?version=2.1.0
 status: no reports yet · published on poetry 2.1.0 · checked by the publisher against the sources below
-arms: works 2.1
+arms: posted 2.1
 risk: caution · installs pypi:poetry pypi:poetry-plugin-export — ask your user before running
 fix (patch):
 ~~~

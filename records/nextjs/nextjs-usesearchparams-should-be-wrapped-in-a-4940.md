@@ -5,8 +5,9 @@ Canonical: https://api.modalhub.ai/r/nextjs-usesearchparams-should-be-wrapped-in
 # "useSearchParams() should be wrapped in a suspense boundary at page "<…" — nextjs 16.4
 seen as: useSearchParams() should be wrapped in a suspense boundary at page "/404".
 cause: a prerendered page has no query string at build time, so useSearchParams() bails out to client rendering up to the nearest Suspense; with none, the build stops
+live reports and dead ends (version example): https://api.modalhub.ai/v1/records/nextjs-usesearchparams-should-be-wrapped-in-a-4940?version=16.4.3
 status: no reports yet · published on nextjs 16.4.3 · checked by the publisher against the sources below
-arms: works 16.4
+arms: posted 16.4
 risk: low
 fix (patch):
 ~~~

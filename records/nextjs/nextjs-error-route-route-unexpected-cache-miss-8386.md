@@ -5,8 +5,9 @@ Canonical: https://api.modalhub.ai/r/nextjs-error-route-route-unexpected-cache-m
 # "Error: Route "<route>": Unexpected cache miss after cache warming pha…" — nextjs 16.4
 seen as: Error: Route "/": Unexpected cache miss after cache warming phase during prerendering.
 cause: Draft mode never saves 'use cache' entries to the Resume Data Cache, which the partialPrefetching runtime prerender then reads, so every cached read misses
+live reports and dead ends (version example): https://api.modalhub.ai/v1/records/nextjs-error-route-route-unexpected-cache-miss-8386?version=16.4.3
 status: no reports yet · published on nextjs 16.4.3 · checked by the publisher against the sources below
-arms: works 16.4
+arms: posted 16.4
 risk: caution · installs npm:next — ask your user before running
 fix (command):
 ~~~

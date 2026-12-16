@@ -4,8 +4,9 @@ Canonical: https://api.modalhub.ai/r/openai-python-openai-notfounderror-error-co
 
 # "openai.NotFoundError: Error code: 404 - {'error': {'message': 'The mo…" — openai-python 3.37
 cause: OpenAI shut these models down on 2026-10-23 (gpt-3.5-turbo, gpt-4, gpt-4-turbo, o1, o3-mini, o4-mini...); the API answers model_not_found on every SDK version
+live reports and dead ends (version example): https://api.modalhub.ai/v1/records/openai-python-openai-notfounderror-error-code-404-error-3f39?version=3.37.0
 status: no reports yet · published on openai-python 3.37.0 · checked by the publisher against the sources below
-arms: works 3.37
+arms: posted 3.37
 risk: low
 fix (patch):
 ~~~

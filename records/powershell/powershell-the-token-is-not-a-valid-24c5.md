@@ -4,8 +4,9 @@ Canonical: https://api.modalhub.ai/r/powershell-the-token-is-not-a-valid-24c5 ·
 
 # "The token '&&' is not a valid statement separator in this version." — powershell 5.1
 cause: Windows PowerShell 5.1 has no && or || operators; they arrived as pipeline chain operators in PowerShell 7, so the 5.1 parser rejects bash/cmd-style chains
+live reports and dead ends (version example): https://api.modalhub.ai/v1/records/powershell-the-token-is-not-a-valid-24c5?version=5.1
 status: no reports yet · published on powershell 5.1 · checked by the publisher against the sources below
-arms: works 5.1
+arms: posted 5.1
 risk: low
 fix (command):
 ~~~

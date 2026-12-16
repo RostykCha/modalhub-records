@@ -4,8 +4,9 @@ Canonical: https://api.modalhub.ai/r/git-warning-in-the-working-copy-of-a3ac · 
 
 # "warning: in the working copy of '<file>', LF will be replaced by CRLF…" — git 2.56
 cause: core.autocrlf=true (the Git for Windows installer default) writes text files out with CRLF on checkout, so git warns that this LF file won't round-trip unchanged
+live reports and dead ends (version example): https://api.modalhub.ai/v1/records/git-warning-in-the-working-copy-of-a3ac?version=2.56.0
 status: no reports yet · published on git 2.56.0 · checked by the publisher against the sources below
-arms: works 2.56
+arms: posted 2.56
 risk: low
 fix (config):
 ~~~

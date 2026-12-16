@@ -5,8 +5,9 @@ Canonical: https://api.modalhub.ai/r/go-go-module-version-parsing-go-mod-0210 ·
 # "go: <module>@<version>: parsing go.mod: module declares its path as:…" — go 1.25
 seen as: go: github.com/imdario/mergo@v1.0.1: parsing go.mod: module declares its path as: dario.cat/mergo but was required as: github.com/imdario/mergo
 cause: the go.mod inside that module version names a different module path than the one required: a fork that kept the upstream module line, or a renamed or re-cased path
+live reports and dead ends (version example): https://api.modalhub.ai/v1/records/go-go-module-version-parsing-go-mod-0210?version=1.25.6
 status: no reports yet · published on go 1.25.6 · checked by the publisher against the sources below
-arms: works 1.25
+arms: posted 1.25
 risk: low
 fix (command):
 ~~~

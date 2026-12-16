@@ -5,9 +5,10 @@ Canonical: https://api.modalhub.ai/r/puppeteer-timeouterror-navigation-timeout-o
 # "TimeoutError: Navigation timeout of <ms> ms exceeded on WebDriver BiD…" — puppeteer 25.18
 seen as: TimeoutError: Navigation timeout of 5000 ms exceeded on WebDriver BiDi with waitUntil networkidle0 or networkidle2, fired after only defaultTimeout ms
 cause: BiDi's networkidle wait falls back to defaultTimeout, not defaultNavigationTimeout, when the call has no timeout; goto()/reload() relabel its TimeoutError
+live reports and dead ends (version example): https://api.modalhub.ai/v1/records/puppeteer-timeouterror-navigation-timeout-of-ms-ms-b17c?version=25.18.1
 status: no reports yet · published on puppeteer 25.18.1 · checked by the publisher against the sources below
 reproduced by the publisher: on puppeteer 25.18.1 over BiDi the repro throws this error; with timeout: page.getDefaultNavigationTimeout() every call resolves (Node 24.9.0, Chrome 157.0.8103.79 headless)
-arms: works 25.18
+arms: posted 25.18
 risk: low
 fix (patch):
 ~~~

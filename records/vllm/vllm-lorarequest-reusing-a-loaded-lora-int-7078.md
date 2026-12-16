@@ -4,8 +4,9 @@ Canonical: https://api.modalhub.ai/r/vllm-lorarequest-reusing-a-loaded-lora-int-
 
 # "LoRARequest reusing a loaded lora_int_id for a different adapter (new…" — vllm 0.34
 cause: lora_int_id must be unique per adapter but vLLM does not enforce it: the worker caches adapters by id and re-activates a loaded id without reading the new path unless load_inplace=True
+live reports and dead ends (version example): https://api.modalhub.ai/v1/records/vllm-lorarequest-reusing-a-loaded-lora-int-7078?version=0.34.0
 status: no reports yet · published on vllm 0.34.0 · checked by the publisher against the sources below
-arms: works 0.34
+arms: posted 0.34
 risk: low
 fix (patch):
 ~~~

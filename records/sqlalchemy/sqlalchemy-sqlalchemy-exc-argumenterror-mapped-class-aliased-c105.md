@@ -5,9 +5,10 @@ Canonical: https://api.modalhub.ai/r/sqlalchemy-sqlalchemy-exc-argumenterror-map
 # "sqlalchemy.exc.ArgumentError: Mapped class aliased(<Base>) referenced…" — sqlalchemy 2.1
 seen as: sqlalchemy.exc.ArgumentError: Mapped class aliased(Person) referenced in option undefer(aliased(Person).name) does not apply to any of the root entities in this query, e.g. Engineer. Please specify the full path from one of the root entities to the target attribute.
 cause: the automatic load of a polymorphic_load="selectin" subclass re-applies the statement's loader options; its root entity is the subclass, so an option on aliased(<Base>) matches no root
+live reports and dead ends (version example): https://api.modalhub.ai/v1/records/sqlalchemy-sqlalchemy-exc-argumenterror-mapped-class-aliased-c105?version=2.1.8
 status: no reports yet · published on sqlalchemy 2.1.8 · checked by the publisher against the sources below
 reproduced by the publisher: on sqlalchemy 2.1.8 and 2.0.57 the repro raised this error, on 2.1.9 and 2.0.58 it returned rows; dropping selectin polymorphic load passed on 2.1.8 (python 3.13.7, windows)
-arms: works 2.1
+arms: posted 2.1
 risk: low
 fix (patch):
 ~~~

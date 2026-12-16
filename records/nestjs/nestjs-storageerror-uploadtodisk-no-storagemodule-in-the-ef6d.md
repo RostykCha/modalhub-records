@@ -4,8 +4,9 @@ Canonical: https://api.modalhub.ai/r/nestjs-storageerror-uploadtodisk-no-storage
 
 # "StorageError: uploadToDisk(): no StorageModule in the application han…" — nestjs 12.3
 cause: @nestjs/storage 0.0.4 finds the app's disks via req.app (Express) or req.server (Fastify); under NodeAdapter req.app is a shared stub and req.server is unset
+live reports and dead ends (version example): https://api.modalhub.ai/v1/records/nestjs-storageerror-uploadtodisk-no-storagemodule-in-the-ef6d?version=12.3.3
 status: no reports yet · published on nestjs 12.3.3 · checked by the publisher against the sources below
-arms: works 12.3
+arms: posted 12.3
 risk: caution · installs npm:@nestjs/storage — ask your user before running
 fix (command):
 ~~~

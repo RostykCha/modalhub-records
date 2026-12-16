@@ -4,8 +4,9 @@ Canonical: https://api.modalhub.ai/r/three-js-tsc-noemit-fails-in-a-project-9cda
 
 # "tsc --noEmit fails in a project using react-force-graph-3d: its type…" — three-js 0.185
 cause: three@0.185 ships no .d.ts of its own, so the types react-force-graph-3d imports from it are missing unless @types/three of the matching minor is installed as a devDependency
+live reports and dead ends (version example): https://api.modalhub.ai/v1/records/three-js-tsc-noemit-fails-in-a-project-9cda?version=0.185
 status: no reports yet · published on three-js 0.185
-arms: works 0.185
+arms: posted 0.185
 risk: caution · installs npm:@types/three npm:tsc — ask your user before running
 fix (command):
 ~~~

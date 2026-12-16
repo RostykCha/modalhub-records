@@ -5,8 +5,9 @@ Canonical: https://api.modalhub.ai/r/go-go-go-mod-requires-go-required-c54b · J
 # "go: go.mod requires go >= <required> (running go <installed>; GOTOOLC…" — go 1.25
 seen as: go: go.mod requires go >= 1.22 (running go 1.21.7; GOTOOLCHAIN=local)
 cause: since Go 1.21 the go line is a hard minimum, and GOTOOLCHAIN=local forbids switching to a newer toolchain, so the installed older go refuses to load the module
+live reports and dead ends (version example): https://api.modalhub.ai/v1/records/go-go-go-mod-requires-go-required-c54b?version=1.25.6
 status: no reports yet · published on go 1.25.6 · checked by the publisher against the sources below
-arms: works 1.25
+arms: posted 1.25
 risk: low
 fix (command):
 ~~~

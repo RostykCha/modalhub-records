@@ -4,8 +4,9 @@ Canonical: https://api.modalhub.ai/r/typescript-error-ts2593-cannot-find-name-de
 
 # "error TS2593: Cannot find name 'describe'. Do you need to install typ…" — typescript 6.0
 cause: test globals come from ambient type packages that are not loaded: TS 6.0 made compilerOptions.types default to [] (no @types auto-include), or the runner's types are not installed
+live reports and dead ends (version example): https://api.modalhub.ai/v1/records/typescript-error-ts2593-cannot-find-name-describe-be68?version=6.0.3
 status: no reports yet · published on typescript 6.0.3 · checked by the publisher against the sources below
-arms: works 6.0
+arms: posted 6.0
 risk: low
 fix (config):
 ~~~

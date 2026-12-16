@@ -4,8 +4,9 @@ Canonical: https://api.modalhub.ai/r/mongoose-typeerror-cannot-destructure-prope
 
 # "TypeError: Cannot destructure property 'createdAt' of 'schema.$timest…" — mongoose 9.11
 cause: a child schema with timestamps: true puts $timestamps and a timestampsPreSave hook on its parent; Schema.clone() copied the hook but not $timestamps, and embedded discriminators clone by default
+live reports and dead ends (version example): https://api.modalhub.ai/v1/records/mongoose-typeerror-cannot-destructure-property-createdat-of-ddaa?version=9.11.4
 status: no reports yet · published on mongoose 9.11.4 · checked by the publisher against the sources below
-arms: works 9.11
+arms: posted 9.11
 risk: low
 fix (patch):
 ~~~

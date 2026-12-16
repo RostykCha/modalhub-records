@@ -5,8 +5,9 @@ Canonical: https://api.modalhub.ai/r/docker-error-response-from-daemon-manifest-
 # "Error response from daemon: manifest for bitnami/<image>:<tag> not fo…" — docker 28.1
 seen as: Error response from daemon: manifest for bitnami/postgresql:16.1.0-debian-11-r15 not found: manifest unknown: manifest unknown
 cause: Bitnami moved versioned tags out of Docker Hub's bitnami namespace into bitnamilegacy (deleted from 2025-09-29); bitnami keeps a small hardened set on 'latest' only
+live reports and dead ends (version example): https://api.modalhub.ai/v1/records/docker-error-response-from-daemon-manifest-for-37d0?version=28.1.1
 status: no reports yet · published on docker 28.1.1 · checked by the publisher against the sources below
-arms: works 28.1
+arms: posted 28.1
 risk: low
 fix (patch):
 ~~~

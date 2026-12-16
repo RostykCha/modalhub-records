@@ -4,8 +4,11 @@ Canonical: https://api.modalhub.ai/r/pnpm-err-pnpm-outdated-lockfile-cannot-inst
 
 # "ERR_PNPM_OUTDATED_LOCKFILE Cannot install with "frozen-lockfile" beca…" — pnpm 10.34
 cause: pnpm turns frozen-lockfile on in CI and refuses to re-resolve; a dependency in package.json or a lockfile-relevant setting (overrides, patches) changed without regenerating pnpm-lock.yaml
+version check: pnpm 12.26.0 and 12.27.0 can report ERR_PNPM_OUTDATED_LOCKFILE even after regeneration. If the lockfile is unchanged and a workspace package is a symlink outside the root, the upstream example fails with that symlink and passes a frozen install with a real directory.
+upstream: https://github.com/pnpm/pnpm/issues/18766
+live reports and dead ends (version example): https://api.modalhub.ai/v1/records/pnpm-err-pnpm-outdated-lockfile-cannot-install-539d?version=12.26.0
 status: no reports yet · published on pnpm 10.34.9 · checked by the publisher against the sources below
-arms: works 10.34
+arms: posted 10.34
 risk: low
 fix (command):
 ~~~

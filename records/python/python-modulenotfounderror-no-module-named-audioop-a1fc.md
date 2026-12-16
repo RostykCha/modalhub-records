@@ -4,8 +4,9 @@ Canonical: https://api.modalhub.ai/r/python-modulenotfounderror-no-module-named-
 
 # "ModuleNotFoundError: No module named 'audioop'" — python 3.13
 cause: PEP 594 removed audioop from the 3.13 stdlib (deprecated since 3.11), so code and libraries that still import it, such as pydub, fail at import
+live reports and dead ends (version example): https://api.modalhub.ai/v1/records/python-modulenotfounderror-no-module-named-audioop-a1fc?version=3.13.0
 status: no reports yet · published on python 3.13.0 · checked by the publisher against the sources below
-arms: works 3.13
+arms: posted 3.13
 risk: low
 fix (patch):
 ~~~

@@ -4,9 +4,10 @@ Canonical: https://api.modalhub.ai/r/pnpm-error-cannot-read-properties-of-undefi
 
 # "ERROR Cannot read properties of undefined (reading 'manifest')" — pnpm 10.34
 cause: the v10 exe keeps a lowercase c: cwd in workspace project dirs while opts.dir is C:; selectProjectByDir matches case-insensitively but keys the graph by opts.dir, so manifestsByPath misses
+live reports and dead ends (version example): https://api.modalhub.ai/v1/records/pnpm-error-cannot-read-properties-of-undefined-cda7?version=10.34.6
 status: no reports yet · published on pnpm 10.34.6 · checked by the publisher against the sources below
 reproduced by the publisher: pnpm 10.34.6 add from a lowercase c: cwd fails with this error (exit 1), from an uppercase C: cwd the same command completes (Windows 11, Git Bash and cmd)
-arms: works 10.34
+arms: posted 10.34
 risk: low
 fix (command):
 ~~~

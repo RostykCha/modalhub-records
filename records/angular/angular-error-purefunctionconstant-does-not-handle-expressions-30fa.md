@@ -4,8 +4,9 @@ Canonical: https://api.modalhub.ai/r/angular-error-purefunctionconstant-does-not
 
 # "Error: PureFunctionConstant does not handle expressions of type VoidE…" — angular 22.2
 cause: @angular/compiler pools all-constant array/object literals through GenericKeyFn.keyOf, which handles TypeofExpr but has no case for VoidExpr, so a void entry in such a literal throws
+live reports and dead ends (version example): https://api.modalhub.ai/v1/records/angular-error-purefunctionconstant-does-not-handle-expressions-30fa?version=22.2.5
 status: no reports yet · published on angular 22.2.5 · checked by the publisher against the sources below
-arms: works 22.2
+arms: posted 22.2
 risk: low
 fix (patch):
 ~~~

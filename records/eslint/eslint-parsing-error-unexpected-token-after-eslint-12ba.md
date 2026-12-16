@@ -4,9 +4,10 @@ Canonical: https://api.modalhub.ai/r/eslint-parsing-error-unexpected-token-after
 
 # "Parsing error: Unexpected token !== after eslint --fix; no-unneeded-t…" — eslint 10.14
 cause: the fixer copied the comparison by its own node range, losing the parens around the test (a leading { then opens a block), and wrote true/false with no space after case or return
+live reports and dead ends (version example): https://api.modalhub.ai/v1/records/eslint-parsing-error-unexpected-token-after-eslint-12ba?version=10.14.0
 status: no reports yet · published on eslint 10.14.0 · checked by the publisher against the sources below
 reproduced by the publisher: eslint 10.14.0 fails the record's repro one-liner with this error (exit 1), 10.15.0 exits 0 and keeps the parentheses (fresh dirs)
-arms: works 10.14
+arms: posted 10.14
 risk: low
 fix (patch):
 ~~~

@@ -4,8 +4,9 @@ Canonical: https://api.modalhub.ai/r/typescript-eslint-error-typescript-eslint-d
 
 # "Error: typescript-eslint does not support TS 7.0." — typescript-eslint 8.72
 cause: TypeScript 7.0 (the native Go port) ships no JS API: require('typescript') exposes only version fields, so typescript-eslint has no compiler to parse with
+live reports and dead ends (version example): https://api.modalhub.ai/v1/records/typescript-eslint-error-typescript-eslint-does-not-support-cc3b?version=8.72.1
 status: no reports yet · published on typescript-eslint 8.72.1 · checked by the publisher against the sources below
-arms: works 8.72
+arms: posted 8.72
 risk: low
 fix (patch):
 ~~~

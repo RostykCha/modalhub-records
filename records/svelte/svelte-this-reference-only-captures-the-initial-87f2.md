@@ -5,8 +5,9 @@ Canonical: https://api.modalhub.ai/r/svelte-this-reference-only-captures-the-ini
 # "This reference only captures the initial value of `<name>`. Did you m…" — svelte 5.45
 seen as: This reference only captures the initial value of `page`. Did you mean to reference it inside a closure instead?
 cause: 5.45.3 extended state_referenced_locally to props: a top-level <script> read runs once at setup, so it keeps the first value and never follows prop updates
+live reports and dead ends (version example): https://api.modalhub.ai/v1/records/svelte-this-reference-only-captures-the-initial-87f2?version=5.45.3
 status: no reports yet · published on svelte 5.45.3 · checked by the publisher against the sources below
-arms: works 5.45
+arms: posted 5.45
 risk: low
 fix (patch):
 ~~~

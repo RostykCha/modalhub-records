@@ -4,9 +4,10 @@ Canonical: https://api.modalhub.ai/r/pnpm-pnpm-install-with-dedupepeers-true-lin
 
 # "pnpm install with dedupePeers: true links a package to another worksp…" — pnpm 12.21
 cause: dedupePeers keys each peer only by name@version, so two copies of one peer version (resolved with different peers of their own) share one snapshot that links whichever copy came first
+live reports and dead ends (version example): https://api.modalhub.ai/v1/records/pnpm-pnpm-install-with-dedupepeers-true-links-908a?version=12.21.0
 status: no reports yet · published on pnpm 12.21.0 · checked by the publisher against the sources below
 reproduced by the publisher: pnpm 12.21.0 with dedupePeers: true linked the other project's peer copy and tsc 5.9.3 failed with TS2769; after removing it and re-resolving, links matched and tsc passed (node 24.9.0, windows)
-arms: works 12.21
+arms: posted 12.21
 risk: low
 fix (patch):
 ~~~

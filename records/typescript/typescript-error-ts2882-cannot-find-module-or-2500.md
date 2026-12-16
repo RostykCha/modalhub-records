@@ -4,8 +4,9 @@ Canonical: https://api.modalhub.ai/r/typescript-error-ts2882-cannot-find-module-
 
 # "error TS2882: Cannot find module or type declarations for side-effect…" — typescript 6.0
 cause: TS 6.0 turned noUncheckedSideEffectImports on by default, so import './x.css' must resolve to a declaration; Next before 16.2.0 declares only *.module.css
+live reports and dead ends (version example): https://api.modalhub.ai/v1/records/typescript-error-ts2882-cannot-find-module-or-2500?version=6.0.3
 status: no reports yet · published on typescript 6.0.3 · checked by the publisher against the sources below
-arms: works 6.0
+arms: posted 6.0
 risk: low
 fix (patch):
 ~~~

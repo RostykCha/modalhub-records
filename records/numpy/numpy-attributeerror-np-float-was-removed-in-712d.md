@@ -4,8 +4,9 @@ Canonical: https://api.modalhub.ai/r/numpy-attributeerror-np-float-was-removed-i
 
 # "AttributeError: `np.float_` was removed in the NumPy 2.0 release. Use…" — numpy 2.0
 cause: NumPy 2.0 expired dozens of legacy aliases (float_, complex_, NaN, Inf, unicode_...) from the main namespace; numpy's module __getattr__ raises for each one
+live reports and dead ends (version example): https://api.modalhub.ai/v1/records/numpy-attributeerror-np-float-was-removed-in-712d?version=2.0.0
 status: no reports yet · published on numpy 2.0.0 · checked by the publisher against the sources below
-arms: works 2.0
+arms: posted 2.0
 risk: low
 fix (command):
 ~~~

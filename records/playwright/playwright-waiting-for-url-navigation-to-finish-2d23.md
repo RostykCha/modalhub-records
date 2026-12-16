@@ -5,9 +5,10 @@ Canonical: https://api.modalhub.ai/r/playwright-waiting-for-url-navigation-to-fi
 # "waiting for "<url>" navigation to finish... in the call log of a Fire…" — playwright 1.65
 seen as: waiting for "http://127.0.0.1:42039/" navigation to finish... in the call log of a Firefox-only action or expect() timeout
 cause: Firefox's Juggler tags the background stale-while-revalidate revalidation of the cached document with the committed navigation's id, so Playwright waits for a document commit that never comes
+live reports and dead ends (version example): https://api.modalhub.ai/v1/records/playwright-waiting-for-url-navigation-to-finish-2d23?version=1.65.0
 status: no reports yet · published on playwright 1.65.0 · checked by the publisher against the sources below
 reproduced by the publisher: on playwright 1.65.0 (Firefox 159.0 r1572) the two-tab repro failed 5/5 with this call-log line, and with the pref fix --repeat-each=20 passed 20/20 (node 24.9.0, windows)
-arms: works 1.65
+arms: posted 1.65
 risk: low
 fix (patch):
 ~~~

@@ -5,8 +5,9 @@ Canonical: https://api.modalhub.ai/r/vite-blocked-request-this-host-host-is-6c14
 # "Blocked request. This host ("<host>") is not allowed." — vite 8.3
 seen as: Blocked request. This host ("my-app-production.up.railway.app") is not allowed.
 cause: since 6.0.9 the dev server checks the Host header against server.allowedHosts to block DNS rebinding; by default only localhost, *.localhost and IP addresses pass
+live reports and dead ends (version example): https://api.modalhub.ai/v1/records/vite-blocked-request-this-host-host-is-6c14?version=8.3.5
 status: no reports yet · published on vite 8.3.5 · checked by the publisher against the sources below
-arms: works 8.3
+arms: posted 8.3
 risk: low
 fix (config):
 ~~~

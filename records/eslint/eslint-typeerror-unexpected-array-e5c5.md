@@ -4,9 +4,10 @@ Canonical: https://api.modalhub.ai/r/eslint-typeerror-unexpected-array-e5c5 · J
 
 # "TypeError: Unexpected array." — eslint 10.14
 cause: ESLint creates its FlatConfigArray without extraConfigTypes, so @eslint/config-array throws on any array nested in the exported config array, e.g. a shared config exported as an array
+live reports and dead ends (version example): https://api.modalhub.ai/v1/records/eslint-typeerror-unexpected-array-e5c5?version=10.14.0
 status: no reports yet · published on eslint 10.14.0 · checked by the publisher against the sources below
 reproduced by the publisher: on eslint 10.14.0 the nested config array throws this error (exit 2) and wrapping it in defineConfig exits 0 (Node 24.9.0, npm 11.6.0)
-arms: works 10.14
+arms: posted 10.14
 risk: low
 fix (patch):
 ~~~

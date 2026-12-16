@@ -4,8 +4,9 @@ Canonical: https://api.modalhub.ai/r/sveltekit-sveltekit-error-app-stores-remove
 
 # "SvelteKit error: app_stores_removed" — sveltekit 3.1
 cause: `$app/stores` has been removed in favour of `$app/state` in SvelteKit 3; the stub left behind throws from subscribe(), so any $page/$navigating/$updated read fails the render
+live reports and dead ends (version example): https://api.modalhub.ai/v1/records/sveltekit-sveltekit-error-app-stores-removed-d96a?version=3.1.1
 status: no reports yet · published on sveltekit 3.1.1 · checked by the publisher against the sources below
-arms: works 3.1
+arms: posted 3.1
 risk: low
 fix (patch):
 ~~~

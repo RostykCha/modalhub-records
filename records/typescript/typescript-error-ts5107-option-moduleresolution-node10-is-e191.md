@@ -4,8 +4,9 @@ Canonical: https://api.modalhub.ai/r/typescript-error-ts5107-option-moduleresolu
 
 # "error TS5107: Option 'moduleResolution=node10' is deprecated and will…" — typescript 6.0
 cause: TS 6.0 deprecates moduleResolution "node" (= node10, the Node 10 algorithm that ignores package.json exports/imports) ahead of its removal in 7.0, and reports it as an error
+live reports and dead ends (version example): https://api.modalhub.ai/v1/records/typescript-error-ts5107-option-moduleresolution-node10-is-e191?version=6.0.2
 status: no reports yet · published on typescript 6.0.2 · checked by the publisher against the sources below
-arms: works 6.0
+arms: posted 6.0
 risk: low
 fix (patch):
 ~~~

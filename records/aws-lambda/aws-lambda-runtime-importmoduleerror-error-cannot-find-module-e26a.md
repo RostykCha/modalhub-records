@@ -4,8 +4,9 @@ Canonical: https://api.modalhub.ai/r/aws-lambda-runtime-importmoduleerror-error-
 
 # "Runtime.ImportModuleError: Error: Cannot find module 'aws-sdk'" — aws-lambda 24.0
 cause: Lambda Node.js runtimes from nodejs18.x on ship only AWS SDK for JavaScript v3 (@aws-sdk/*), so the v2 require('aws-sdk') finds nothing unless bundled
+live reports and dead ends (version example): https://api.modalhub.ai/v1/records/aws-lambda-runtime-importmoduleerror-error-cannot-find-module-e26a?version=24
 status: no reports yet · published on aws-lambda 24 · checked by the publisher against the sources below
-arms: works 24.0
+arms: posted 24.0
 risk: low
 fix (patch):
 ~~~

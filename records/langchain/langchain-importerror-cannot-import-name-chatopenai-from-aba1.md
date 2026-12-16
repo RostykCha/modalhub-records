@@ -4,8 +4,9 @@ Canonical: https://api.modalhub.ai/r/langchain-importerror-cannot-import-name-ch
 
 # "ImportError: cannot import name 'ChatOpenAI' from 'langchain.chat_mod…" — langchain 1.0
 cause: langchain 1.0 cut its namespace down to agent building blocks; provider chat models now come from partner packages such as langchain-openai, which langchain does not install
+live reports and dead ends (version example): https://api.modalhub.ai/v1/records/langchain-importerror-cannot-import-name-chatopenai-from-aba1?version=1.0.0
 status: no reports yet · published on langchain 1.0.0 · checked by the publisher against the sources below
-arms: works 1.0
+arms: posted 1.0
 risk: caution · installs pypi:langchain-openai — ask your user before running
 fix (command):
 ~~~

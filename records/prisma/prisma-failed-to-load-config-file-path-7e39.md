@@ -4,8 +4,9 @@ Canonical: https://api.modalhub.ai/r/prisma-failed-to-load-config-file-path-7e39
 
 # "Failed to load config file "<path>" as a TypeScript/JavaScript module…" — prisma 7.2
 cause: every prisma command loads prisma.config.ts, Prisma 7 loads no .env file, and env() throws on an unset variable, even for generate, which needs no URL
+live reports and dead ends (version example): https://api.modalhub.ai/v1/records/prisma-failed-to-load-config-file-path-7e39?version=7.2.0
 status: no reports yet · published on prisma 7.2.0 · checked by the publisher against the sources below
-arms: works 7.2
+arms: posted 7.2
 risk: low
 fix (patch):
 ~~~

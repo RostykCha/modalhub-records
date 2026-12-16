@@ -5,9 +5,10 @@ Canonical: https://api.modalhub.ai/r/langchain-js-error-tool-error-message-at-ob
 # "Error: <tool-error-message> at Object.process (file:///<path>/node_mo…" — langchain-js 1.6
 seen as: Error: Service temporarily overloaded at Object.process (file:///app/node_modules/langchain/dist/agents/transformers/tool-call.js:152:29)
 cause: the tool-call and subagent transformers create each call's output promise eagerly and reject it on tool-error; when nothing awaits it, Node exits on the unhandled rejection
+live reports and dead ends (version example): https://api.modalhub.ai/v1/records/langchain-js-error-tool-error-message-at-object-0c75?version=1.6.5
 status: no reports yet · published on langchain-js 1.6.5 · checked by the publisher against the sources below
 reproduced by the publisher: on langchain 1.6.5 the repro exited 1 with this error, with or without wrapToolCall middleware; on 1.6.6 and after the package.json bump (1.6.7) it exited 0 (node 24.9.0, windows)
-arms: works 1.6
+arms: posted 1.6
 risk: low
 fix (patch):
 ~~~

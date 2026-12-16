@@ -4,8 +4,9 @@ Canonical: https://api.modalhub.ai/r/python-importerror-attempted-relative-impor
 
 # "ImportError: attempted relative import with no known parent package" — python 3.12
 cause: a file run by path executes as __main__ with no package context, so 'from .x import y' has no parent package to resolve against
+live reports and dead ends (version example): https://api.modalhub.ai/v1/records/python-importerror-attempted-relative-import-with-no-11f3?version=3.12
 status: no reports yet · published on python 3.12 · checked by the publisher against the sources below
-arms: works 3.12
+arms: posted 3.12
 risk: low
 fix (command):
 ~~~

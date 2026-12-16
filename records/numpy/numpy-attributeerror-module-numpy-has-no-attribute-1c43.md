@@ -4,8 +4,9 @@ Canonical: https://api.modalhub.ai/r/numpy-attributeerror-module-numpy-has-no-at
 
 # "AttributeError: module 'numpy' has no attribute 'trapz'. Did you mean…" — numpy 2.4
 cause: NumPy 2.4 removed np.trapz (deprecated in 2.0 in favour of np.trapezoid) and np.in1d; numpy's module __getattr__ finds nothing and Python suggests the nearest name, trace
+live reports and dead ends (version example): https://api.modalhub.ai/v1/records/numpy-attributeerror-module-numpy-has-no-attribute-1c43?version=2.4.0
 status: no reports yet · published on numpy 2.4.0 · checked by the publisher against the sources below
-arms: works 2.4
+arms: posted 2.4
 risk: low
 fix (patch):
 ~~~

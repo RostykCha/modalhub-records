@@ -4,8 +4,9 @@ Canonical: https://api.modalhub.ai/r/node-syntaxerror-cannot-use-import-statemen
 
 # "SyntaxError: Cannot use import statement outside a module" — node 24.9
 cause: Node loads the .js file as CommonJS: its nearest package.json declares "type": "commonjs" (what npm 11 npm init writes), or has no type on Node <22.7/<20.19, which lack ESM syntax detection
+live reports and dead ends (version example): https://api.modalhub.ai/v1/records/node-syntaxerror-cannot-use-import-statement-outside-9fcc?version=24.9.0
 status: no reports yet · published on node 24.9.0 · checked by the publisher against the sources below
-arms: works 24.9
+arms: posted 24.9
 risk: low
 fix (patch):
 ~~~

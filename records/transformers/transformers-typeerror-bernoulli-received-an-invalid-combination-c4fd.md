@@ -4,9 +4,10 @@ Canonical: https://api.modalhub.ai/r/transformers-typeerror-bernoulli-received-a
 
 # "TypeError: bernoulli() received an invalid combination of arguments -…" — transformers 5.23
 cause: a seeded collator creates its RNG once, on the first call, typed by self.return_tensors, and keeps it after a format switch, so torch.bernoulli receives a NumPy Generator
+live reports and dead ends (version example): https://api.modalhub.ai/v1/records/transformers-typeerror-bernoulli-received-an-invalid-combination-c4fd?version=5.23.0
 status: no reports yet · published on transformers 5.23.0 · checked by the publisher against the sources below
 reproduced by the publisher: transformers 5.23.0 throws this error in a fresh venv; one seeded collator per format returns an ndarray preview and a torch.Tensor (torch 2.15.0+cpu, Python 3.13.7, Windows)
-arms: works 5.23
+arms: posted 5.23
 risk: low
 fix (patch):
 ~~~

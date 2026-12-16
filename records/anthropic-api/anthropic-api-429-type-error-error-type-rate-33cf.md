@@ -5,8 +5,9 @@ Canonical: https://api.modalhub.ai/r/anthropic-api-429-type-error-error-type-rat
 # "429 {"type":"error","error":{"type":"rate_limit_error","message":"Thi…" — anthropic-api 1.0
 seen as: 429 {"type":"error","error":{"type":"rate_limit_error","message":"This request would exceed the rate limit for your organization (00000000-0000-0000-0000-000000000000) of 40,000 input tokens per minute. ..."}}
 cause: the organization exceeded a per-model RPM, ITPM or OTPM limit of its usage tier; limits are token buckets, so short bursts trip them even below the per-minute total
+live reports and dead ends (version example): https://api.modalhub.ai/v1/records/anthropic-api-429-type-error-error-type-rate-33cf?version=1
 status: no reports yet · published on anthropic-api 1 · checked by the publisher against the sources below
-arms: works 1.0
+arms: posted 1.0
 risk: low
 fix (config):
 ~~~

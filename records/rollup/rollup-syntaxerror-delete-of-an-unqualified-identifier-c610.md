@@ -4,9 +4,10 @@ Canonical: https://api.modalhub.ai/r/rollup-syntaxerror-delete-of-an-unqualified
 
 # "SyntaxError: Delete of an unqualified identifier in strict mode. when…" — rollup 4.68
 cause: Rollup replaced a namespace member access ns.x with its bound identifier x even as a delete target; delete of a bare identifier is an early SyntaxError in strict code
+live reports and dead ends (version example): https://api.modalhub.ai/v1/records/rollup-syntaxerror-delete-of-an-unqualified-identifier-c610?version=4.68.0
 status: no reports yet · published on rollup 4.68.0 · checked by the publisher against the sources below
 reproduced by the publisher: rollup 4.68.0 output exits 1 on node --check and prints this error when run, 4.68.1 output passes node --check (Node 24.9.0)
-arms: works 4.68
+arms: posted 4.68
 risk: low
 fix (patch):
 ~~~

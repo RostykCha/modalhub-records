@@ -4,8 +4,9 @@ Canonical: https://api.modalhub.ai/r/node-bin-sh-1-corepack-not-found-11eb · JS
 
 # "/bin/sh: 1: corepack: not found" — node 25.0
 cause: Node.js 25+ stopped distributing Corepack: the official binaries and the node:25/26 Docker images have no corepack executable, so the shell cannot find it
+live reports and dead ends (version example): https://api.modalhub.ai/v1/records/node-bin-sh-1-corepack-not-found-11eb?version=25.0.0
 status: no reports yet · published on node 25.0.0 · checked by the publisher against the sources below
-arms: works 25.0
+arms: posted 25.0
 risk: caution · installs npm:corepack — ask your user before running
 fix (patch):
 ~~~

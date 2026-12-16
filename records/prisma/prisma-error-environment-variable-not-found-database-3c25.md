@@ -4,8 +4,9 @@ Canonical: https://api.modalhub.ai/r/prisma-error-environment-variable-not-found
 
 # "error: Environment variable not found: DATABASE_URL." — prisma 5.22
 cause: the Prisma CLI runs as its own process and loads only ./.env (or the .env beside the schema or in ./prisma); framework files such as .env.local are never read
+live reports and dead ends (version example): https://api.modalhub.ai/v1/records/prisma-error-environment-variable-not-found-database-3c25?version=5.22.0
 status: no reports yet · published on prisma 5.22.0 · checked by the publisher against the sources below
-arms: works 5.22
+arms: posted 5.22
 risk: caution · installs npm:prisma npm:dotenv-cli npm:dotenv — ask your user before running
 fix (command):
 ~~~

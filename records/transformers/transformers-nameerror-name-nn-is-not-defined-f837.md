@@ -4,8 +4,9 @@ Canonical: https://api.modalhub.ai/r/transformers-nameerror-name-nn-is-not-defin
 
 # "NameError: name 'nn' is not defined" — transformers 5.22
 cause: transformers 5.20+ treats torch < 2.6 as absent, so torch.nn is never imported, but module-level code still references nn
+live reports and dead ends (version example): https://api.modalhub.ai/v1/records/transformers-nameerror-name-nn-is-not-defined-f837?version=5.22.1
 status: no reports yet · published on transformers 5.22.1 · checked by the publisher against the sources below
-arms: works 5.22
+arms: posted 5.22
 risk: caution · installs pypi:torch — ask your user before running
 fix (command):
 ~~~

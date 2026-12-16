@@ -5,8 +5,9 @@ Canonical: https://api.modalhub.ai/r/powershell-cannot-convert-argument-val2-wit
 # "Cannot convert argument "val2", with value: "<value>", for "Min" to t…" — powershell 7.6
 seen as: Cannot convert argument "val2", with value: "30784094208", for "Min" to type "System.Int32": "Cannot convert value "30784094208" to type "System.Int32". Error: "Value was either too large or too small for an Int32.""
 cause: explicit casts steer overload selection and the first explicit cast wins (with none, the first argument's type does); the other argument is converted to it and a 64-bit value does not fit Int32
+live reports and dead ends (version example): https://api.modalhub.ai/v1/records/powershell-cannot-convert-argument-val2-with-value-bf31?version=7.6.9
 status: no reports yet · published on powershell 7.6.9 · checked by the publisher against the sources below
-arms: works 7.6
+arms: posted 7.6
 risk: low
 fix (patch):
 ~~~

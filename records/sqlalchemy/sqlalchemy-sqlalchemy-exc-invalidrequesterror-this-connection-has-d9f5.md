@@ -4,8 +4,9 @@ Canonical: https://api.modalhub.ai/r/sqlalchemy-sqlalchemy-exc-invalidrequesterr
 
 # "sqlalchemy.exc.InvalidRequestError: This connection has already initi…" — sqlalchemy 2.1
 cause: 2.1.0-2.1.6: a begin_nested() SAVEPOINT re-applies Session execution_options the root transaction set before BEGIN; isolation_level can't change mid-transaction
+live reports and dead ends (version example): https://api.modalhub.ai/v1/records/sqlalchemy-sqlalchemy-exc-invalidrequesterror-this-connection-has-d9f5?version=2.1.6
 status: no reports yet · published on sqlalchemy 2.1.6 · checked by the publisher against the sources below
-arms: works 2.1
+arms: posted 2.1
 risk: caution · installs pypi:sqlalchemy — ask your user before running
 fix (command):
 ~~~

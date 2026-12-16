@@ -5,8 +5,9 @@ Canonical: https://api.modalhub.ai/r/nextjs-error-route-route-used-params-name-b
 # "Error: Route "<route>" used `params.<name>`. `params` should be await…" — nextjs 15.1
 seen as: Error: Route "/[locale]/freelancers/[uid]" used `params.locale`. `params` should be awaited before using its properties.
 cause: Next 15 made params a Promise; reading its properties synchronously only works through a temporary compat proxy that logs this in dev
+live reports and dead ends (version example): https://api.modalhub.ai/v1/records/nextjs-error-route-route-used-params-name-bb0f?version=15.1.0
 status: no reports yet · published on nextjs 15.1.0 · checked by the publisher against the sources below
-arms: works 15.1
+arms: posted 15.1
 risk: low
 fix (patch):
 ~~~

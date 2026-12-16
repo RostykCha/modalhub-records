@@ -4,8 +4,9 @@ Canonical: https://api.modalhub.ai/r/transformers-huggingface-hub-errors-strictd
 
 # "huggingface_hub.errors.StrictDataclassFieldValidationError: Validatio…" — transformers 5.22
 cause: facebook/esm-1b's config.json stores hidden_dropout_prob as int 0, and EsmConfig is a strict dataclass typed float | None
+live reports and dead ends (version example): https://api.modalhub.ai/v1/records/transformers-huggingface-hub-errors-strictdataclassfieldvalidationerror-97aa?version=5.22.1
 status: no reports yet · published on transformers 5.22.1 · checked by the publisher against the sources below
-arms: works 5.22
+arms: posted 5.22
 risk: low
 fix (patch):
 ~~~

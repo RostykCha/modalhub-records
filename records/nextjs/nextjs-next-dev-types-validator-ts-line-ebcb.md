@@ -5,9 +5,10 @@ Canonical: https://api.modalhub.ai/r/nextjs-next-dev-types-validator-ts-line-ebc
 # ".next/dev/types/validator.ts(<line>,<col>): error TS2307: Cannot find…" — nextjs 16.3
 seen as: .next/dev/types/validator.ts(62,39): error TS2307: Cannot find module '../../../app/api/hello/route.js' or its corresponding type declarations.
 cause: next build type-checks with the tsc CLI over the whole tsconfig, which includes .next/dev/types; the validator.ts left by the last next dev still imports routes since moved or deleted
+live reports and dead ends (version example): https://api.modalhub.ai/v1/records/nextjs-next-dev-types-validator-ts-line-ebcb?version=16.3.0
 status: no reports yet · published on nextjs 16.3.0 · checked by the publisher against the sources below
 reproduced by the publisher: next 16.3.0 and 16.4.6 failed with this error after next dev and a route delete; the rmSync build script built clean; on 16.3.0 useTypeScriptCli false still failed (node 24.9.0, ts 5.9.3, windows)
-arms: works 16.3
+arms: posted 16.3
 risk: low
 fix (patch):
 ~~~

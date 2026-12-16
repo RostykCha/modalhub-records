@@ -4,8 +4,9 @@ Canonical: https://api.modalhub.ai/r/git-fatal-detected-dubious-ownership-in-rep
 
 # "fatal: detected dubious ownership in repository at '<path>'" — git 2.56
 cause: the repo directory is owned by another user (sudo clone, container or CI uid, mounted drive); since CVE-2022-24765 git refuses repos the current user doesn't own
+live reports and dead ends (version example): https://api.modalhub.ai/v1/records/git-fatal-detected-dubious-ownership-in-repository-9ffd?version=2.56.0
 status: no reports yet · published on git 2.56.0 · checked by the publisher against the sources below
-arms: works 2.56
+arms: posted 2.56
 risk: caution · sudo · system config (git-global) — ask your user before running
 fix (command):
 ~~~

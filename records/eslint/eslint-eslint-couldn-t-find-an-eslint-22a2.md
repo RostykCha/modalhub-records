@@ -4,8 +4,9 @@ Canonical: https://api.modalhub.ai/r/eslint-eslint-couldn-t-find-an-eslint-22a2 
 
 # "ESLint couldn't find an eslint.config.(js|mjs|cjs) file." — eslint 9.39
 cause: ESLint 9 loads only flat config (eslint.config.*) by default, so a project still configured through .eslintrc.* has no config file ESLint can find
+live reports and dead ends (version example): https://api.modalhub.ai/v1/records/eslint-eslint-couldn-t-find-an-eslint-22a2?version=9.39.5
 status: no reports yet · published on eslint 9.39.5 · checked by the publisher against the sources below
-arms: works 9.39
+arms: posted 9.39
 risk: caution · installs npm:@eslint/migrate-config — ask your user before running
 fix (command):
 ~~~

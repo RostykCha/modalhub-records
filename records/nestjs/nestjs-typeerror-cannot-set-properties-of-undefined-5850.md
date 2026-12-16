@@ -4,8 +4,9 @@ Canonical: https://api.modalhub.ai/r/nestjs-typeerror-cannot-set-properties-of-u
 
 # "TypeError: Cannot set properties of undefined (setting 'content-type')" — nestjs 12.3
 cause: NodeAdapter has no HTTP/2 support: its router re-prototypes an Http2ServerResponse to NodeResponse (an http.ServerResponse), so the object lacks the header map setHeader() writes
+live reports and dead ends (version example): https://api.modalhub.ai/v1/records/nestjs-typeerror-cannot-set-properties-of-undefined-5850?version=12.3.2
 status: no reports yet · published on nestjs 12.3.2 · checked by the publisher against the sources below
-arms: works 12.3
+arms: posted 12.3
 risk: low
 fix (patch):
 ~~~

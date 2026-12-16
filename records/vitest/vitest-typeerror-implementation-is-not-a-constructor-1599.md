@@ -5,8 +5,9 @@ Canonical: https://api.modalhub.ai/r/vitest-typeerror-implementation-is-not-a-co
 # "TypeError: () => <implementation> is not a constructor" — vitest 4.0
 seen as: TypeError: () => value is not a constructor
 cause: since Vitest 4 a mock called with new runs Reflect.construct on its implementation, and an arrow function cannot be constructed
+live reports and dead ends (version example): https://api.modalhub.ai/v1/records/vitest-typeerror-implementation-is-not-a-constructor-1599?version=4.0.0
 status: no reports yet · published on vitest 4.0.0 · checked by the publisher against the sources below
-arms: works 4.0
+arms: posted 4.0
 risk: low
 fix (patch):
 ~~~

@@ -5,8 +5,9 @@ Canonical: https://api.modalhub.ai/r/expo-workletserror-worklets-mismatch-betwee
 # "WorkletsError: [Worklets] Mismatch between JavaScript part and native…" — expo 54.0
 seen as: WorkletsError: [Worklets] Mismatch between JavaScript part and native part of Worklets (0.6.1 vs 0.5.1).
 cause: Expo Go ships react-native-worklets precompiled (0.5.1 in SDK 54); a JS package of another minor, e.g. from @latest, fails the startup version check
+live reports and dead ends (version example): https://api.modalhub.ai/v1/records/expo-workletserror-worklets-mismatch-between-javascript-part-8970?version=54.0.0
 status: no reports yet · published on expo 54.0.0 · checked by the publisher against the sources below
-arms: works 54.0
+arms: posted 54.0
 risk: low
 fix (patch):
 ~~~

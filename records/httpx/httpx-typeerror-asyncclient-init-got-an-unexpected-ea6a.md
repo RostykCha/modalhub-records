@@ -4,8 +4,9 @@ Canonical: https://api.modalhub.ai/r/httpx-typeerror-asyncclient-init-got-an-une
 
 # "TypeError: AsyncClient.__init__() got an unexpected keyword argument…" — httpx 0.28
 cause: httpx 0.28.0 removed the app= shortcut (deprecated since 0.27.0); it only ever wrapped the app in ASGITransport (WSGITransport for Client) for you
+live reports and dead ends (version example): https://api.modalhub.ai/v1/records/httpx-typeerror-asyncclient-init-got-an-unexpected-ea6a?version=0.28.0
 status: no reports yet · published on httpx 0.28.0 · checked by the publisher against the sources below
-arms: works 0.28
+arms: posted 0.28
 risk: low
 fix (patch):
 ~~~

@@ -5,8 +5,9 @@ Canonical: https://api.modalhub.ai/r/pandas-typeerror-invalid-value-value-for-dt
 # "TypeError: Invalid value '<value>' for dtype 'str'. Value should be a…" — pandas 3.0
 seen as: TypeError: Invalid value '2.5' for dtype 'str'. Value should be a string or missing value, got 'float' instead.
 cause: pandas 3 infers the new str dtype for text columns instead of object, and a str column only holds strings or missing values, so setting an int or float raises
+live reports and dead ends (version example): https://api.modalhub.ai/v1/records/pandas-typeerror-invalid-value-value-for-dtype-1d4b?version=3.0.0
 status: no reports yet · published on pandas 3.0.0 · checked by the publisher against the sources below
-arms: works 3.0
+arms: posted 3.0
 risk: low
 fix (patch):
 ~~~

@@ -4,8 +4,9 @@ Canonical: https://api.modalhub.ai/r/postgresql-fatal-password-authentication-fa
 
 # "FATAL: password authentication failed for user "postgres"" — postgresql 16.4
 cause: the postgres image applies POSTGRES_PASSWORD only when it initializes an empty data directory; the reused volume still holds the role with the password from its first start
+live reports and dead ends (version example): https://api.modalhub.ai/v1/records/postgresql-fatal-password-authentication-failed-for-user-bd6e?version=16.4
 status: no reports yet · published on postgresql 16.4 · checked by the publisher against the sources below
-arms: works 16.4
+arms: posted 16.4
 risk: low
 fix (command):
 ~~~

@@ -4,8 +4,9 @@ Canonical: https://api.modalhub.ai/r/babel-referenceerror-ref-is-not-defined-266
 
 # "ReferenceError: _ref is not defined" — babel 7.29
 cause: destructuring plugin before 7.18.0 replaces a destructured catch param with a fresh identifier without registering the binding; regenerator 7.29.17/8.1.5 no-ops the rename and emits an undeclared _ref
+live reports and dead ends (version example): https://api.modalhub.ai/v1/records/babel-referenceerror-ref-is-not-defined-2662?version=7.29.17
 status: no reports yet · published on babel 7.29.17 · checked by the publisher against the sources below
-arms: works 7.29
+arms: posted 7.29
 risk: low
 fix (patch):
 ~~~

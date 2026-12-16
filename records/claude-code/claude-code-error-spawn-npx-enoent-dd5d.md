@@ -4,8 +4,9 @@ Canonical: https://api.modalhub.ai/r/claude-code-error-spawn-npx-enoent-dd5d · 
 
 # "Error: spawn npx ENOENT" — claude-code 2.1
 cause: the client starts the stdio MCP server without a shell, and on Windows npx is the batch shim npx.cmd, which Node's child_process.spawn cannot resolve without one
+live reports and dead ends (version example): https://api.modalhub.ai/v1/records/claude-code-error-spawn-npx-enoent-dd5d?version=2.1.139
 status: no reports yet · published on claude-code 2.1.139 · checked by the publisher against the sources below
-arms: works 2.1
+arms: posted 2.1
 risk: high · agent config (mcp) — ask your user before running
 fix (patch):
 ~~~

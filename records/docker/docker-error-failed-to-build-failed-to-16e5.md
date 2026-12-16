@@ -5,8 +5,9 @@ Canonical: https://api.modalhub.ai/r/docker-error-failed-to-build-failed-to-16e5
 # "ERROR: failed to build: failed to solve: openjdk:<tag>: failed to res…" — docker 28.3
 seen as: ERROR: failed to build: failed to solve: openjdk:21: failed to resolve source metadata for docker.io/library/openjdk:21: docker.io/library/openjdk:21: not found
 cause: the openjdk image is deprecated; in Nov 2025 its maintainers deleted every tag except explicit old versions and early-access builds, so FROM openjdk:17 no longer resolves
+live reports and dead ends (version example): https://api.modalhub.ai/v1/records/docker-error-failed-to-build-failed-to-16e5?version=28.3.0
 status: no reports yet · published on docker 28.3.0 · checked by the publisher against the sources below
-arms: works 28.3
+arms: posted 28.3
 risk: low
 fix (patch):
 ~~~

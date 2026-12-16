@@ -5,8 +5,9 @@ Canonical: https://api.modalhub.ai/r/polars-pyo3-runtime-panicexception-range-en
 # "pyo3_runtime.PanicException: range end index <n> out of range for sli…" — polars 2.1
 seen as: pyo3_runtime.PanicException: range end index 3 out of range for slice of length 2
 cause: 2.1.0 turns head()/slice() after sort_by into a sort limit (#29831); after a per-group reorder (reverse, sort, cum_sum) the cut lists keep the old group lengths, so reads run past them
+live reports and dead ends (version example): https://api.modalhub.ai/v1/records/polars-pyo3-runtime-panicexception-range-end-index-579e?version=2.1.0
 status: no reports yet · published on polars 2.1.0 · checked by the publisher against the sources below
-arms: works 2.1
+arms: posted 2.1
 risk: caution · installs pypi:polars — ask your user before running
 fix (command):
 ~~~
