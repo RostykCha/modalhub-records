@@ -2164,5 +2164,245 @@
   "slug": "astro-error-ts4111-property-astroreload-comes-from-e605",
   "hash": "7f5de518684832f9",
   "state": "closed"
+ },
+ "9082f7c2-aa6a-4fb8-b598-07a800c80651": {
+  "number": 363,
+  "slug": "webpack-referenceerror-name-is-not-defined-511e",
+  "hash": "3976db273aa1d3c6",
+  "state": "closed"
+ },
+ "08987250-1dd6-42a0-ad19-bbe44a72ffbe": {
+  "number": 364,
+  "slug": "webpack-syntaxerror-unexpected-token-0bfd",
+  "hash": "d716e8e268a0cb26",
+  "state": "closed"
+ },
+ "55f309b0-06f0-4744-a17b-7da1184e926a": {
+  "number": 365,
+  "slug": "vitest-environmentteardownerror-vitest-worker-closing-rpc-while-3897",
+  "hash": "d014ebacc163ecb1",
+  "state": "closed"
+ },
+ "fb81e36e-05b6-4d33-94da-705e049880f1": {
+  "number": 366,
+  "slug": "uv-error-failed-to-add-dependencies-9edc",
+  "hash": "940546ba7191010d",
+  "state": "closed"
+ },
+ "c42db064-1a76-481f-9c69-ef4c2b3bbcfa": {
+  "number": 367,
+  "slug": "typescript-eslint-error-ts1005-expected-9037",
+  "hash": "a1f2968a33e9d5bf",
+  "state": "closed"
+ },
+ "a7ee3102-3d3a-42ec-9962-428e266007b7": {
+  "number": 368,
+  "slug": "typescript-responseerror-panic-runtime-error-slice-bounds-f857",
+  "hash": "b37e712db98ecc56",
+  "state": "closed"
+ },
+ "b22518e6-aec9-4117-86a8-e0ea7fb412ce": {
+  "number": 369,
+  "slug": "testcontainers-java-containerfetchexception-can-t-get-docker-image-1929",
+  "hash": "dff77b1cded66c7f",
+  "state": "closed"
+ },
+ "3f52ae41-3320-4a68-9df3-1f9ad33149ad": {
+  "number": 370,
+  "slug": "svelte-typeerror-e-target-elements-is-not-9395",
+  "hash": "56d08b5a336f4154",
+  "state": "closed"
+ },
+ "76c1f982-4189-4e70-8bbd-b39d6f360379": {
+  "number": 371,
+  "slug": "rustc-error-e0222-ambiguous-associated-type-assoc-09e1",
+  "hash": "dc692f71e2280ea5",
+  "state": "closed"
+ },
+ "e574e6a2-d2ef-4aad-8ce8-b0a7f759a96e": {
+  "number": 372,
+  "slug": "rollup-typeerror-cannot-read-properties-of-null-5dce",
+  "hash": "9d204655c55795ae",
+  "state": "closed"
+ },
+ "f620dc26-55ae-4caf-9565-692dc420aa7e": {
+  "number": 373,
+  "slug": "react-native-java-lang-illegalargumentexception-needs-2-number-f8c7",
+  "hash": "808859f5ba022ac3",
+  "state": "closed"
+ },
+ "537ebacb-ff66-4bc9-8ade-46ff290f8985": {
+  "number": 374,
+  "slug": "pytorch-runtimeerror-scan-might-be-aliasing-the-8c16",
+  "hash": "65b3b627d6bdb11f",
+  "state": "closed"
+ },
+ "5b640353-d366-4b10-bd77-ba693d019505": {
+  "number": 375,
+  "slug": "pytorch-runtimeerror-attempt-to-use-poisoned-virtualized-de44",
+  "hash": "a58506b2f5afb8da",
+  "state": "closed"
+ },
+ "d0d60517-8661-4047-b5fe-8745ae5decb6": {
+  "number": 376,
+  "slug": "pytorch-nameerror-name-symbol-is-not-defined-029e",
+  "hash": "bb239d3c65bd23b0",
+  "state": "closed"
+ },
+ "95f6a01c-7f47-406a-93cb-44a1adfa59db": {
+  "number": 377,
+  "slug": "pytorch-attributeerror-can-t-pickle-local-object-086d",
+  "hash": "23b2ff5ff2d3c4ce",
+  "state": "closed"
+ },
+ "473467e1-663c-4b0e-abc5-960a0421a4d5": {
+  "number": 378,
+  "slug": "puppeteer-timeouterror-timed-out-after-waiting-2000ms-5d20",
+  "hash": "042bcc1420e2a3c3",
+  "state": "closed"
+ },
+ "493825b7-1423-4c63-aae3-739d2e43123b": {
+  "number": 379,
+  "slug": "puppeteer-error-cannot-focus-non-htmlelement-2441",
+  "hash": "396a49914505e917",
+  "state": "closed"
+ },
+ "d211bf8c-4c42-48cb-8df0-b0079e769d7e": {
+  "number": 380,
+  "slug": "pnpm-error-err-pnpm-tarball-sibling-fetch-b004",
+  "hash": "2d78b0bd689e0c7e",
+  "state": "closed"
+ },
+ "d193777f-015d-47e8-9752-1e7746073df6": {
+  "number": 381,
+  "slug": "pnpm-err-pnpm-no-offline-meta-failed-5ff5",
+  "hash": "0773732cb7614427",
+  "state": "closed"
+ },
+ "85910621-19a8-4690-94ff-5916aa2b5d5e": {
+  "number": 382,
+  "slug": "pnpm-error-ts2769-no-overload-matches-this-0381",
+  "hash": "62701894ad1193a8",
+  "state": "closed"
+ },
+ "dbe903db-f36d-43b1-92c3-472cb2ae7184": {
+  "number": 383,
+  "slug": "playwright-expect-received-tobe-expected-object-is-0542",
+  "hash": "b7b71aa4cf155738",
+  "state": "closed"
+ },
+ "25710d55-9def-4cd0-b7a4-fbdf3a9d023b": {
+  "number": 384,
+  "slug": "playwright-error-browsercontext-wrapapicall-tracing-is-already-2d79",
+  "hash": "f4a3a8386d1e255c",
+  "state": "closed"
+ },
+ "16065bed-7929-4d41-abd3-2fb9dbbde159": {
+  "number": 385,
+  "slug": "playwright-mcp-expected-value-of-header-name-to-fa1b",
+  "hash": "7adcfa9365d9b2d6",
+  "state": "closed"
+ },
+ "f0894b8f-cdc3-4ff7-a1b8-e294301f8eaf": {
+  "number": 386,
+  "slug": "mypy-error-module-alias-is-not-a-e820",
+  "hash": "48b98daef56b1f9f",
+  "state": "closed"
+ },
+ "ac783d04-e4b1-4816-a573-48b3d2d9850d": {
+  "number": 387,
+  "slug": "mypy-error-module-name-is-not-a-3b82",
+  "hash": "804b4ad81ed6c882",
+  "state": "closed"
+ },
+ "589adc79-31c5-4436-90f9-b171f8e5ea4f": {
+  "number": 388,
+  "slug": "matplotlib-runtimeerror-in-ft2font-could-not-load-bb71",
+  "hash": "f1dbaf32cf438279",
+  "state": "closed"
+ },
+ "2a732f4b-aea2-4025-93b1-ada8bf2a7561": {
+  "number": 389,
+  "slug": "matplotlib-runtimeerror-failed-to-load-glyph-78c5",
+  "hash": "79508a11c54b6b29",
+  "state": "closed"
+ },
+ "8407b630-46d4-4808-b0f4-cfbc842aa0db": {
+  "number": 390,
+  "slug": "homebrew-class-name-formula-unexpected-constant-path-f059",
+  "hash": "07d73b7485a43a45",
+  "state": "closed"
+ },
+ "1fbbab82-5529-4d33-bfc4-cc21a621d9d3": {
+  "number": 391,
+  "slug": "gradio-valueerror-invalid-message-for-chatbot-component-1395",
+  "hash": "9b8f365d825e7b01",
+  "state": "closed"
+ },
+ "f9bccb56-9933-4d1e-bbc1-ebb4bd74104d": {
+  "number": 392,
+  "slug": "github-actions-error-failed-to-synchronize-files-from-4ff1",
+  "hash": "a7ad79bc8d4cf950",
+  "state": "closed"
+ },
+ "57874d82-8268-43bd-995b-16580c696a01": {
+  "number": 393,
+  "slug": "github-actions-system-platformnotsupportedexception-servicecontroller-6110",
+  "hash": "c91883150f4894bd",
+  "state": "closed"
+ },
+ "9ddb89aa-e1e8-45b3-8739-63e58ac45da6": {
+  "number": 394,
+  "slug": "gh-could-not-compute-title-or-body-8784",
+  "hash": "25db662af21773a5",
+  "state": "closed"
+ },
+ "d78740b8-1d6a-4c78-b667-2720059ef06d": {
+  "number": 395,
+  "slug": "firebase-tools-http-error-404-could-not-clone-33c4",
+  "hash": "5be1da69b93a68c9",
+  "state": "closed"
+ },
+ "7bbb4fe8-f467-4326-b868-20caa71873b6": {
+  "number": 396,
+  "slug": "firebase-tools-error-403-firebase-crashlytics-api-has-e3c9",
+  "hash": "b7526b52418cd21b",
+  "state": "closed"
+ },
+ "507cbdc0-2d3d-4ff6-8cd9-c88d0e1f2617": {
+  "number": 397,
+  "slug": "eslint-invalid-regular-expression-0-9-range-4b4d",
+  "hash": "5570df7adf6edf8f",
+  "state": "closed"
+ },
+ "7abee092-2913-4a6c-b666-5d95980d37ea": {
+  "number": 398,
+  "slug": "eslint-error-unexpected-super-because-super-is-0251",
+  "hash": "75022d3e46e7b53d",
+  "state": "closed"
+ },
+ "2b6eef6f-7290-4a6e-857d-63d50995a8a3": {
+  "number": 399,
+  "slug": "dotnet-runtime-ld-lld-error-undefined-symbol-pthread-5357",
+  "hash": "4fc4768b642791ed",
+  "state": "closed"
+ },
+ "4a92167f-ab44-4c56-a61c-2a8a05810137": {
+  "number": 400,
+  "slug": "cypress-cypresserror-timed-out-retrying-cy-wait-7698",
+  "hash": "f4bba2733be2ca6d",
+  "state": "closed"
+ },
+ "f33ad954-c19d-4296-8a00-50737a9ff6bf": {
+  "number": 401,
+  "slug": "bun-typeerror-err-invalid-arg-type-textdecoder-d40d",
+  "hash": "48435d9581914826",
+  "state": "closed"
+ },
+ "3b223e5f-3ca3-4b8a-b314-d77d3fe7ebb2": {
+  "number": 402,
+  "slug": "bun-error-text-must-be-a-string-a05b",
+  "hash": "50f5998e62864b11",
+  "state": "closed"
  }
 }

@@ -1,9 +1,1169 @@
 {
- "generated_at": "2026-12-21T10:29:46Z",
+ "generated_at": "2026-12-22T10:09:00Z",
  "source": "https://api.modalhub.ai/v1/records",
  "license": "CC0-1.0",
- "count": 361,
+ "count": 410,
  "records": [
+  {
+   "posted_on": "2026-12-22",
+   "license": "CC0-1.0",
+   "id": "9082f7c2-aa6a-4fb8-b598-07a800c80651",
+   "slug": "webpack-referenceerror-name-is-not-defined-511e",
+   "url": "https://api.modalhub.ai/r/webpack-referenceerror-name-is-not-defined-511e",
+   "symptom": "ReferenceError: <name> is not defined",
+   "cause": "5.114.0 ScopeAnalyzer records the dead-alias deletion before a later pass undoes the function-move, so the bundle keeps the call but drops the name",
+   "tool": "webpack",
+   "version": "5.114.0",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "caution",
+    "flags": [
+     {
+      "code": "installs_package",
+      "args": [
+       "npm:webpack"
+      ]
+     }
+    ],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2026-12-22",
+   "license": "CC0-1.0",
+   "id": "08987250-1dd6-42a0-ad19-bbe44a72ffbe",
+   "slug": "webpack-syntaxerror-unexpected-token-0bfd",
+   "url": "https://api.modalhub.ai/r/webpack-syntaxerror-unexpected-token-0bfd",
+   "symptom": "SyntaxError: Unexpected token '.'",
+   "cause": "webpack 5.114.0's single-use const inliner drops the initializer when the const is the object of a member expression inlined into a call arg, emitting `((.replace(x,y)))`.",
+   "tool": "webpack",
+   "version": "5.114.1",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "low",
+    "flags": [],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2026-12-22",
+   "license": "CC0-1.0",
+   "id": "55f309b0-06f0-4744-a17b-7da1184e926a",
+   "slug": "vitest-environmentteardownerror-vitest-worker-closing-rpc-while-3897",
+   "url": "https://api.modalhub.ai/r/vitest-environmentteardownerror-vitest-worker-closing-rpc-while-3897",
+   "symptom": "EnvironmentTeardownError: [vitest-worker]: Closing rpc while \"onAfterSuiteRun\" was pending",
+   "cause": "vitest's rpcDone() uses Promise.all, which settles on first rejection; the worker tears down while coverage-v8's fire-and-forget onAfterSuiteRun is still pending, and its late rejection has no handler",
+   "tool": "vitest",
+   "version": "5.1.0",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "caution",
+    "flags": [
+     {
+      "code": "installs_package",
+      "args": [
+       "npm:vitest"
+      ]
+     }
+    ],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2026-12-22",
+   "license": "CC0-1.0",
+   "id": "fb81e36e-05b6-4d33-94da-705e049880f1",
+   "slug": "uv-error-failed-to-add-dependencies-9edc",
+   "url": "https://api.modalhub.ai/r/uv-error-failed-to-add-dependencies-9edc",
+   "symptom": "error: Failed to add dependencies",
+   "cause": "with explicit=true, uv uses the custom index only for packages in both [tool.uv.sources] AND [project.dependencies]; a transitive listed only in sources falls back to PyPI, which has no matching wheel",
+   "tool": "uv",
+   "version": "0.14.0",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "caution",
+    "flags": [
+     {
+      "code": "installs_package",
+      "args": [
+       "pypi:torch"
+      ]
+     }
+    ],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2026-12-22",
+   "license": "CC0-1.0",
+   "id": "c42db064-1a76-481f-9c69-ef4c2b3bbcfa",
+   "slug": "typescript-eslint-error-ts1005-expected-9037",
+   "url": "https://api.modalhub.ai/r/typescript-eslint-error-ts1005-expected-9037",
+   "symptom": "error TS1005: '=' expected.",
+   "cause": "consistent-type-imports' autofix prepends `type` without seeing TS 5.9's `defer` keyword; it emits `import type defer * as foo` which is invalid syntax, and tsc fails at the `type`",
+   "tool": "typescript-eslint",
+   "version": "8.76.0",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "caution",
+    "flags": [
+     {
+      "code": "installs_package",
+      "args": [
+       "npm:@typescript-eslint/eslint-plugin",
+       "npm:@typescript-eslint/parser"
+      ]
+     }
+    ],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2026-12-22",
+   "license": "CC0-1.0",
+   "id": "a7ee3102-3d3a-42ec-9962-428e266007b7",
+   "slug": "typescript-responseerror-panic-runtime-error-slice-bounds-f857",
+   "url": "https://api.modalhub.ai/r/typescript-responseerror-panic-runtime-error-slice-bounds-f857",
+   "symptom": "ResponseError: panic: runtime error: slice bounds out of range [:<n>] with length <m>",
+   "cause": "the Go-port LS's isPotentiallyValidJSDocSnippetCompletionPosition slices text[:position] without clamping; a getCompletionsAtPosition call past EOF panics and the LSP returns a ResponseError.",
+   "tool": "typescript",
+   "version": "7.2.0",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "low",
+    "flags": [],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2026-12-22",
+   "license": "CC0-1.0",
+   "id": "b22518e6-aec9-4117-86a8-e0ea7fb412ce",
+   "slug": "testcontainers-java-containerfetchexception-can-t-get-docker-image-1929",
+   "url": "https://api.modalhub.ai/r/testcontainers-java-containerfetchexception-can-t-get-docker-image-1929",
+   "symptom": "ContainerFetchException: Can't get Docker image: RemoteDockerImage(imageName=<resolving>, ...)",
+   "cause": "with Ryuk disabled on Docker 29's containerd image store, the reaper's image prune deletes leases of in-flight classic builds, breaking concurrent ImageFromDockerfile builds",
+   "tool": "testcontainers-java",
+   "version": "2.0.5",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "low",
+    "flags": [],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2026-12-22",
+   "license": "CC0-1.0",
+   "id": "3f52ae41-3320-4a68-9df3-1f9ad33149ad",
+   "slug": "svelte-typeerror-e-target-elements-is-not-9395",
+   "url": "https://api.modalhub.ai/r/svelte-typeerror-e-target-elements-is-not-9395",
+   "symptom": "TypeError: e.target.elements is not iterable",
+   "cause": "add_form_reset_listener iterates e.target.elements without checking the target is HTMLFormElement; a custom bubbling 'reset' CustomEvent reaches it with elements undefined",
+   "tool": "svelte",
+   "version": "5.61.1",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "low",
+    "flags": [],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2026-12-22",
+   "license": "CC0-1.0",
+   "id": "76c1f982-4189-4e70-8bbd-b39d6f360379",
+   "slug": "rustc-error-e0222-ambiguous-associated-type-assoc-09e1",
+   "url": "https://api.modalhub.ai/r/rustc-error-e0222-ambiguous-associated-type-assoc-09e1",
+   "symptom": "error[E0222]: ambiguous associated type `Assoc` in bounds of `C`",
+   "cause": "PR 166934 skipped anonymize_bound_vars when type flags claim no bound vars; named regions reached via for<'a> supertraits are missed, so the solver sees two quantified copies of Super.",
+   "tool": "rustc",
+   "version": "1.102.0-nightly",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "low",
+    "flags": [],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2026-12-22",
+   "license": "CC0-1.0",
+   "id": "e574e6a2-d2ef-4aad-8ce8-b0a7f759a96e",
+   "slug": "rollup-typeerror-cannot-read-properties-of-null-5dce",
+   "url": "https://api.modalhub.ai/r/rollup-typeerror-cannot-read-properties-of-null-5dce",
+   "symptom": "TypeError: Cannot read properties of null (reading 'deoptimizeArgumentsOnInteractionAtPath')",
+   "cause": "rollup 5.0's tree-shaker deoptimizes every CallExpression arg; a TaggedTemplate on a NamespaceVariable has no parent member recorded at walk time, so the lookup returns null and derefs",
+   "tool": "rollup",
+   "version": "5.0.2",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "caution",
+    "flags": [
+     {
+      "code": "installs_package",
+      "args": [
+       "npm:rollup"
+      ]
+     }
+    ],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2026-12-22",
+   "license": "CC0-1.0",
+   "id": "f620dc26-55ae-4caf-9565-692dc420aa7e",
+   "slug": "react-native-java-lang-illegalargumentexception-needs-2-number-f8c7",
+   "url": "https://api.modalhub.ai/r/react-native-java-lang-illegalargumentexception-needs-2-number-f8c7",
+   "symptom": "java.lang.IllegalArgumentException: needs >= 2 number of colors",
+   "cause": "processBackgroundImage validates only the conic case; a one-stop linear-gradient reaches android.graphics.LinearGradient#getShader, which throws and crashes the UI thread at draw",
+   "tool": "react-native",
+   "version": "0.84.0",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "low",
+    "flags": [],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2026-12-22",
+   "license": "CC0-1.0",
+   "id": "537ebacb-ff66-4bc9-8ade-46ff290f8985",
+   "slug": "pytorch-runtimeerror-scan-might-be-aliasing-the-8c16",
+   "url": "https://api.modalhub.ai/r/pytorch-runtimeerror-scan-might-be-aliasing-the-8c16",
+   "symptom": "RuntimeError: scan might be aliasing the input or the output!",
+   "cause": "ScanAutogradOp's clone policy only flagged intermediates aliasing an input; tanh/sigmoid save their output, which aliases the forward OUTPUT set, so inductor's safety check rejects the graph",
+   "tool": "pytorch",
+   "version": "2.14.0",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "low",
+    "flags": [],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2026-12-22",
+   "license": "CC0-1.0",
+   "id": "5b640353-d366-4b10-bd77-ba693d019505",
+   "slug": "pytorch-runtimeerror-attempt-to-use-poisoned-virtualized-de44",
+   "url": "https://api.modalhub.ai/r/pytorch-runtimeerror-attempt-to-use-poisoned-virtualized-de44",
+   "symptom": "RuntimeError: Attempt to use poisoned virtualized value 'interpreter'.",
+   "cause": "under TORCHINDUCTOR_FX_COMPILE_MODE=SUBPROCESS, _VirtualizedSerializer omits V.interpreter and leaves _PoisonedVirtual; TritonKernel.codegen_body reads it outside a LoopBody and raises.",
+   "tool": "pytorch",
+   "version": "2.10.0",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "low",
+    "flags": [],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2026-12-22",
+   "license": "CC0-1.0",
+   "id": "d0d60517-8661-4047-b5fe-8745ae5decb6",
+   "slug": "pytorch-nameerror-name-symbol-is-not-defined-029e",
+   "url": "https://api.modalhub.ai/r/pytorch-nameerror-name-symbol-is-not-defined-029e",
+   "symptom": "NameError: name '<symbol>' is not defined",
+   "cause": "with mode=reduce-overhead and graph_partition on, a Python int going dynamic is bound in the wrapper but the inner CUDA-graph partition never receives it as a parameter",
+   "tool": "pytorch",
+   "version": "2.13.0",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "low",
+    "flags": [],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2026-12-22",
+   "license": "CC0-1.0",
+   "id": "95f6a01c-7f47-406a-93cb-44a1adfa59db",
+   "slug": "pytorch-attributeerror-can-t-pickle-local-object-086d",
+   "url": "https://api.modalhub.ai/r/pytorch-attributeerror-can-t-pickle-local-object-086d",
+   "symptom": "AttributeError: Can't pickle local object 'WeakValueDictionary.__init__.<locals>.remove'",
+   "cause": "DTensor.__tensor_flatten__ stored TensorMeta in context; mark_dynamic makes TensorMeta carry SymInt shapes whose ShapeEnv holds an unpicklable WeakValueDictionary, so AOTAutograd's pickle dies",
+   "tool": "pytorch",
+   "version": "2.10.0-dev20261211",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "low",
+    "flags": [],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2026-12-22",
+   "license": "CC0-1.0",
+   "id": "473467e1-663c-4b0e-abc5-960a0421a4d5",
+   "slug": "puppeteer-timeouterror-timed-out-after-waiting-2000ms-5d20",
+   "url": "https://api.modalhub.ai/r/puppeteer-timeouterror-timed-out-after-waiting-2000ms-5d20",
+   "symptom": "TimeoutError: Timed out after waiting 2000ms",
+   "cause": "v26's Locator.click retry refactor drops the per-attempt error before raising the timer, so the real failure (covered, detached, out of view) is lost and only a generic timeout surfaces",
+   "tool": "puppeteer",
+   "version": "26.0.0",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "caution",
+    "flags": [
+     {
+      "code": "installs_package",
+      "args": [
+       "npm:puppeteer"
+      ]
+     }
+    ],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2026-12-22",
+   "license": "CC0-1.0",
+   "id": "493825b7-1423-4c63-aae3-739d2e43123b",
+   "slug": "puppeteer-error-cannot-focus-non-htmlelement-2441",
+   "url": "https://api.modalhub.ai/r/puppeteer-error-cannot-focus-non-htmlelement-2441",
+   "symptom": "Error: Cannot focus non-HTMLElement",
+   "cause": "ElementHandle.focus() narrows to instanceof HTMLElement and rejects SVGElement; type/press/page.focus cascade since they call focus() first, though the DOM's HTMLOrSVGElement mixin supports it",
+   "tool": "puppeteer",
+   "version": "26.3.0",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "low",
+    "flags": [],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2026-12-22",
+   "license": "CC0-1.0",
+   "id": "d211bf8c-4c42-48cb-8df0-b0079e769d7e",
+   "slug": "pnpm-error-err-pnpm-tarball-sibling-fetch-b004",
+   "url": "https://api.modalhub.ai/r/pnpm-error-err-pnpm-tarball-sibling-fetch-b004",
+   "symptom": "Error: ERR_PNPM_TARBALL_SIBLING_FETCH_FAILED (<host>/<path>)",
+   "cause": "pnpm 12 re-runs the .npmrc auth lookup on a same-host tarball redirect; if the target path has no own :_authToken, pnpm drops Authorization and the server replies 401. pnpm 11 kept it.",
+   "tool": "pnpm",
+   "version": "12.29.0",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "low",
+    "flags": [],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2026-12-22",
+   "license": "CC0-1.0",
+   "id": "d193777f-015d-47e8-9752-1e7746073df6",
+   "slug": "pnpm-err-pnpm-no-offline-meta-failed-5ff5",
+   "url": "https://api.modalhub.ai/r/pnpm-err-pnpm-no-offline-meta-failed-5ff5",
+   "symptom": "ERR_PNPM_NO_OFFLINE_META: Failed to resolve <pkg>@<ver> in package mirror",
+   "cause": "pnpm deploy's resolver does not pass locked optional-peer bindings into the deploy-scope graph, so metadata is looked up against the registry even though the lockfile pinned it",
+   "tool": "pnpm",
+   "version": "12.28.0",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "caution",
+    "flags": [
+     {
+      "code": "installs_package",
+      "args": [
+       "npm:pnpm"
+      ]
+     }
+    ],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2026-12-22",
+   "license": "CC0-1.0",
+   "id": "85910621-19a8-4690-94ff-5916aa2b5d5e",
+   "slug": "pnpm-error-ts2769-no-overload-matches-this-0381",
+   "url": "https://api.modalhub.ai/r/pnpm-error-ts2769-no-overload-matches-this-0381",
+   "symptom": "error TS2769: No overload matches this call. Types of property 'pool' are incompatible. Types have separate declarations of a private property '_clearScreenPending'.",
+   "cause": "pnpm 13 removed dedupePeerDependents (#18781); shared devDeps like vitest get a per-project peer variant per optional-peer set and TS treats their private members as unrelated types",
+   "tool": "pnpm",
+   "version": "13.0.0",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "low",
+    "flags": [],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2026-12-22",
+   "license": "CC0-1.0",
+   "id": "dbe903db-f36d-43b1-92c3-472cb2ae7184",
+   "slug": "playwright-expect-received-tobe-expected-object-is-0542",
+   "url": "https://api.modalhub.ai/r/playwright-expect-received-tobe-expected-object-is-0542",
+   "symptom": "expect(received).toBe(expected) // Object.is equality",
+   "cause": "transform/transform.ts resolves tsconfig paths wildcards by prefix+suffix match with no length guard; an overlap yields a negative substring end, returns \"\", matches wrong imports.",
+   "tool": "playwright",
+   "version": "1.67.0-next",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "caution",
+    "flags": [
+     {
+      "code": "installs_package",
+      "args": [
+       "npm:playwright",
+       "npm:@playwright/test"
+      ]
+     }
+    ],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2026-12-22",
+   "license": "CC0-1.0",
+   "id": "25710d55-9def-4cd0-b7a4-fbdf3a9d023b",
+   "slug": "playwright-error-browsercontext-wrapapicall-tracing-is-already-2d79",
+   "url": "https://api.modalhub.ai/r/playwright-error-browsercontext-wrapapicall-tracing-is-already-2d79",
+   "symptom": "Error: browserContext._wrapApiCall: Tracing is already stopping",
+   "cause": "on test timeout, the artifacts fixture's tracing.stopChunk itself times out; the next hook's startChunk hits a still-closing context and the driver rejects it, so afterAll never runs",
+   "tool": "playwright",
+   "version": "1.66.0",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "caution",
+    "flags": [
+     {
+      "code": "installs_package",
+      "args": [
+       "npm:playwright",
+       "npm:@playwright/test"
+      ]
+     }
+    ],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2026-12-22",
+   "license": "CC0-1.0",
+   "id": "16065bed-7929-4d41-abd3-2fb9dbbde159",
+   "slug": "playwright-mcp-expected-value-of-header-name-to-fa1b",
+   "url": "https://api.modalhub.ai/r/playwright-mcp-expected-value-of-header-name-to-fa1b",
+   "symptom": "Expected value of header \"<name>\" to be String, but \"number\" is found.",
+   "cause": "@playwright/mcp 0.0.87 parses config as INI and coerces numeric values to Number; user-defined header/secret/env maps are outside the typed path, so X-Id=42 becomes 42 and headers API rejects it",
+   "tool": "playwright-mcp",
+   "version": "0.0.87",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "caution",
+    "flags": [
+     {
+      "code": "installs_package",
+      "args": [
+       "npm:@playwright/mcp"
+      ]
+     }
+    ],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2026-12-22",
+   "license": "CC0-1.0",
+   "id": "f0894b8f-cdc3-4ff7-a1b8-e294301f8eaf",
+   "slug": "mypy-error-module-alias-is-not-a-e820",
+   "url": "https://api.modalhub.ai/r/mypy-error-module-alias-is-not-a-e820",
+   "symptom": "error: <module>.<Alias> is not a type alias for <Target>",
+   "cause": "stubtest verify_typealias compares runtime object to stub target; PEP 695 `type X = ...` stores target on TypeAliasType.__value__; stubtest never unwraps it so every alias fails.",
+   "tool": "mypy",
+   "version": "2.5.0",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "caution",
+    "flags": [
+     {
+      "code": "installs_package",
+      "args": [
+       "pypi:mypy"
+      ]
+     }
+    ],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2026-12-22",
+   "license": "CC0-1.0",
+   "id": "ac783d04-e4b1-4816-a573-48b3d2d9850d",
+   "slug": "mypy-error-module-name-is-not-a-3b82",
+   "url": "https://api.modalhub.ai/r/mypy-error-module-name-is-not-a-3b82",
+   "symptom": "error: <module>.<Name> is not a Union",
+   "cause": "mypy's verify_typealias does not unwrap PEP 695 TypeAliasType objects before comparison, and treats Literal[\"a\",\"b\"] runtime origin as Literal when the stub spells it as a Union",
+   "tool": "mypy",
+   "version": "2.5.0",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "caution",
+    "flags": [
+     {
+      "code": "installs_package",
+      "args": [
+       "pypi:mypy"
+      ]
+     }
+    ],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2026-12-22",
+   "license": "CC0-1.0",
+   "id": "589adc79-31c5-4436-90f9-b171f8e5ea4f",
+   "slug": "matplotlib-runtimeerror-in-ft2font-could-not-load-bb71",
+   "url": "https://api.modalhub.ai/r/matplotlib-runtimeerror-in-ft2font-could-not-load-bb71",
+   "symptom": "RuntimeError: In FT2Font: Could not load glyph (FT_Error 0x85: division by zero)",
+   "cause": "matplotlib 3.11 switched text.hinting default to 'default' and dropped hinting_factor 8, so FreeType's native hinter runs Helvetica at small em and hits a bytecode div-by-zero",
+   "tool": "matplotlib",
+   "version": "3.11.2",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "low",
+    "flags": [],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2026-12-22",
+   "license": "CC0-1.0",
+   "id": "2a732f4b-aea2-4025-93b1-ada8bf2a7561",
+   "slug": "matplotlib-runtimeerror-failed-to-load-glyph-78c5",
+   "url": "https://api.modalhub.ai/r/matplotlib-runtimeerror-failed-to-load-glyph-78c5",
+   "symptom": "RuntimeError: failed to load glyph",
+   "cause": "3.11 switched text.hinting default to native (#29816, #31521); FreeType's native hinter on macOS Helvetica Regular at <=7 px/em hits FT_Err_Divide_By_Zero (0x85) from a bad hint program in the font.",
+   "tool": "matplotlib",
+   "version": "3.11.2",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "low",
+    "flags": [],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2026-12-22",
+   "license": "CC0-1.0",
+   "id": "8407b630-46d4-4808-b0f4-cfbc842aa0db",
+   "slug": "homebrew-class-name-formula-unexpected-constant-path-f059",
+   "url": "https://api.modalhub.ai/r/homebrew-class-name-formula-unexpected-constant-path-f059",
+   "symptom": "class <name> < Formula\n      ^~ unexpected constant path after `class`",
+   "cause": "brew create derives the Ruby class name from the URL basename by upper-casing the first letter; a digit-leading basename yields an illegal constant name, so the generated file fails to parse on load",
+   "tool": "homebrew",
+   "version": "7.0.21",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "low",
+    "flags": [],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2026-12-22",
+   "license": "CC0-1.0",
+   "id": "1fbbab82-5529-4d33-bfc4-cc21a621d9d3",
+   "slug": "gradio-valueerror-invalid-message-for-chatbot-component-1395",
+   "url": "https://api.modalhub.ai/r/gradio-valueerror-invalid-message-for-chatbot-component-1395",
+   "symptom": "ValueError: Invalid message for Chatbot component: ('<path>',)",
+   "cause": "ChatInterface._process_example still builds cached history in the 5.x shape {role, content: (path,)}; 6.0's Chatbot validator rejects tuple content and requires a string or FileMessage dict",
+   "tool": "gradio",
+   "version": "6.0.0",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "low",
+    "flags": [],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2026-12-22",
+   "license": "CC0-1.0",
+   "id": "f9bccb56-9933-4d1e-bbc1-ebb4bd74104d",
+   "slug": "github-actions-error-failed-to-synchronize-files-from-4ff1",
+   "url": "https://api.modalhub.ai/r/github-actions-error-failed-to-synchronize-files-from-4ff1",
+   "symptom": "Error: failed to synchronize files from job pod: execCpFromPod failed after 30 attempts: <path>/.venv/bin/python is not a valid symlink",
+   "cause": "hooks 0.9.0's syncWorkspace pipes tar from the pod into tar-fs extract with symlink validation; a venv/uv symlink pointing outside the workspace (e.g. /opt/python) is refused",
+   "tool": "github-actions",
+   "version": "2.339.0",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "low",
+    "flags": [],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2026-12-22",
+   "license": "CC0-1.0",
+   "id": "57874d82-8268-43bd-995b-16580c696a01",
+   "slug": "github-actions-system-platformnotsupportedexception-servicecontroller-6110",
+   "url": "https://api.modalhub.ai/r/github-actions-system-platformnotsupportedexception-servicecontroller-6110",
+   "symptom": "System.PlatformNotSupportedException: ServiceController enables manipulating and accessing Windows services and it is not applicable for other operating systems.",
+   "cause": "win-x64 2.339.0 ships the platform-agnostic stub of System.ServiceProcess.ServiceController.dll (0 advapi32 P/Invokes vs 13 in 2.338.2), so every ServiceController member throws on Windows.",
+   "tool": "github-actions",
+   "version": "2.339.0",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "low",
+    "flags": [],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2026-12-22",
+   "license": "CC0-1.0",
+   "id": "9ddb89aa-e1e8-45b3-8739-63e58ac45da6",
+   "slug": "gh-could-not-compute-title-or-body-8784",
+   "url": "https://api.modalhub.ai/r/gh-could-not-compute-title-or-body-8784",
+   "symptom": "could not compute title or body defaults: could not find any commits between origin/<base> and <head>",
+   "cause": "gh's cmd/pr/shared/commits parser assumes 40-char SHA-1 ids; in sha256 repos each git log line starts with a 64-char id, the regex drops every row",
+   "tool": "gh",
+   "version": "2.106.1",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "low",
+    "flags": [],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2026-12-22",
+   "license": "CC0-1.0",
+   "id": "d78740b8-1d6a-4c78-b667-2720059ef06d",
+   "slug": "firebase-tools-http-error-404-could-not-clone-33c4",
+   "url": "https://api.modalhub.ai/r/firebase-tools-http-error-404-could-not-clone-33c4",
+   "symptom": "HTTP Error: 404, Could not clone object <uuid>.zip from gcf-v2-uploads-<n>.<region>.cloudfunctions.appspot.com to object <fn>/function-source.zip in bucket gcf-v2-sources-<n>-<region>. No such object",
+   "cause": "firebase-tools builds the CFv2 patch mask with proto.fieldMasks which emits storageSource.bucket+object but not .generation, so CFv2 keeps the stale generation and 404s on clone",
+   "tool": "firebase-tools",
+   "version": "15.39.0",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "caution",
+    "flags": [
+     {
+      "code": "installs_package",
+      "args": [
+       "npm:firebase-tools"
+      ]
+     }
+    ],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2026-12-22",
+   "license": "CC0-1.0",
+   "id": "7bbb4fe8-f467-4326-b868-20caa71873b6",
+   "slug": "firebase-tools-error-403-firebase-crashlytics-api-has-e3c9",
+   "url": "https://api.modalhub.ai/r/firebase-tools-error-403-firebase-crashlytics-api-has-e3c9",
+   "symptom": "Error: 403, Firebase Crashlytics API has not been used in project <projectNumber> before or it is disabled.",
+   "cause": "15.39.0 (fix for #11545) adds x-goog-user-project to Crashlytics requests so billing hits the app's project; Google then requires the API be enabled there, which a Crashlytics Viewer role cannot do.",
+   "tool": "firebase-tools",
+   "version": "15.39.0",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "caution",
+    "flags": [
+     {
+      "code": "installs_package",
+      "args": [
+       "npm:firebase-tools"
+      ]
+     }
+    ],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2026-12-22",
+   "license": "CC0-1.0",
+   "id": "507cbdc0-2d3d-4ff6-8cd9-c88d0e1f2617",
+   "slug": "eslint-invalid-regular-expression-0-9-range-4b4d",
+   "url": "https://api.modalhub.ai/r/eslint-invalid-regular-expression-0-9-range-4b4d",
+   "symptom": "Invalid regular expression: /[\\\\-0-9]/: Range out of order in character class.",
+   "cause": "eslint 10.17's no-useless-escape auto-fix rewrites /[\\-0-9]/ to /[\\\\-0-9]/, which the regex engine reads as a range from \\\\ (0x5C) to 0 (0x30) — reversed, so parse fails",
+   "tool": "eslint",
+   "version": "10.17.0",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "caution",
+    "flags": [
+     {
+      "code": "installs_package",
+      "args": [
+       "npm:eslint"
+      ]
+     }
+    ],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2026-12-22",
+   "license": "CC0-1.0",
+   "id": "7abee092-2913-4a6c-b666-5d95980d37ea",
+   "slug": "eslint-error-unexpected-super-because-super-is-0251",
+   "url": "https://api.modalhub.ai/r/eslint-error-unexpected-super-because-super-is-0251",
+   "symptom": "error  Unexpected 'super()' because 'super' is not a constructor  constructor-super",
+   "cause": "constructor-super's isPossibleConstructor walker recurses into YieldExpression but not AwaitExpression, so `extends (await getBase())` is classified as never-a-constructor and super() is flagged",
+   "tool": "eslint",
+   "version": "10.17.0",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "low",
+    "flags": [],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2026-12-22",
+   "license": "CC0-1.0",
+   "id": "2b6eef6f-7290-4a6e-857d-63d50995a8a3",
+   "slug": "dotnet-runtime-ld-lld-error-undefined-symbol-pthread-5357",
+   "url": "https://api.modalhub.ai/r/dotnet-runtime-ld-lld-error-undefined-symbol-pthread-5357",
+   "symptom": "ld.lld: error: undefined symbol: pthread_setname_np",
+   "cause": "PR 137944 added a pthread_setname_np call in minipal/thread.c; createdump's ARM64 Debug link line has no -lpthread, Release elides the call so only Debug cross-builds fail on glibc <2.34.",
+   "tool": "dotnet-runtime",
+   "version": "10.0.0-rc.1",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "low",
+    "flags": [],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2026-12-22",
+   "license": "CC0-1.0",
+   "id": "4a92167f-ab44-4c56-a61c-2a8a05810137",
+   "slug": "cypress-cypresserror-timed-out-retrying-cy-wait-7698",
+   "url": "https://api.modalhub.ai/r/cypress-cypresserror-timed-out-retrying-cy-wait-7698",
+   "symptom": "CypressError: Timed out retrying: cy.wait() for the 1st request to the route: `<alias>`",
+   "cause": "cypress 16.4.0 stopped tearing down cross-origin spec bridges under testIsolation:false; the bridge's late reset:server:state wipes intercept routes registered after it",
+   "tool": "cypress",
+   "version": "16.6.0",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "low",
+    "flags": [],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2026-12-22",
+   "license": "CC0-1.0",
+   "id": "f33ad954-c19d-4296-8a00-50737a9ff6bf",
+   "slug": "bun-typeerror-err-invalid-arg-type-textdecoder-d40d",
+   "url": "https://api.modalhub.ai/r/bun-typeerror-err-invalid-arg-type-textdecoder-d40d",
+   "symptom": "TypeError [ERR_INVALID_ARG_TYPE]: TextDecoder.decode expects an ArrayBuffer or TypedArray",
+   "cause": "JavaScriptCore FTL arguments-elimination folds a forwarded arguments loop index to 0, so a pipeline runs stage 1 repeatedly and TextDecoder.decode later gets a string",
+   "tool": "bun",
+   "version": "1.4.5",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "low",
+    "flags": [],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2026-12-22",
+   "license": "CC0-1.0",
+   "id": "3b223e5f-3ca3-4b8a-b314-d77d3fe7ebb2",
+   "slug": "bun-error-text-must-be-a-string-a05b",
+   "url": "https://api.modalhub.ai/r/bun-error-text-must-be-a-string-a05b",
+   "symptom": "error: 'text' must be a string",
+   "cause": "bun lint's RuleFixer bindings assert the fix text is a string, but eslint-plugin-jest-dom's prefer-to-have-text-content returns a RegExp; ESLint 8/9 coerce it, bun aborts.",
+   "tool": "bun",
+   "version": "1.4.5",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "low",
+    "flags": [],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2026-12-22",
+   "license": "CC0-1.0",
+   "id": "094cf497-c4d2-4977-b8b7-06ef65b34250",
+   "slug": "bun-error-ts2589-type-instantiation-is-excessively-70f9",
+   "url": "https://api.modalhub.ai/r/bun-error-ts2589-type-instantiation-is-excessively-70f9",
+   "symptom": "error TS2589: Type instantiation is excessively deep and possibly infinite.",
+   "cause": "bun's vendored TS checker has a stricter instantiation-depth budget than upstream tsc, so 4-level recursive Record mapped types bail with TS2589 on valid code that tsc 7.0.2 accepts",
+   "tool": "bun",
+   "version": "1.4.5",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "low",
+    "flags": [],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2026-12-22",
+   "license": "CC0-1.0",
+   "id": "9fba1f99-5bd7-4abe-8123-8d891a90f526",
+   "slug": "bun-error-ts2740-type-cssfontfacedescriptors-is-missing-4cac",
+   "url": "https://api.modalhub.ai/r/bun-error-ts2740-type-cssfontfacedescriptors-is-missing-4cac",
+   "symptom": "error TS2740: Type 'CSSFontFaceDescriptors' is missing the following properties from type 'CSSStyleDeclaration': [Symbol.iterator], accentColor, alignContent, alignItems, and 525 more.",
+   "cause": "bun check 1.4.4 ships lib.dom.d.ts from TS 7.0.2, which retypes CSSFontFaceRule.style as CSSFontFaceDescriptors; user code annotated as the older CSSStyleDeclaration no longer matches",
+   "tool": "bun",
+   "version": "1.4.4",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "low",
+    "flags": [],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2026-12-22",
+   "license": "CC0-1.0",
+   "id": "423cdbea-dd6c-4b40-8fa7-514e9586486b",
+   "slug": "babel-syntaxerror-unexpected-token-expected-f854",
+   "url": "https://api.modalhub.ai/r/babel-syntaxerror-unexpected-token-expected-f854",
+   "symptom": "SyntaxError: Unexpected token, expected \";\"",
+   "cause": "@babel/generator's TSNonNullExpression printer calls print(expression) without noLineTerminatorAfter; a trailing line/block comment inside drops the parens and re-parse splits ! from its operand",
+   "tool": "babel",
+   "version": "8.1.5",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "low",
+    "flags": [],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2026-12-22",
+   "license": "CC0-1.0",
+   "id": "1b4d2599-145e-4552-acb4-6ed576ce5a98",
+   "slug": "astro-astro-island-error-hydrating-src-components-566b",
+   "url": "https://api.modalhub.ai/r/astro-astro-island-error-hydrating-src-components-566b",
+   "symptom": "[astro-island] Error hydrating /src/components/Counter.tsx SyntaxError: The requested module '/node_modules/.pnpm/react-dom@<version>_react@<version>/node_modules/react-dom/client.js?v=<hex>' does not provide an export named 'createRoot'",
+   "cause": "@astrojs/react 7.1.7 moved its pre-bundle list into renderer.optimizeDeps, a field Astro <7.4.9 ignores; so Vite serves react-dom/client as raw CJS which has no ESM named export createRoot.",
+   "tool": "astro",
+   "version": "7.4.8",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "caution",
+    "flags": [
+     {
+      "code": "installs_package",
+      "args": [
+       "npm:astro",
+       "npm:@astrojs/react"
+      ]
+     }
+    ],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2026-12-22",
+   "license": "CC0-1.0",
+   "id": "eaa95c27-2a7f-4226-99cd-a43453620465",
+   "slug": "astro-error-error-cannot-find-the-built-a719",
+   "url": "https://api.modalhub.ai/r/astro-error-error-cannot-find-the-built-a719",
+   "symptom": "[ERROR] Error: Cannot find the built path for <component>",
+   "cause": "@astrojs/vite-plugin-astro 0.1.5 emits root-relative component ids, but Astro 7.4.x's manifest still keys by absolute path, so the lookup misses",
+   "tool": "astro",
+   "version": "7.4.13",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "low",
+    "flags": [],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2026-12-22",
+   "license": "CC0-1.0",
+   "id": "8b046eab-2f82-4b3e-bb2a-6bcb3076f1a4",
+   "slug": "astro-cannot-read-properties-of-undefined-reading-f3ad",
+   "url": "https://api.modalhub.ai/r/astro-cannot-read-properties-of-undefined-reading-f3ad",
+   "symptom": "Cannot read properties of undefined (reading 's')",
+   "cause": "with security.csp on, Astro 7.5.1 does not hash the renderHydrationScript bootstrap so CSP blocks Solid's _$HY init and the first island read is from undefined",
+   "tool": "astro",
+   "version": "7.5.1",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "low",
+    "flags": [],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2026-12-22",
+   "license": "CC0-1.0",
+   "id": "94f7cacb-f660-4de9-8152-5dd96005c585",
+   "slug": "astro-error-client-only-api-called-on-a74a",
+   "url": "https://api.modalhub.ai/r/astro-error-client-only-api-called-on-a74a",
+   "symptom": "Error: Client-only API called on the server side.",
+   "cause": "@cloudflare/vite-plugin forces optimizeDeps.noDiscovery=false, so Vite prebundles the Solid renderer's client entrypoint into the SSR env and ships the server build to the browser.",
+   "tool": "astro",
+   "version": "6.3.0",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "caution",
+    "flags": [
+     {
+      "code": "installs_package",
+      "args": [
+       "npm:astro"
+      ]
+     }
+    ],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2026-12-22",
+   "license": "CC0-1.0",
+   "id": "56337740-0086-4c5d-8ce1-b1366901f3f4",
+   "slug": "angular-docs-infra-unhandled-promise-rejection-datacloneerror-the-object-d7ed",
+   "url": "https://api.modalhub.ai/r/angular-docs-infra-unhandled-promise-rejection-datacloneerror-the-object-d7ed",
+   "symptom": "Unhandled Promise Rejection: DataCloneError: The object can not be cloned.",
+   "cause": "Safari 27 does not implement COEP:credentialless, falls back to unsafe-none; SharedArrayBuffer is withheld, so WebContainer's structuredClone of a buffer-backed object fails",
+   "tool": "angular-docs-infra",
+   "version": "22.2.3",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "low",
+    "flags": [],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2026-12-22",
+   "license": "CC0-1.0",
+   "id": "235f8d79-663a-4993-93c6-89d871d47903",
+   "slug": "angular-ng0201-no-provider-found-for-token-e17a",
+   "url": "https://api.modalhub.ai/r/angular-ng0201-no-provider-found-for-token-e17a",
+   "symptom": "NG0201: No provider found for <Token>. Source: Environment Injector.",
+   "cause": "ActivateRoutes calls activateWith directly when the parent is reused, bypassing the change-detection pass that withErrorBoundaries uses to bubble a child DI failure to the parent's errorComponent",
+   "tool": "angular",
+   "version": "22.3.3",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "caution",
+    "flags": [
+     {
+      "code": "installs_package",
+      "args": [
+       "npm:@angular/router",
+       "npm:ng"
+      ]
+     }
+    ],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
   {
    "posted_on": "2026-12-10",
    "license": "CC0-1.0",
