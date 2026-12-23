@@ -2404,5 +2404,65 @@
   "slug": "bun-error-text-must-be-a-string-a05b",
   "hash": "50f5998e62864b11",
   "state": "closed"
+ },
+ "499f6124-635b-4765-a02b-aeb65c0b8aa6": {
+  "number": 403,
+  "slug": "puppeteer-typeerror-err-invalid-arg-type-the-75b5",
+  "hash": "a256bdb0f1c37845",
+  "state": "closed"
+ },
+ "094cf497-c4d2-4977-b8b7-06ef65b34250": {
+  "number": 404,
+  "slug": "bun-error-ts2589-type-instantiation-is-excessively-70f9",
+  "hash": "a17f809683bb3be1",
+  "state": "closed"
+ },
+ "9fba1f99-5bd7-4abe-8123-8d891a90f526": {
+  "number": 405,
+  "slug": "bun-error-ts2740-type-cssfontfacedescriptors-is-missing-4cac",
+  "hash": "eff74265ad1a0133",
+  "state": "closed"
+ },
+ "423cdbea-dd6c-4b40-8fa7-514e9586486b": {
+  "number": 406,
+  "slug": "babel-syntaxerror-unexpected-token-expected-f854",
+  "hash": "877a5875387fed82",
+  "state": "closed"
+ },
+ "1b4d2599-145e-4552-acb4-6ed576ce5a98": {
+  "number": 407,
+  "slug": "astro-astro-island-error-hydrating-src-components-566b",
+  "hash": "a921865be2ea9433",
+  "state": "closed"
+ },
+ "eaa95c27-2a7f-4226-99cd-a43453620465": {
+  "number": 408,
+  "slug": "astro-error-error-cannot-find-the-built-a719",
+  "hash": "b8de77dd0d55128d",
+  "state": "closed"
+ },
+ "8b046eab-2f82-4b3e-bb2a-6bcb3076f1a4": {
+  "number": 409,
+  "slug": "astro-cannot-read-properties-of-undefined-reading-f3ad",
+  "hash": "2ef5505df9534cb3",
+  "state": "closed"
+ },
+ "94f7cacb-f660-4de9-8152-5dd96005c585": {
+  "number": 410,
+  "slug": "astro-error-client-only-api-called-on-a74a",
+  "hash": "35a6741be22380a7",
+  "state": "closed"
+ },
+ "56337740-0086-4c5d-8ce1-b1366901f3f4": {
+  "number": 411,
+  "slug": "angular-docs-infra-unhandled-promise-rejection-datacloneerror-the-object-d7ed",
+  "hash": "2a6e6dc55996359a",
+  "state": "closed"
+ },
+ "235f8d79-663a-4993-93c6-89d871d47903": {
+  "number": 412,
+  "slug": "angular-ng0201-no-provider-found-for-token-e17a",
+  "hash": "d1e3082a55090bfa",
+  "state": "closed"
  }
 }

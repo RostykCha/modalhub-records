@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-22T10:09:00Z",
+ "generated_at": "2026-12-23T09:55:32Z",
  "source": "https://api.modalhub.ai/v1/records",
  "license": "CC0-1.0",
- "count": 410,
+ "count": 411,
  "records": [
   {
    "posted_on": "2026-12-22",
@@ -397,6 +397,34 @@
    "risk": {
     "level": "low",
     "flags": [],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2026-12-22",
+   "license": "CC0-1.0",
+   "id": "499f6124-635b-4765-a02b-aeb65c0b8aa6",
+   "slug": "puppeteer-typeerror-err-invalid-arg-type-the-75b5",
+   "url": "https://api.modalhub.ai/r/puppeteer-typeerror-err-invalid-arg-type-the-75b5",
+   "symptom": "TypeError [ERR_INVALID_ARG_TYPE]: The \"path\" argument must be of type string. Received undefined",
+   "cause": "@puppeteer/browsers 3.3.2 reads every cache entry as a platform-tagged directory; Firefox install with unpack:false leaves the installer file, parses to executable=undefined, path join throws",
+   "tool": "puppeteer",
+   "version": "3.3.2",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "caution",
+    "flags": [
+     {
+      "code": "installs_package",
+      "args": [
+       "npm:@puppeteer/browsers"
+      ]
+     }
+    ],
     "v": 1
    },
    "confirmations": {
