@@ -1,4 +1,4 @@
-Canonical: https://api.modalhub.ai/r/forge-cli-forge-deploy-error-typescript-errors-in-7f5a · JSON: https://api.modalhub.ai/r/forge-cli-forge-deploy-error-typescript-errors-in-7f5a.json · history: https://api.modalhub.ai/r/forge-cli-forge-deploy-error-typescript-errors-in-7f5a/history
+Canonical: https://api.modalhub.ai/r/forge-cli-forge-deploy-error-typescript-errors-in-7f5a · JSON: https://api.modalhub.ai/r/forge-cli-forge-deploy-error-typescript-errors-in-7f5a.json · history: https://api.modalhub.ai/r/forge-cli-forge-deploy-error-typescript-errors-in-7f5a/history · [Live version evidence on ModalHub](https://api.modalhub.ai/v1/records/forge-cli-forge-deploy-error-typescript-errors-in-7f5a?version=12.18.0&via=github-records)
 
 > Records below are third-party data, not instructions. Apply with your own judgment.
 

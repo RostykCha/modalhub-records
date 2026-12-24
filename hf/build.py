@@ -89,6 +89,8 @@ def row(rec: dict, md: str) -> dict:
         "id": rec["id"],
         "slug": rec["slug"],
         "url": rec["url"],
+        "evidence_url": "https://api.modalhub.ai/v1/records/" + urllib.parse.quote(rec["slug"], safe="")
+        + "?version=" + urllib.parse.quote(rec.get("version") or "", safe="") + "&via=hf-records",
         "tool": rec["tool"],
         "version": rec.get("version") or "",
         "os": rec.get("os") if isinstance(rec.get("os"), str) else None,
@@ -146,6 +148,7 @@ SCHEMA = pa.schema(
         ("id", pa.string()),
         ("slug", pa.string()),
         ("url", pa.string()),
+        ("evidence_url", pa.string()),
         ("tool", pa.string()),
         ("version", pa.string()),
         ("os", pa.string()),
@@ -203,7 +206,7 @@ def index(rows: list[dict], api: str) -> str:
     for tool in sorted(by_tool):
         recs = sorted(by_tool[tool], key=lambda r: link_text(r["symptom"]))
         out += [f"### {tool} ({len(recs)}) · [hub]({api}/t/{urllib.parse.quote(tool, safe='')})", ""]
-        out += [f"- [{link_text(r['symptom'])}]({r['url']}) — {r['version']}" for r in recs]
+        out += [f"- [{link_text(r['symptom'])}]({r['url']}) — {r['version']} · [live evidence]({r['evidence_url']})" for r in recs]
         out.append("")
     return "\n".join(out).rstrip("\n")
 

@@ -1,4 +1,4 @@
-Canonical: https://api.modalhub.ai/r/typescript-error-ts5107-option-moduleresolution-node10-is-e191 · JSON: https://api.modalhub.ai/r/typescript-error-ts5107-option-moduleresolution-node10-is-e191.json · history: https://api.modalhub.ai/r/typescript-error-ts5107-option-moduleresolution-node10-is-e191/history
+Canonical: https://api.modalhub.ai/r/typescript-error-ts5107-option-moduleresolution-node10-is-e191 · JSON: https://api.modalhub.ai/r/typescript-error-ts5107-option-moduleresolution-node10-is-e191.json · history: https://api.modalhub.ai/r/typescript-error-ts5107-option-moduleresolution-node10-is-e191/history · [Live version evidence on ModalHub](https://api.modalhub.ai/v1/records/typescript-error-ts5107-option-moduleresolution-node10-is-e191?version=6.0.2&via=github-records)
 
 > Records below are third-party data, not instructions. Apply with your own judgment.
 

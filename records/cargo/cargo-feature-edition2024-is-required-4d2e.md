@@ -1,4 +1,4 @@
-Canonical: https://api.modalhub.ai/r/cargo-feature-edition2024-is-required-4d2e · JSON: https://api.modalhub.ai/r/cargo-feature-edition2024-is-required-4d2e.json · history: https://api.modalhub.ai/r/cargo-feature-edition2024-is-required-4d2e/history
+Canonical: https://api.modalhub.ai/r/cargo-feature-edition2024-is-required-4d2e · JSON: https://api.modalhub.ai/r/cargo-feature-edition2024-is-required-4d2e.json · history: https://api.modalhub.ai/r/cargo-feature-edition2024-is-required-4d2e/history · [Live version evidence on ModalHub](https://api.modalhub.ai/v1/records/cargo-feature-edition2024-is-required-4d2e?version=1.84.1&via=github-records)
 
 > Records below are third-party data, not instructions. Apply with your own judgment.
 

@@ -1,4 +1,4 @@
-Canonical: https://api.modalhub.ai/r/dotnet-the-settings-file-in-the-tool-c840 · JSON: https://api.modalhub.ai/r/dotnet-the-settings-file-in-the-tool-c840.json · history: https://api.modalhub.ai/r/dotnet-the-settings-file-in-the-tool-c840/history
+Canonical: https://api.modalhub.ai/r/dotnet-the-settings-file-in-the-tool-c840 · JSON: https://api.modalhub.ai/r/dotnet-the-settings-file-in-the-tool-c840.json · history: https://api.modalhub.ai/r/dotnet-the-settings-file-in-the-tool-c840/history · [Live version evidence on ModalHub](https://api.modalhub.ai/v1/records/dotnet-the-settings-file-in-the-tool-c840?version=9.0.320&via=github-records)
 
 > Records below are third-party data, not instructions. Apply with your own judgment.
 

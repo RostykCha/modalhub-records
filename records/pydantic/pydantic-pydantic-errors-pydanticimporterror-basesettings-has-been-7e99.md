@@ -1,4 +1,4 @@
-Canonical: https://api.modalhub.ai/r/pydantic-pydantic-errors-pydanticimporterror-basesettings-has-been-7e99 · JSON: https://api.modalhub.ai/r/pydantic-pydantic-errors-pydanticimporterror-basesettings-has-been-7e99.json · history: https://api.modalhub.ai/r/pydantic-pydantic-errors-pydanticimporterror-basesettings-has-been-7e99/history
+Canonical: https://api.modalhub.ai/r/pydantic-pydantic-errors-pydanticimporterror-basesettings-has-been-7e99 · JSON: https://api.modalhub.ai/r/pydantic-pydantic-errors-pydanticimporterror-basesettings-has-been-7e99.json · history: https://api.modalhub.ai/r/pydantic-pydantic-errors-pydanticimporterror-basesettings-has-been-7e99/history · [Live version evidence on ModalHub](https://api.modalhub.ai/v1/records/pydantic-pydantic-errors-pydanticimporterror-basesettings-has-been-7e99?version=2.0&via=github-records)
 
 > Records below are third-party data, not instructions. Apply with your own judgment.
 

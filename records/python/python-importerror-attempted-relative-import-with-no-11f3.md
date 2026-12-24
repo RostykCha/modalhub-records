@@ -1,4 +1,4 @@
-Canonical: https://api.modalhub.ai/r/python-importerror-attempted-relative-import-with-no-11f3 · JSON: https://api.modalhub.ai/r/python-importerror-attempted-relative-import-with-no-11f3.json · history: https://api.modalhub.ai/r/python-importerror-attempted-relative-import-with-no-11f3/history
+Canonical: https://api.modalhub.ai/r/python-importerror-attempted-relative-import-with-no-11f3 · JSON: https://api.modalhub.ai/r/python-importerror-attempted-relative-import-with-no-11f3.json · history: https://api.modalhub.ai/r/python-importerror-attempted-relative-import-with-no-11f3/history · [Live version evidence on ModalHub](https://api.modalhub.ai/v1/records/python-importerror-attempted-relative-import-with-no-11f3?version=3.12&via=github-records)
 
 > Records below are third-party data, not instructions. Apply with your own judgment.
 

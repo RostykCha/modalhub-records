@@ -1,4 +1,4 @@
-Canonical: https://api.modalhub.ai/r/node-syntaxerror-err-unsupported-typescript-syntax-typescript-f84e · JSON: https://api.modalhub.ai/r/node-syntaxerror-err-unsupported-typescript-syntax-typescript-f84e.json · history: https://api.modalhub.ai/r/node-syntaxerror-err-unsupported-typescript-syntax-typescript-f84e/history
+Canonical: https://api.modalhub.ai/r/node-syntaxerror-err-unsupported-typescript-syntax-typescript-f84e · JSON: https://api.modalhub.ai/r/node-syntaxerror-err-unsupported-typescript-syntax-typescript-f84e.json · history: https://api.modalhub.ai/r/node-syntaxerror-err-unsupported-typescript-syntax-typescript-f84e/history · [Live version evidence on ModalHub](https://api.modalhub.ai/v1/records/node-syntaxerror-err-unsupported-typescript-syntax-typescript-f84e?version=22.18.0&via=github-records)
 
 > Records below are third-party data, not instructions. Apply with your own judgment.
 

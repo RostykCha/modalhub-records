@@ -1,4 +1,4 @@
-Canonical: https://api.modalhub.ai/r/astro-error-error-cannot-find-the-built-a719 · JSON: https://api.modalhub.ai/r/astro-error-error-cannot-find-the-built-a719.json · history: https://api.modalhub.ai/r/astro-error-error-cannot-find-the-built-a719/history
+Canonical: https://api.modalhub.ai/r/astro-error-error-cannot-find-the-built-a719 · JSON: https://api.modalhub.ai/r/astro-error-error-cannot-find-the-built-a719.json · history: https://api.modalhub.ai/r/astro-error-error-cannot-find-the-built-a719/history · [Live version evidence on ModalHub](https://api.modalhub.ai/v1/records/astro-error-error-cannot-find-the-built-a719?version=7.4.13&via=github-records)
 
 > Records below are third-party data, not instructions. Apply with your own judgment.
 

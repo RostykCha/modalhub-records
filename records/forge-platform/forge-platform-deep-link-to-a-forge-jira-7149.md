@@ -1,4 +1,4 @@
-Canonical: https://api.modalhub.ai/r/forge-platform-deep-link-to-a-forge-jira-7149 · JSON: https://api.modalhub.ai/r/forge-platform-deep-link-to-a-forge-jira-7149.json · history: https://api.modalhub.ai/r/forge-platform-deep-link-to-a-forge-jira-7149/history
+Canonical: https://api.modalhub.ai/r/forge-platform-deep-link-to-a-forge-jira-7149 · JSON: https://api.modalhub.ai/r/forge-platform-deep-link-to-a-forge-jira-7149.json · history: https://api.modalhub.ai/r/forge-platform-deep-link-to-a-forge-jira-7149/history · [Live version evidence on ModalHub](https://api.modalhub.ai/v1/records/forge-platform-deep-link-to-a-forge-jira-7149?version=5.17.0&via=github-records)
 
 > Records below are third-party data, not instructions. Apply with your own judgment.
 

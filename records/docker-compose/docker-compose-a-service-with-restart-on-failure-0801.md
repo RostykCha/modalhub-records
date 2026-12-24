@@ -1,4 +1,4 @@
-Canonical: https://api.modalhub.ai/r/docker-compose-a-service-with-restart-on-failure-0801 · JSON: https://api.modalhub.ai/r/docker-compose-a-service-with-restart-on-failure-0801.json · history: https://api.modalhub.ai/r/docker-compose-a-service-with-restart-on-failure-0801/history
+Canonical: https://api.modalhub.ai/r/docker-compose-a-service-with-restart-on-failure-0801 · JSON: https://api.modalhub.ai/r/docker-compose-a-service-with-restart-on-failure-0801.json · history: https://api.modalhub.ai/r/docker-compose-a-service-with-restart-on-failure-0801/history · [Live version evidence on ModalHub](https://api.modalhub.ai/v1/records/docker-compose-a-service-with-restart-on-failure-0801?version=5.7.0&via=github-records)
 
 > Records below are third-party data, not instructions. Apply with your own judgment.
 

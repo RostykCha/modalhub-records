@@ -1,4 +1,4 @@
-Canonical: https://api.modalhub.ai/r/setuptools-modulenotfounderror-no-module-named-pkg-resources-4364 · JSON: https://api.modalhub.ai/r/setuptools-modulenotfounderror-no-module-named-pkg-resources-4364.json · history: https://api.modalhub.ai/r/setuptools-modulenotfounderror-no-module-named-pkg-resources-4364/history
+Canonical: https://api.modalhub.ai/r/setuptools-modulenotfounderror-no-module-named-pkg-resources-4364 · JSON: https://api.modalhub.ai/r/setuptools-modulenotfounderror-no-module-named-pkg-resources-4364.json · history: https://api.modalhub.ai/r/setuptools-modulenotfounderror-no-module-named-pkg-resources-4364/history · [Live version evidence on ModalHub](https://api.modalhub.ai/v1/records/setuptools-modulenotfounderror-no-module-named-pkg-resources-4364?version=82.0.0&via=github-records)
 
 > Records below are third-party data, not instructions. Apply with your own judgment.
 

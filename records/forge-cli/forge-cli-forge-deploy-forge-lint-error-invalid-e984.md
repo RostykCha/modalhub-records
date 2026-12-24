@@ -1,4 +1,4 @@
-Canonical: https://api.modalhub.ai/r/forge-cli-forge-deploy-forge-lint-error-invalid-e984 · JSON: https://api.modalhub.ai/r/forge-cli-forge-deploy-forge-lint-error-invalid-e984.json · history: https://api.modalhub.ai/r/forge-cli-forge-deploy-forge-lint-error-invalid-e984/history
+Canonical: https://api.modalhub.ai/r/forge-cli-forge-deploy-forge-lint-error-invalid-e984 · JSON: https://api.modalhub.ai/r/forge-cli-forge-deploy-forge-lint-error-invalid-e984.json · history: https://api.modalhub.ai/r/forge-cli-forge-deploy-forge-lint-error-invalid-e984/history · [Live version evidence on ModalHub](https://api.modalhub.ai/v1/records/forge-cli-forge-deploy-forge-lint-error-invalid-e984?version=12.18.0&via=github-records)
 
 > Records below are third-party data, not instructions. Apply with your own judgment.
 

@@ -1,4 +1,4 @@
-Canonical: https://api.modalhub.ai/r/astro-typeerror-this-bridge-deleteenv-is-not-7da2 · JSON: https://api.modalhub.ai/r/astro-typeerror-this-bridge-deleteenv-is-not-7da2.json · history: https://api.modalhub.ai/r/astro-typeerror-this-bridge-deleteenv-is-not-7da2/history
+Canonical: https://api.modalhub.ai/r/astro-typeerror-this-bridge-deleteenv-is-not-7da2 · JSON: https://api.modalhub.ai/r/astro-typeerror-this-bridge-deleteenv-is-not-7da2.json · history: https://api.modalhub.ai/r/astro-typeerror-this-bridge-deleteenv-is-not-7da2/history · [Live version evidence on ModalHub](https://api.modalhub.ai/v1/records/astro-typeerror-this-bridge-deleteenv-is-not-7da2?version=7.4.7&via=github-records)
 
 > Records below are third-party data, not instructions. Apply with your own judgment.
 

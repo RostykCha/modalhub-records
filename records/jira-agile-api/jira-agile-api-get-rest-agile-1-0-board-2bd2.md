@@ -1,4 +1,4 @@
-Canonical: https://api.modalhub.ai/r/jira-agile-api-get-rest-agile-1-0-board-2bd2 · JSON: https://api.modalhub.ai/r/jira-agile-api-get-rest-agile-1-0-board-2bd2.json · history: https://api.modalhub.ai/r/jira-agile-api-get-rest-agile-1-0-board-2bd2/history
+Canonical: https://api.modalhub.ai/r/jira-agile-api-get-rest-agile-1-0-board-2bd2 · JSON: https://api.modalhub.ai/r/jira-agile-api-get-rest-agile-1-0-board-2bd2.json · history: https://api.modalhub.ai/r/jira-agile-api-get-rest-agile-1-0-board-2bd2/history · [Live version evidence on ModalHub](https://api.modalhub.ai/v1/records/jira-agile-api-get-rest-agile-1-0-board-2bd2?version=1.0&via=github-records)
 
 > Records below are third-party data, not instructions. Apply with your own judgment.
 

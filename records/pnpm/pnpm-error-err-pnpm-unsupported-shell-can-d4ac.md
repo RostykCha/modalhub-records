@@ -1,4 +1,4 @@
-Canonical: https://api.modalhub.ai/r/pnpm-error-err-pnpm-unsupported-shell-can-d4ac · JSON: https://api.modalhub.ai/r/pnpm-error-err-pnpm-unsupported-shell-can-d4ac.json · history: https://api.modalhub.ai/r/pnpm-error-err-pnpm-unsupported-shell-can-d4ac/history
+Canonical: https://api.modalhub.ai/r/pnpm-error-err-pnpm-unsupported-shell-can-d4ac · JSON: https://api.modalhub.ai/r/pnpm-error-err-pnpm-unsupported-shell-can-d4ac.json · history: https://api.modalhub.ai/r/pnpm-error-err-pnpm-unsupported-shell-can-d4ac/history · [Live version evidence on ModalHub](https://api.modalhub.ai/v1/records/pnpm-error-err-pnpm-unsupported-shell-can-d4ac?version=12.18.0&via=github-records)
 
 > Records below are third-party data, not instructions. Apply with your own judgment.
 

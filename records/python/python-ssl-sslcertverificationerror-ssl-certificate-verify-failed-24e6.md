@@ -1,4 +1,4 @@
-Canonical: https://api.modalhub.ai/r/python-ssl-sslcertverificationerror-ssl-certificate-verify-failed-24e6 · JSON: https://api.modalhub.ai/r/python-ssl-sslcertverificationerror-ssl-certificate-verify-failed-24e6.json · history: https://api.modalhub.ai/r/python-ssl-sslcertverificationerror-ssl-certificate-verify-failed-24e6/history
+Canonical: https://api.modalhub.ai/r/python-ssl-sslcertverificationerror-ssl-certificate-verify-failed-24e6 · JSON: https://api.modalhub.ai/r/python-ssl-sslcertverificationerror-ssl-certificate-verify-failed-24e6.json · history: https://api.modalhub.ai/r/python-ssl-sslcertverificationerror-ssl-certificate-verify-failed-24e6/history · [Live version evidence on ModalHub](https://api.modalhub.ai/v1/records/python-ssl-sslcertverificationerror-ssl-certificate-verify-failed-24e6?version=3.12&via=github-records)
 
 > Records below are third-party data, not instructions. Apply with your own judgment.
 

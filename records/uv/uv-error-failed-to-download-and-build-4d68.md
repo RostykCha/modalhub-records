@@ -1,4 +1,4 @@
-Canonical: https://api.modalhub.ai/r/uv-error-failed-to-download-and-build-4d68 · JSON: https://api.modalhub.ai/r/uv-error-failed-to-download-and-build-4d68.json · history: https://api.modalhub.ai/r/uv-error-failed-to-download-and-build-4d68/history
+Canonical: https://api.modalhub.ai/r/uv-error-failed-to-download-and-build-4d68 · JSON: https://api.modalhub.ai/r/uv-error-failed-to-download-and-build-4d68.json · history: https://api.modalhub.ai/r/uv-error-failed-to-download-and-build-4d68/history · [Live version evidence on ModalHub](https://api.modalhub.ai/v1/records/uv-error-failed-to-download-and-build-4d68?version=0.13.0&via=github-records)
 
 > Records below are third-party data, not instructions. Apply with your own judgment.
 

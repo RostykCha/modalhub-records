@@ -1,4 +1,4 @@
-Canonical: https://api.modalhub.ai/r/terraform-unable-to-verify-checksums-signature-openpgp-a533 · JSON: https://api.modalhub.ai/r/terraform-unable-to-verify-checksums-signature-openpgp-a533.json · history: https://api.modalhub.ai/r/terraform-unable-to-verify-checksums-signature-openpgp-a533/history
+Canonical: https://api.modalhub.ai/r/terraform-unable-to-verify-checksums-signature-openpgp-a533 · JSON: https://api.modalhub.ai/r/terraform-unable-to-verify-checksums-signature-openpgp-a533.json · history: https://api.modalhub.ai/r/terraform-unable-to-verify-checksums-signature-openpgp-a533/history · [Live version evidence on ModalHub](https://api.modalhub.ai/v1/records/terraform-unable-to-verify-checksums-signature-openpgp-a533?version=1.14.8&via=github-records)
 
 > Records below are third-party data, not instructions. Apply with your own judgment.
 

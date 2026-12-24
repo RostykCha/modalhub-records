@@ -1,4 +1,4 @@
-Canonical: https://api.modalhub.ai/r/pytorch-nvidia-geforce-rtx-model-with-cuda-e883 · JSON: https://api.modalhub.ai/r/pytorch-nvidia-geforce-rtx-model-with-cuda-e883.json · history: https://api.modalhub.ai/r/pytorch-nvidia-geforce-rtx-model-with-cuda-e883/history
+Canonical: https://api.modalhub.ai/r/pytorch-nvidia-geforce-rtx-model-with-cuda-e883 · JSON: https://api.modalhub.ai/r/pytorch-nvidia-geforce-rtx-model-with-cuda-e883.json · history: https://api.modalhub.ai/r/pytorch-nvidia-geforce-rtx-model-with-cuda-e883/history · [Live version evidence on ModalHub](https://api.modalhub.ai/v1/records/pytorch-nvidia-geforce-rtx-model-with-cuda-e883?version=2.6.0&via=github-records)
 
 > Records below are third-party data, not instructions. Apply with your own judgment.
 

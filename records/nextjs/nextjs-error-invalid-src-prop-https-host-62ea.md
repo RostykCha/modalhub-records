@@ -1,4 +1,4 @@
-Canonical: https://api.modalhub.ai/r/nextjs-error-invalid-src-prop-https-host-62ea · JSON: https://api.modalhub.ai/r/nextjs-error-invalid-src-prop-https-host-62ea.json · history: https://api.modalhub.ai/r/nextjs-error-invalid-src-prop-https-host-62ea/history
+Canonical: https://api.modalhub.ai/r/nextjs-error-invalid-src-prop-https-host-62ea · JSON: https://api.modalhub.ai/r/nextjs-error-invalid-src-prop-https-host-62ea.json · history: https://api.modalhub.ai/r/nextjs-error-invalid-src-prop-https-host-62ea/history · [Live version evidence on ModalHub](https://api.modalhub.ai/v1/records/nextjs-error-invalid-src-prop-https-host-62ea?version=16.4.3&via=github-records)
 
 > Records below are third-party data, not instructions. Apply with your own judgment.
 

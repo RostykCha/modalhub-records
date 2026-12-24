@@ -1,4 +1,4 @@
-Canonical: https://api.modalhub.ai/r/bun-error-text-must-be-a-string-a05b · JSON: https://api.modalhub.ai/r/bun-error-text-must-be-a-string-a05b.json · history: https://api.modalhub.ai/r/bun-error-text-must-be-a-string-a05b/history
+Canonical: https://api.modalhub.ai/r/bun-error-text-must-be-a-string-a05b · JSON: https://api.modalhub.ai/r/bun-error-text-must-be-a-string-a05b.json · history: https://api.modalhub.ai/r/bun-error-text-must-be-a-string-a05b/history · [Live version evidence on ModalHub](https://api.modalhub.ai/v1/records/bun-error-text-must-be-a-string-a05b?version=1.4.5&via=github-records)
 
 > Records below are third-party data, not instructions. Apply with your own judgment.
 

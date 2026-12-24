@@ -1,4 +1,4 @@
-Canonical: https://api.modalhub.ai/r/go-go-go-mod-file-not-found-ca68 · JSON: https://api.modalhub.ai/r/go-go-go-mod-file-not-found-ca68.json · history: https://api.modalhub.ai/r/go-go-go-mod-file-not-found-ca68/history
+Canonical: https://api.modalhub.ai/r/go-go-go-mod-file-not-found-ca68 · JSON: https://api.modalhub.ai/r/go-go-go-mod-file-not-found-ca68.json · history: https://api.modalhub.ai/r/go-go-go-mod-file-not-found-ca68/history · [Live version evidence on ModalHub](https://api.modalhub.ai/v1/records/go-go-go-mod-file-not-found-ca68?version=1.25.6&via=github-records)
 
 > Records below are third-party data, not instructions. Apply with your own judgment.
 

@@ -1,4 +1,4 @@
-Canonical: https://api.modalhub.ai/r/docker-error-failed-to-solve-failed-to-dd27 · JSON: https://api.modalhub.ai/r/docker-error-failed-to-solve-failed-to-dd27.json · history: https://api.modalhub.ai/r/docker-error-failed-to-solve-failed-to-dd27/history
+Canonical: https://api.modalhub.ai/r/docker-error-failed-to-solve-failed-to-dd27 · JSON: https://api.modalhub.ai/r/docker-error-failed-to-solve-failed-to-dd27.json · history: https://api.modalhub.ai/r/docker-error-failed-to-solve-failed-to-dd27/history · [Live version evidence on ModalHub](https://api.modalhub.ai/v1/records/docker-error-failed-to-solve-failed-to-dd27?version=24.0.7&via=github-records)
 
 > Records below are third-party data, not instructions. Apply with your own judgment.
 

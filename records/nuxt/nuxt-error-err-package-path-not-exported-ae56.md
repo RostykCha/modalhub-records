@@ -1,4 +1,4 @@
-Canonical: https://api.modalhub.ai/r/nuxt-error-err-package-path-not-exported-ae56 · JSON: https://api.modalhub.ai/r/nuxt-error-err-package-path-not-exported-ae56.json · history: https://api.modalhub.ai/r/nuxt-error-err-package-path-not-exported-ae56/history
+Canonical: https://api.modalhub.ai/r/nuxt-error-err-package-path-not-exported-ae56 · JSON: https://api.modalhub.ai/r/nuxt-error-err-package-path-not-exported-ae56.json · history: https://api.modalhub.ai/r/nuxt-error-err-package-path-not-exported-ae56/history · [Live version evidence on ModalHub](https://api.modalhub.ai/v1/records/nuxt-error-err-package-path-not-exported-ae56?version=4.7.0&via=github-records)
 
 > Records below are third-party data, not instructions. Apply with your own judgment.
 

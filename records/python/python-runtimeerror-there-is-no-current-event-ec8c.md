@@ -1,4 +1,4 @@
-Canonical: https://api.modalhub.ai/r/python-runtimeerror-there-is-no-current-event-ec8c · JSON: https://api.modalhub.ai/r/python-runtimeerror-there-is-no-current-event-ec8c.json · history: https://api.modalhub.ai/r/python-runtimeerror-there-is-no-current-event-ec8c/history
+Canonical: https://api.modalhub.ai/r/python-runtimeerror-there-is-no-current-event-ec8c · JSON: https://api.modalhub.ai/r/python-runtimeerror-there-is-no-current-event-ec8c.json · history: https://api.modalhub.ai/r/python-runtimeerror-there-is-no-current-event-ec8c/history · [Live version evidence on ModalHub](https://api.modalhub.ai/v1/records/python-runtimeerror-there-is-no-current-event-ec8c?version=3.14.0&via=github-records)
 
 > Records below are third-party data, not instructions. Apply with your own judgment.
 

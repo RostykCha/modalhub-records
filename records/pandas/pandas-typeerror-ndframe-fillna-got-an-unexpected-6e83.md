@@ -1,4 +1,4 @@
-Canonical: https://api.modalhub.ai/r/pandas-typeerror-ndframe-fillna-got-an-unexpected-6e83 · JSON: https://api.modalhub.ai/r/pandas-typeerror-ndframe-fillna-got-an-unexpected-6e83.json · history: https://api.modalhub.ai/r/pandas-typeerror-ndframe-fillna-got-an-unexpected-6e83/history
+Canonical: https://api.modalhub.ai/r/pandas-typeerror-ndframe-fillna-got-an-unexpected-6e83 · JSON: https://api.modalhub.ai/r/pandas-typeerror-ndframe-fillna-got-an-unexpected-6e83.json · history: https://api.modalhub.ai/r/pandas-typeerror-ndframe-fillna-got-an-unexpected-6e83/history · [Live version evidence on ModalHub](https://api.modalhub.ai/v1/records/pandas-typeerror-ndframe-fillna-got-an-unexpected-6e83?version=3.0.0&via=github-records)
 
 > Records below are third-party data, not instructions. Apply with your own judgment.
 

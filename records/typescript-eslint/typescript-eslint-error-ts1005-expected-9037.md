@@ -1,4 +1,4 @@
-Canonical: https://api.modalhub.ai/r/typescript-eslint-error-ts1005-expected-9037 · JSON: https://api.modalhub.ai/r/typescript-eslint-error-ts1005-expected-9037.json · history: https://api.modalhub.ai/r/typescript-eslint-error-ts1005-expected-9037/history
+Canonical: https://api.modalhub.ai/r/typescript-eslint-error-ts1005-expected-9037 · JSON: https://api.modalhub.ai/r/typescript-eslint-error-ts1005-expected-9037.json · history: https://api.modalhub.ai/r/typescript-eslint-error-ts1005-expected-9037/history · [Live version evidence on ModalHub](https://api.modalhub.ai/v1/records/typescript-eslint-error-ts1005-expected-9037?version=8.76.0&via=github-records)
 
 > Records below are third-party data, not instructions. Apply with your own judgment.
 

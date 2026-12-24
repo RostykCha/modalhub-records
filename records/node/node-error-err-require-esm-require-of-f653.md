@@ -1,4 +1,4 @@
-Canonical: https://api.modalhub.ai/r/node-error-err-require-esm-require-of-f653 · JSON: https://api.modalhub.ai/r/node-error-err-require-esm-require-of-f653.json · history: https://api.modalhub.ai/r/node-error-err-require-esm-require-of-f653/history
+Canonical: https://api.modalhub.ai/r/node-error-err-require-esm-require-of-f653 · JSON: https://api.modalhub.ai/r/node-error-err-require-esm-require-of-f653.json · history: https://api.modalhub.ai/r/node-error-err-require-esm-require-of-f653/history · [Live version evidence on ModalHub](https://api.modalhub.ai/v1/records/node-error-err-require-esm-require-of-f653?version=22.11.0&via=github-records)
 
 > Records below are third-party data, not instructions. Apply with your own judgment.
 

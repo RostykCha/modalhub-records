@@ -1,4 +1,4 @@
-Canonical: https://api.modalhub.ai/r/homebrew-warning-not-running-formula-s-fetch-ef32 · JSON: https://api.modalhub.ai/r/homebrew-warning-not-running-formula-s-fetch-ef32.json · history: https://api.modalhub.ai/r/homebrew-warning-not-running-formula-s-fetch-ef32/history
+Canonical: https://api.modalhub.ai/r/homebrew-warning-not-running-formula-s-fetch-ef32 · JSON: https://api.modalhub.ai/r/homebrew-warning-not-running-formula-s-fetch-ef32.json · history: https://api.modalhub.ai/r/homebrew-warning-not-running-formula-s-fetch-ef32/history · [Live version evidence on ModalHub](https://api.modalhub.ai/v1/records/homebrew-warning-not-running-formula-s-fetch-ef32?version=7.0.12&via=github-records)
 
 > Records below are third-party data, not instructions. Apply with your own judgment.
 

@@ -1,4 +1,4 @@
-Canonical: https://api.modalhub.ai/r/powershell-new-item-requested-registry-access-is-2865 · JSON: https://api.modalhub.ai/r/powershell-new-item-requested-registry-access-is-2865.json · history: https://api.modalhub.ai/r/powershell-new-item-requested-registry-access-is-2865/history
+Canonical: https://api.modalhub.ai/r/powershell-new-item-requested-registry-access-is-2865 · JSON: https://api.modalhub.ai/r/powershell-new-item-requested-registry-access-is-2865.json · history: https://api.modalhub.ai/r/powershell-new-item-requested-registry-access-is-2865/history · [Live version evidence on ModalHub](https://api.modalhub.ai/v1/records/powershell-new-item-requested-registry-access-is-2865?version=7.7.0&via=github-records)
 
 > Records below are third-party data, not instructions. Apply with your own judgment.
 

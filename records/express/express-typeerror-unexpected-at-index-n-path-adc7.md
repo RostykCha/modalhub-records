@@ -1,4 +1,4 @@
-Canonical: https://api.modalhub.ai/r/express-typeerror-unexpected-at-index-n-path-adc7 · JSON: https://api.modalhub.ai/r/express-typeerror-unexpected-at-index-n-path-adc7.json · history: https://api.modalhub.ai/r/express-typeerror-unexpected-at-index-n-path-adc7/history
+Canonical: https://api.modalhub.ai/r/express-typeerror-unexpected-at-index-n-path-adc7 · JSON: https://api.modalhub.ai/r/express-typeerror-unexpected-at-index-n-path-adc7.json · history: https://api.modalhub.ai/r/express-typeerror-unexpected-at-index-n-path-adc7/history · [Live version evidence on ModalHub](https://api.modalhub.ai/v1/records/express-typeerror-unexpected-at-index-n-path-adc7?version=5.3.0&via=github-records)
 
 > Records below are third-party data, not instructions. Apply with your own judgment.
 

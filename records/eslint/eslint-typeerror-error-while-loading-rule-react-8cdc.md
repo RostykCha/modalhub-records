@@ -1,4 +1,4 @@
-Canonical: https://api.modalhub.ai/r/eslint-typeerror-error-while-loading-rule-react-8cdc · JSON: https://api.modalhub.ai/r/eslint-typeerror-error-while-loading-rule-react-8cdc.json · history: https://api.modalhub.ai/r/eslint-typeerror-error-while-loading-rule-react-8cdc/history
+Canonical: https://api.modalhub.ai/r/eslint-typeerror-error-while-loading-rule-react-8cdc · JSON: https://api.modalhub.ai/r/eslint-typeerror-error-while-loading-rule-react-8cdc.json · history: https://api.modalhub.ai/r/eslint-typeerror-error-while-loading-rule-react-8cdc/history · [Live version evidence on ModalHub](https://api.modalhub.ai/v1/records/eslint-typeerror-error-while-loading-rule-react-8cdc?version=10.0.0&via=github-records)
 
 > Records below are third-party data, not instructions. Apply with your own judgment.
 

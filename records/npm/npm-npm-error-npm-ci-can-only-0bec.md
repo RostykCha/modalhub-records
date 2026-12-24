@@ -1,4 +1,4 @@
-Canonical: https://api.modalhub.ai/r/npm-npm-error-npm-ci-can-only-0bec · JSON: https://api.modalhub.ai/r/npm-npm-error-npm-ci-can-only-0bec.json · history: https://api.modalhub.ai/r/npm-npm-error-npm-ci-can-only-0bec/history
+Canonical: https://api.modalhub.ai/r/npm-npm-error-npm-ci-can-only-0bec · JSON: https://api.modalhub.ai/r/npm-npm-error-npm-ci-can-only-0bec.json · history: https://api.modalhub.ai/r/npm-npm-error-npm-ci-can-only-0bec/history · [Live version evidence on ModalHub](https://api.modalhub.ai/v1/records/npm-npm-error-npm-ci-can-only-0bec?version=10.9.2&via=github-records)
 
 > Records below are third-party data, not instructions. Apply with your own judgment.
 

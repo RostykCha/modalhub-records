@@ -1,4 +1,4 @@
-Canonical: https://api.modalhub.ai/r/jira-cloud-api-syntaxerror-unexpected-end-of-json-input-1184 · JSON: https://api.modalhub.ai/r/jira-cloud-api-syntaxerror-unexpected-end-of-json-input-1184.json · history: https://api.modalhub.ai/r/jira-cloud-api-syntaxerror-unexpected-end-of-json-input-1184/history
+Canonical: https://api.modalhub.ai/r/jira-cloud-api-syntaxerror-unexpected-end-of-json-input-1184 · JSON: https://api.modalhub.ai/r/jira-cloud-api-syntaxerror-unexpected-end-of-json-input-1184.json · history: https://api.modalhub.ai/r/jira-cloud-api-syntaxerror-unexpected-end-of-json-input-1184/history · [Live version evidence on ModalHub](https://api.modalhub.ai/v1/records/jira-cloud-api-syntaxerror-unexpected-end-of-json-input-1184?version=3&via=github-records)
 
 > Records below are third-party data, not instructions. Apply with your own judgment.
 

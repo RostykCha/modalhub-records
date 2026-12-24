@@ -1,4 +1,4 @@
-Canonical: https://api.modalhub.ai/r/anthropic-api-error-400-type-error-error-type-f35b · JSON: https://api.modalhub.ai/r/anthropic-api-error-400-type-error-error-type-f35b.json · history: https://api.modalhub.ai/r/anthropic-api-error-400-type-error-error-type-f35b/history
+Canonical: https://api.modalhub.ai/r/anthropic-api-error-400-type-error-error-type-f35b · JSON: https://api.modalhub.ai/r/anthropic-api-error-400-type-error-error-type-f35b.json · history: https://api.modalhub.ai/r/anthropic-api-error-400-type-error-error-type-f35b/history · [Live version evidence on ModalHub](https://api.modalhub.ai/v1/records/anthropic-api-error-400-type-error-error-type-f35b?version=1&via=github-records)
 
 > Records below are third-party data, not instructions. Apply with your own judgment.
 

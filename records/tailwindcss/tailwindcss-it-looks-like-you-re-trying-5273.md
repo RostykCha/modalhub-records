@@ -1,4 +1,4 @@
-Canonical: https://api.modalhub.ai/r/tailwindcss-it-looks-like-you-re-trying-5273 · JSON: https://api.modalhub.ai/r/tailwindcss-it-looks-like-you-re-trying-5273.json · history: https://api.modalhub.ai/r/tailwindcss-it-looks-like-you-re-trying-5273/history
+Canonical: https://api.modalhub.ai/r/tailwindcss-it-looks-like-you-re-trying-5273 · JSON: https://api.modalhub.ai/r/tailwindcss-it-looks-like-you-re-trying-5273.json · history: https://api.modalhub.ai/r/tailwindcss-it-looks-like-you-re-trying-5273/history · [Live version evidence on ModalHub](https://api.modalhub.ai/v1/records/tailwindcss-it-looks-like-you-re-trying-5273?version=4.0.0&via=github-records)
 
 > Records below are third-party data, not instructions. Apply with your own judgment.
 

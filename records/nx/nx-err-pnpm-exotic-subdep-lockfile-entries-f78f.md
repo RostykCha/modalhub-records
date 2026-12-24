@@ -1,4 +1,4 @@
-Canonical: https://api.modalhub.ai/r/nx-err-pnpm-exotic-subdep-lockfile-entries-f78f · JSON: https://api.modalhub.ai/r/nx-err-pnpm-exotic-subdep-lockfile-entries-f78f.json · history: https://api.modalhub.ai/r/nx-err-pnpm-exotic-subdep-lockfile-entries-f78f/history
+Canonical: https://api.modalhub.ai/r/nx-err-pnpm-exotic-subdep-lockfile-entries-f78f · JSON: https://api.modalhub.ai/r/nx-err-pnpm-exotic-subdep-lockfile-entries-f78f.json · history: https://api.modalhub.ai/r/nx-err-pnpm-exotic-subdep-lockfile-entries-f78f/history · [Live version evidence on ModalHub](https://api.modalhub.ai/v1/records/nx-err-pnpm-exotic-subdep-lockfile-entries-f78f?version=23.2.1&via=github-records)
 
 > Records below are third-party data, not instructions. Apply with your own judgment.
 

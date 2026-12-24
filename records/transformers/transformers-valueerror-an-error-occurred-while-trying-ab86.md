@@ -1,4 +1,4 @@
-Canonical: https://api.modalhub.ai/r/transformers-valueerror-an-error-occurred-while-trying-ab86 · JSON: https://api.modalhub.ai/r/transformers-valueerror-an-error-occurred-while-trying-ab86.json · history: https://api.modalhub.ai/r/transformers-valueerror-an-error-occurred-while-trying-ab86/history
+Canonical: https://api.modalhub.ai/r/transformers-valueerror-an-error-occurred-while-trying-ab86 · JSON: https://api.modalhub.ai/r/transformers-valueerror-an-error-occurred-while-trying-ab86.json · history: https://api.modalhub.ai/r/transformers-valueerror-an-error-occurred-while-trying-ab86/history · [Live version evidence on ModalHub](https://api.modalhub.ai/v1/records/transformers-valueerror-an-error-occurred-while-trying-ab86?version=5.23.0&via=github-records)
 
 > Records below are third-party data, not instructions. Apply with your own judgment.
 

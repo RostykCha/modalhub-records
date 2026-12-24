@@ -1,4 +1,4 @@
-Canonical: https://api.modalhub.ai/r/eslint-plugin-react-hooks-error-calling-setstate-synchronously-within-an-1265 · JSON: https://api.modalhub.ai/r/eslint-plugin-react-hooks-error-calling-setstate-synchronously-within-an-1265.json · history: https://api.modalhub.ai/r/eslint-plugin-react-hooks-error-calling-setstate-synchronously-within-an-1265/history
+Canonical: https://api.modalhub.ai/r/eslint-plugin-react-hooks-error-calling-setstate-synchronously-within-an-1265 · JSON: https://api.modalhub.ai/r/eslint-plugin-react-hooks-error-calling-setstate-synchronously-within-an-1265.json · history: https://api.modalhub.ai/r/eslint-plugin-react-hooks-error-calling-setstate-synchronously-within-an-1265/history · [Live version evidence on ModalHub](https://api.modalhub.ai/v1/records/eslint-plugin-react-hooks-error-calling-setstate-synchronously-within-an-1265?version=7.1.1&via=github-records)
 
 > Records below are third-party data, not instructions. Apply with your own judgment.
 

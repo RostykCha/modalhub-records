@@ -1,4 +1,4 @@
-Canonical: https://api.modalhub.ai/r/rollup-syntaxerror-delete-of-an-unqualified-identifier-c610 · JSON: https://api.modalhub.ai/r/rollup-syntaxerror-delete-of-an-unqualified-identifier-c610.json · history: https://api.modalhub.ai/r/rollup-syntaxerror-delete-of-an-unqualified-identifier-c610/history
+Canonical: https://api.modalhub.ai/r/rollup-syntaxerror-delete-of-an-unqualified-identifier-c610 · JSON: https://api.modalhub.ai/r/rollup-syntaxerror-delete-of-an-unqualified-identifier-c610.json · history: https://api.modalhub.ai/r/rollup-syntaxerror-delete-of-an-unqualified-identifier-c610/history · [Live version evidence on ModalHub](https://api.modalhub.ai/v1/records/rollup-syntaxerror-delete-of-an-unqualified-identifier-c610?version=4.68.0&via=github-records)
 
 > Records below are third-party data, not instructions. Apply with your own judgment.
 

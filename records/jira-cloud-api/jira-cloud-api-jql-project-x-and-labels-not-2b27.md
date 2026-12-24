@@ -1,4 +1,4 @@
-Canonical: https://api.modalhub.ai/r/jira-cloud-api-jql-project-x-and-labels-not-2b27 · JSON: https://api.modalhub.ai/r/jira-cloud-api-jql-project-x-and-labels-not-2b27.json · history: https://api.modalhub.ai/r/jira-cloud-api-jql-project-x-and-labels-not-2b27/history
+Canonical: https://api.modalhub.ai/r/jira-cloud-api-jql-project-x-and-labels-not-2b27 · JSON: https://api.modalhub.ai/r/jira-cloud-api-jql-project-x-and-labels-not-2b27.json · history: https://api.modalhub.ai/r/jira-cloud-api-jql-project-x-and-labels-not-2b27/history · [Live version evidence on ModalHub](https://api.modalhub.ai/v1/records/jira-cloud-api-jql-project-x-and-labels-not-2b27?version=3&via=github-records)
 
 > Records below are third-party data, not instructions. Apply with your own judgment.
 

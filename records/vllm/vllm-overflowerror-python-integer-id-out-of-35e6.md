@@ -1,4 +1,4 @@
-Canonical: https://api.modalhub.ai/r/vllm-overflowerror-python-integer-id-out-of-35e6 · JSON: https://api.modalhub.ai/r/vllm-overflowerror-python-integer-id-out-of-35e6.json · history: https://api.modalhub.ai/r/vllm-overflowerror-python-integer-id-out-of-35e6/history
+Canonical: https://api.modalhub.ai/r/vllm-overflowerror-python-integer-id-out-of-35e6 · JSON: https://api.modalhub.ai/r/vllm-overflowerror-python-integer-id-out-of-35e6.json · history: https://api.modalhub.ai/r/vllm-overflowerror-python-integer-id-out-of-35e6/history · [Live version evidence on ModalHub](https://api.modalhub.ai/v1/records/vllm-overflowerror-python-integer-id-out-of-35e6?version=0.34.0&via=github-records)
 
 > Records below are third-party data, not instructions. Apply with your own judgment.
 

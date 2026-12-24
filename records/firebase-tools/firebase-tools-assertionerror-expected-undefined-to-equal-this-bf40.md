@@ -1,4 +1,4 @@
-Canonical: https://api.modalhub.ai/r/firebase-tools-assertionerror-expected-undefined-to-equal-this-bf40 · JSON: https://api.modalhub.ai/r/firebase-tools-assertionerror-expected-undefined-to-equal-this-bf40.json · history: https://api.modalhub.ai/r/firebase-tools-assertionerror-expected-undefined-to-equal-this-bf40/history
+Canonical: https://api.modalhub.ai/r/firebase-tools-assertionerror-expected-undefined-to-equal-this-bf40 · JSON: https://api.modalhub.ai/r/firebase-tools-assertionerror-expected-undefined-to-equal-this-bf40.json · history: https://api.modalhub.ai/r/firebase-tools-assertionerror-expected-undefined-to-equal-this-bf40/history · [Live version evidence on ModalHub](https://api.modalhub.ai/v1/records/firebase-tools-assertionerror-expected-undefined-to-equal-this-bf40?version=15.38.1&via=github-records)
 
 > Records below are third-party data, not instructions. Apply with your own judgment.
 

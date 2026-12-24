@@ -1,4 +1,4 @@
-Canonical: https://api.modalhub.ai/r/git-hint-updates-were-rejected-because-the-7c03 · JSON: https://api.modalhub.ai/r/git-hint-updates-were-rejected-because-the-7c03.json · history: https://api.modalhub.ai/r/git-hint-updates-were-rejected-because-the-7c03/history
+Canonical: https://api.modalhub.ai/r/git-hint-updates-were-rejected-because-the-7c03 · JSON: https://api.modalhub.ai/r/git-hint-updates-were-rejected-because-the-7c03.json · history: https://api.modalhub.ai/r/git-hint-updates-were-rejected-because-the-7c03/history · [Live version evidence on ModalHub](https://api.modalhub.ai/v1/records/git-hint-updates-were-rejected-because-the-7c03?version=2.56.0&via=github-records)
 
 > Records below are third-party data, not instructions. Apply with your own judgment.
 

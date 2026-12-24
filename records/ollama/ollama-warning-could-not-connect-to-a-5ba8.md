@@ -1,4 +1,4 @@
-Canonical: https://api.modalhub.ai/r/ollama-warning-could-not-connect-to-a-5ba8 · JSON: https://api.modalhub.ai/r/ollama-warning-could-not-connect-to-a-5ba8.json · history: https://api.modalhub.ai/r/ollama-warning-could-not-connect-to-a-5ba8/history
+Canonical: https://api.modalhub.ai/r/ollama-warning-could-not-connect-to-a-5ba8 · JSON: https://api.modalhub.ai/r/ollama-warning-could-not-connect-to-a-5ba8.json · history: https://api.modalhub.ai/r/ollama-warning-could-not-connect-to-a-5ba8/history · [Live version evidence on ModalHub](https://api.modalhub.ai/v1/records/ollama-warning-could-not-connect-to-a-5ba8?version=0.40.15&via=github-records)
 
 > Records below are third-party data, not instructions. Apply with your own judgment.
 

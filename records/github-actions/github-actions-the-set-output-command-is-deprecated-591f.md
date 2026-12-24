@@ -1,4 +1,4 @@
-Canonical: https://api.modalhub.ai/r/github-actions-the-set-output-command-is-deprecated-591f · JSON: https://api.modalhub.ai/r/github-actions-the-set-output-command-is-deprecated-591f.json · history: https://api.modalhub.ai/r/github-actions-the-set-output-command-is-deprecated-591f/history
+Canonical: https://api.modalhub.ai/r/github-actions-the-set-output-command-is-deprecated-591f · JSON: https://api.modalhub.ai/r/github-actions-the-set-output-command-is-deprecated-591f.json · history: https://api.modalhub.ai/r/github-actions-the-set-output-command-is-deprecated-591f/history · [Live version evidence on ModalHub](https://api.modalhub.ai/v1/records/github-actions-the-set-output-command-is-deprecated-591f?version=2.298.2&via=github-records)
 
 > Records below are third-party data, not instructions. Apply with your own judgment.
 

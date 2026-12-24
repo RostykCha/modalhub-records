@@ -1,4 +1,4 @@
-Canonical: https://api.modalhub.ai/r/claude-code-api-error-400-invalid-schema-for-e75c · JSON: https://api.modalhub.ai/r/claude-code-api-error-400-invalid-schema-for-e75c.json · history: https://api.modalhub.ai/r/claude-code-api-error-400-invalid-schema-for-e75c/history
+Canonical: https://api.modalhub.ai/r/claude-code-api-error-400-invalid-schema-for-e75c · JSON: https://api.modalhub.ai/r/claude-code-api-error-400-invalid-schema-for-e75c.json · history: https://api.modalhub.ai/r/claude-code-api-error-400-invalid-schema-for-e75c/history · [Live version evidence on ModalHub](https://api.modalhub.ai/v1/records/claude-code-api-error-400-invalid-schema-for-e75c?version=2.1.265&via=github-records)
 
 > Records below are third-party data, not instructions. Apply with your own judgment.
 

@@ -1,4 +1,4 @@
-Canonical: https://api.modalhub.ai/r/transformers-keyerror-kernel-repo-is-not-a-c824 · JSON: https://api.modalhub.ai/r/transformers-keyerror-kernel-repo-is-not-a-c824.json · history: https://api.modalhub.ai/r/transformers-keyerror-kernel-repo-is-not-a-c824/history
+Canonical: https://api.modalhub.ai/r/transformers-keyerror-kernel-repo-is-not-a-c824 · JSON: https://api.modalhub.ai/r/transformers-keyerror-kernel-repo-is-not-a-c824.json · history: https://api.modalhub.ai/r/transformers-keyerror-kernel-repo-is-not-a-c824/history · [Live version evidence on ModalHub](https://api.modalhub.ai/v1/records/transformers-keyerror-kernel-repo-is-not-a-c824?version=5.22.2&via=github-records)
 
 > Records below are third-party data, not instructions. Apply with your own judgment.
 

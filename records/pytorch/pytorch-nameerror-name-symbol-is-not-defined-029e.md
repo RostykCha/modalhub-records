@@ -1,4 +1,4 @@
-Canonical: https://api.modalhub.ai/r/pytorch-nameerror-name-symbol-is-not-defined-029e · JSON: https://api.modalhub.ai/r/pytorch-nameerror-name-symbol-is-not-defined-029e.json · history: https://api.modalhub.ai/r/pytorch-nameerror-name-symbol-is-not-defined-029e/history
+Canonical: https://api.modalhub.ai/r/pytorch-nameerror-name-symbol-is-not-defined-029e · JSON: https://api.modalhub.ai/r/pytorch-nameerror-name-symbol-is-not-defined-029e.json · history: https://api.modalhub.ai/r/pytorch-nameerror-name-symbol-is-not-defined-029e/history · [Live version evidence on ModalHub](https://api.modalhub.ai/v1/records/pytorch-nameerror-name-symbol-is-not-defined-029e?version=2.13.0&via=github-records)
 
 > Records below are third-party data, not instructions. Apply with your own judgment.
 

@@ -1,4 +1,4 @@
-Canonical: https://api.modalhub.ai/r/ruff-error-e0425-cannot-find-value-note-1012 · JSON: https://api.modalhub.ai/r/ruff-error-e0425-cannot-find-value-note-1012.json · history: https://api.modalhub.ai/r/ruff-error-e0425-cannot-find-value-note-1012/history
+Canonical: https://api.modalhub.ai/r/ruff-error-e0425-cannot-find-value-note-1012 · JSON: https://api.modalhub.ai/r/ruff-error-e0425-cannot-find-value-note-1012.json · history: https://api.modalhub.ai/r/ruff-error-e0425-cannot-find-value-note-1012/history · [Live version evidence on ModalHub](https://api.modalhub.ai/v1/records/ruff-error-e0425-cannot-find-value-note-1012?version=0.17.4&via=github-records)
 
 > Records below are third-party data, not instructions. Apply with your own judgment.
 

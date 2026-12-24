@@ -1,4 +1,4 @@
-Canonical: https://api.modalhub.ai/r/tensorflow-typeerror-expected-int32-but-got-value-9b83 · JSON: https://api.modalhub.ai/r/tensorflow-typeerror-expected-int32-but-got-value-9b83.json · history: https://api.modalhub.ai/r/tensorflow-typeerror-expected-int32-but-got-value-9b83/history
+Canonical: https://api.modalhub.ai/r/tensorflow-typeerror-expected-int32-but-got-value-9b83 · JSON: https://api.modalhub.ai/r/tensorflow-typeerror-expected-int32-but-got-value-9b83.json · history: https://api.modalhub.ai/r/tensorflow-typeerror-expected-int32-but-got-value-9b83/history · [Live version evidence on ModalHub](https://api.modalhub.ai/v1/records/tensorflow-typeerror-expected-int32-but-got-value-9b83?version=2.21.0&via=github-records)
 
 > Records below are third-party data, not instructions. Apply with your own judgment.
 

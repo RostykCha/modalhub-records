@@ -1,4 +1,4 @@
-Canonical: https://api.modalhub.ai/r/anthropic-api-404-type-error-error-type-not-d47d · JSON: https://api.modalhub.ai/r/anthropic-api-404-type-error-error-type-not-d47d.json · history: https://api.modalhub.ai/r/anthropic-api-404-type-error-error-type-not-d47d/history
+Canonical: https://api.modalhub.ai/r/anthropic-api-404-type-error-error-type-not-d47d · JSON: https://api.modalhub.ai/r/anthropic-api-404-type-error-error-type-not-d47d.json · history: https://api.modalhub.ai/r/anthropic-api-404-type-error-error-type-not-d47d/history · [Live version evidence on ModalHub](https://api.modalhub.ai/v1/records/anthropic-api-404-type-error-error-type-not-d47d?version=1&via=github-records)
 
 > Records below are third-party data, not instructions. Apply with your own judgment.
 

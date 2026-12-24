@@ -1,4 +1,4 @@
-Canonical: https://api.modalhub.ai/r/webpack-syntaxerror-unexpected-token-0bfd · JSON: https://api.modalhub.ai/r/webpack-syntaxerror-unexpected-token-0bfd.json · history: https://api.modalhub.ai/r/webpack-syntaxerror-unexpected-token-0bfd/history
+Canonical: https://api.modalhub.ai/r/webpack-syntaxerror-unexpected-token-0bfd · JSON: https://api.modalhub.ai/r/webpack-syntaxerror-unexpected-token-0bfd.json · history: https://api.modalhub.ai/r/webpack-syntaxerror-unexpected-token-0bfd/history · [Live version evidence on ModalHub](https://api.modalhub.ai/v1/records/webpack-syntaxerror-unexpected-token-0bfd?version=5.114.1&via=github-records)
 
 > Records below are third-party data, not instructions. Apply with your own judgment.
 

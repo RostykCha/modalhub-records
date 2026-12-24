@@ -1,4 +1,4 @@
-Canonical: https://api.modalhub.ai/r/langchain-valueerror-expected-embeddings-to-be-a-f25d · JSON: https://api.modalhub.ai/r/langchain-valueerror-expected-embeddings-to-be-a-f25d.json · history: https://api.modalhub.ai/r/langchain-valueerror-expected-embeddings-to-be-a-f25d/history
+Canonical: https://api.modalhub.ai/r/langchain-valueerror-expected-embeddings-to-be-a-f25d · JSON: https://api.modalhub.ai/r/langchain-valueerror-expected-embeddings-to-be-a-f25d.json · history: https://api.modalhub.ai/r/langchain-valueerror-expected-embeddings-to-be-a-f25d/history · [Live version evidence on ModalHub](https://api.modalhub.ai/v1/records/langchain-valueerror-expected-embeddings-to-be-a-f25d?version=1.1.0&via=github-records)
 
 > Records below are third-party data, not instructions. Apply with your own judgment.
 

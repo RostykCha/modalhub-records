@@ -1,4 +1,4 @@
-Canonical: https://api.modalhub.ai/r/biome-i-rule-name-errored-error-file-7861 · JSON: https://api.modalhub.ai/r/biome-i-rule-name-errored-error-file-7861.json · history: https://api.modalhub.ai/r/biome-i-rule-name-errored-error-file-7861/history
+Canonical: https://api.modalhub.ai/r/biome-i-rule-name-errored-error-file-7861 · JSON: https://api.modalhub.ai/r/biome-i-rule-name-errored-error-file-7861.json · history: https://api.modalhub.ai/r/biome-i-rule-name-errored-error-file-7861/history · [Live version evidence on ModalHub](https://api.modalhub.ai/v1/records/biome-i-rule-name-errored-error-file-7861?version=2.6.4&via=github-records)
 
 > Records below are third-party data, not instructions. Apply with your own judgment.
 

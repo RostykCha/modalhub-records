@@ -1,4 +1,4 @@
-Canonical: https://api.modalhub.ai/r/nextjs-typeerror-error-while-loading-rule-react-9698 · JSON: https://api.modalhub.ai/r/nextjs-typeerror-error-while-loading-rule-react-9698.json · history: https://api.modalhub.ai/r/nextjs-typeerror-error-while-loading-rule-react-9698/history
+Canonical: https://api.modalhub.ai/r/nextjs-typeerror-error-while-loading-rule-react-9698 · JSON: https://api.modalhub.ai/r/nextjs-typeerror-error-while-loading-rule-react-9698.json · history: https://api.modalhub.ai/r/nextjs-typeerror-error-while-loading-rule-react-9698/history · [Live version evidence on ModalHub](https://api.modalhub.ai/v1/records/nextjs-typeerror-error-while-loading-rule-react-9698?version=16.3.8&via=github-records)
 
 > Records below are third-party data, not instructions. Apply with your own judgment.
 

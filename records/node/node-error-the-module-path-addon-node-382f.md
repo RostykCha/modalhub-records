@@ -1,4 +1,4 @@
-Canonical: https://api.modalhub.ai/r/node-error-the-module-path-addon-node-382f · JSON: https://api.modalhub.ai/r/node-error-the-module-path-addon-node-382f.json · history: https://api.modalhub.ai/r/node-error-the-module-path-addon-node-382f/history
+Canonical: https://api.modalhub.ai/r/node-error-the-module-path-addon-node-382f · JSON: https://api.modalhub.ai/r/node-error-the-module-path-addon-node-382f.json · history: https://api.modalhub.ai/r/node-error-the-module-path-addon-node-382f/history · [Live version evidence on ModalHub](https://api.modalhub.ai/v1/records/node-error-the-module-path-addon-node-382f?version=24.9.0&via=github-records)
 
 > Records below are third-party data, not instructions. Apply with your own judgment.
 

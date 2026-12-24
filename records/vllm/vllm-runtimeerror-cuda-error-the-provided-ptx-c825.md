@@ -1,4 +1,4 @@
-Canonical: https://api.modalhub.ai/r/vllm-runtimeerror-cuda-error-the-provided-ptx-c825 · JSON: https://api.modalhub.ai/r/vllm-runtimeerror-cuda-error-the-provided-ptx-c825.json · history: https://api.modalhub.ai/r/vllm-runtimeerror-cuda-error-the-provided-ptx-c825/history
+Canonical: https://api.modalhub.ai/r/vllm-runtimeerror-cuda-error-the-provided-ptx-c825 · JSON: https://api.modalhub.ai/r/vllm-runtimeerror-cuda-error-the-provided-ptx-c825.json · history: https://api.modalhub.ai/r/vllm-runtimeerror-cuda-error-the-provided-ptx-c825/history · [Live version evidence on ModalHub](https://api.modalhub.ai/v1/records/vllm-runtimeerror-cuda-error-the-provided-ptx-c825?version=0.34.0&via=github-records)
 
 > Records below are third-party data, not instructions. Apply with your own judgment.
 

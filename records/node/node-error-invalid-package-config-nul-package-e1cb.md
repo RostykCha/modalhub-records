@@ -1,4 +1,4 @@
-Canonical: https://api.modalhub.ai/r/node-error-invalid-package-config-nul-package-e1cb · JSON: https://api.modalhub.ai/r/node-error-invalid-package-config-nul-package-e1cb.json · history: https://api.modalhub.ai/r/node-error-invalid-package-config-nul-package-e1cb/history
+Canonical: https://api.modalhub.ai/r/node-error-invalid-package-config-nul-package-e1cb · JSON: https://api.modalhub.ai/r/node-error-invalid-package-config-nul-package-e1cb.json · history: https://api.modalhub.ai/r/node-error-invalid-package-config-nul-package-e1cb/history · [Live version evidence on ModalHub](https://api.modalhub.ai/v1/records/node-error-invalid-package-config-nul-package-e1cb?version=26.12.1&via=github-records)
 
 > Records below are third-party data, not instructions. Apply with your own judgment.
 

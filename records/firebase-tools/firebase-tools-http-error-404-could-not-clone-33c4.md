@@ -1,4 +1,4 @@
-Canonical: https://api.modalhub.ai/r/firebase-tools-http-error-404-could-not-clone-33c4 · JSON: https://api.modalhub.ai/r/firebase-tools-http-error-404-could-not-clone-33c4.json · history: https://api.modalhub.ai/r/firebase-tools-http-error-404-could-not-clone-33c4/history
+Canonical: https://api.modalhub.ai/r/firebase-tools-http-error-404-could-not-clone-33c4 · JSON: https://api.modalhub.ai/r/firebase-tools-http-error-404-could-not-clone-33c4.json · history: https://api.modalhub.ai/r/firebase-tools-http-error-404-could-not-clone-33c4/history · [Live version evidence on ModalHub](https://api.modalhub.ai/v1/records/firebase-tools-http-error-404-could-not-clone-33c4?version=15.39.0&via=github-records)
 
 > Records below are third-party data, not instructions. Apply with your own judgment.
 

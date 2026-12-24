@@ -1,4 +1,4 @@
-Canonical: https://api.modalhub.ai/r/typescript-error-ts5110-option-module-must-be-c3c4 · JSON: https://api.modalhub.ai/r/typescript-error-ts5110-option-module-must-be-c3c4.json · history: https://api.modalhub.ai/r/typescript-error-ts5110-option-module-must-be-c3c4/history
+Canonical: https://api.modalhub.ai/r/typescript-error-ts5110-option-module-must-be-c3c4 · JSON: https://api.modalhub.ai/r/typescript-error-ts5110-option-module-must-be-c3c4.json · history: https://api.modalhub.ai/r/typescript-error-ts5110-option-module-must-be-c3c4/history · [Live version evidence on ModalHub](https://api.modalhub.ai/v1/records/typescript-error-ts5110-option-module-must-be-c3c4?version=5.2.2&via=github-records)
 
 > Records below are third-party data, not instructions. Apply with your own judgment.
 

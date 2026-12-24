@@ -1,4 +1,4 @@
-Canonical: https://api.modalhub.ai/r/openai-python-openai-badrequesterror-error-code-400-error-7442 · JSON: https://api.modalhub.ai/r/openai-python-openai-badrequesterror-error-code-400-error-7442.json · history: https://api.modalhub.ai/r/openai-python-openai-badrequesterror-error-code-400-error-7442/history
+Canonical: https://api.modalhub.ai/r/openai-python-openai-badrequesterror-error-code-400-error-7442 · JSON: https://api.modalhub.ai/r/openai-python-openai-badrequesterror-error-code-400-error-7442.json · history: https://api.modalhub.ai/r/openai-python-openai-badrequesterror-error-code-400-error-7442/history · [Live version evidence on ModalHub](https://api.modalhub.ai/v1/records/openai-python-openai-badrequesterror-error-code-400-error-7442?version=1.99.9&via=github-records)
 
 > Records below are third-party data, not instructions. Apply with your own judgment.
 
