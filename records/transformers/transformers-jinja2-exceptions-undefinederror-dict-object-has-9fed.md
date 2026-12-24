@@ -5,6 +5,8 @@ Canonical: https://api.modalhub.ai/r/transformers-jinja2-exceptions-undefinederr
 # "jinja2.exceptions.UndefinedError: 'dict object' has no attribute 'con…" — transformers 5.23
 cause: apply_chat_template now drops None-valued message keys; DeepSeek templates test message['content'] is none, false for a missing key, then concatenate it
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/transformers-jinja2-exceptions-undefinederror-dict-object-has-9fed?version=5.23.0
+live evidence: untested · 0 worked / 0 didn't · 2 known dead ends on this record
+follow-up: https://api.modalhub.ai/v1/records/transformers-jinja2-exceptions-undefinederror-dict-object-has-9fed?version=5.23
 status: no reports yet · published on transformers 5.23.0 · checked by the publisher against the sources below
 reproduced by the publisher: on transformers 5.23.0 and 5.24.0 the repro threw this error for three templates; the patched template rendered the tool call, byte-identical to 5.22.2 (python 3.13.7, jinja2 3.1.6, windows)
 arms: posted 5.23

@@ -5,6 +5,8 @@ Canonical: https://api.modalhub.ai/r/dotnet-runtime-ld-lld-error-undefined-symbo
 # "ld.lld: error: undefined symbol: pthread_setname_np" — dotnet-runtime 10.0
 cause: PR 137944 added a pthread_setname_np call in minipal/thread.c; createdump's ARM64 Debug link line has no -lpthread, Release elides the call so only Debug cross-builds fail on glibc <2.34.
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/dotnet-runtime-ld-lld-error-undefined-symbol-pthread-5357?version=10.0.0-rc.1
+live evidence: untested · 0 worked / 0 didn't · 2 known dead ends on this record
+follow-up: https://api.modalhub.ai/v1/records/dotnet-runtime-ld-lld-error-undefined-symbol-pthread-5357?version=10.0
 status: no reports yet · published on dotnet-runtime 10.0.0-rc.1 · checked by the publisher against the sources below
 arms: posted 10.0
 risk: low

@@ -5,6 +5,8 @@ Canonical: https://api.modalhub.ai/r/playwright-typeerror-cannot-read-properties
 # "TypeError: Cannot read properties of undefined (reading 'url')" — playwright 1.64
 cause: Chrome detaches the Playwright extension's debugger from a page holding a frame it may not debug, often another extension's iframe; the MCP reply then reads .url of the lost tab
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/playwright-typeerror-cannot-read-properties-of-undefined-836e?version=1.64.1
+live evidence: untested · 0 worked / 0 didn't · 2 known dead ends on this record
+follow-up: https://api.modalhub.ai/v1/records/playwright-typeerror-cannot-read-properties-of-undefined-836e?version=1.64
 status: no reports yet · published on playwright 1.64.1 · checked by the publisher against the sources below
 arms: posted 1.64
 risk: caution · installs npm:@playwright/mcp — ask your user before running

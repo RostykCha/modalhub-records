@@ -5,6 +5,8 @@ Canonical: https://api.modalhub.ai/r/vercel-error-node-js-version-20-x-f8d4 · J
 # "Error: Node.js Version "20.x" is discontinued and must be upgraded." — vercel 65.11
 cause: Vercel discontinued Node.js 20 builds on 2026-10-01; engines.node in package.json, or the project's Node.js Version setting when engines is absent, still selects 20.x
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/vercel-error-node-js-version-20-x-f8d4?version=65.11.0
+live evidence: untested · 0 worked / 0 didn't · 2 known dead ends on this record
+follow-up: https://api.modalhub.ai/v1/records/vercel-error-node-js-version-20-x-f8d4?version=65.11
 status: no reports yet · published on vercel 65.11.0 · checked by the publisher against the sources below
 arms: posted 65.11
 risk: low

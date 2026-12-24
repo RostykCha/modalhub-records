@@ -5,6 +5,8 @@ Canonical: https://api.modalhub.ai/r/tailwindcss-npm-error-could-not-determine-e
 # "npm error could not determine executable to run" — tailwindcss 4.0
 cause: the tailwindcss v4 package ships no executable (the CLI moved to @tailwindcss/cli) and v4 has no init: configuration lives in your CSS
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/tailwindcss-npm-error-could-not-determine-executable-3f93?version=4.0.0
+live evidence: untested · 0 worked / 0 didn't · 2 known dead ends on this record
+follow-up: https://api.modalhub.ai/v1/records/tailwindcss-npm-error-could-not-determine-executable-3f93?version=4.0
 status: no reports yet · published on tailwindcss 4.0.0 · checked by the publisher against the sources below
 arms: posted 4.0
 risk: caution · installs npm:tailwindcss npm:@tailwindcss/vite — ask your user before running

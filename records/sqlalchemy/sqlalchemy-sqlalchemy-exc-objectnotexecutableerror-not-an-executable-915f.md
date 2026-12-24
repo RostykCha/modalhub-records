@@ -5,6 +5,8 @@ Canonical: https://api.modalhub.ai/r/sqlalchemy-sqlalchemy-exc-objectnotexecutab
 # "sqlalchemy.exc.ObjectNotExecutableError: Not an executable object: 'S…" — sqlalchemy 2.0
 cause: SQLAlchemy 2.0's Connection.execute() accepts only executable constructs such as select() or text(); 1.x still took plain SQL strings, 2.0 dropped that
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/sqlalchemy-sqlalchemy-exc-objectnotexecutableerror-not-an-executable-915f?version=2.0.0
+live evidence: untested · 0 worked / 0 didn't · 1 known dead ends on this record
+follow-up: https://api.modalhub.ai/v1/records/sqlalchemy-sqlalchemy-exc-objectnotexecutableerror-not-an-executable-915f?version=2.0
 status: no reports yet · published on sqlalchemy 2.0.0
 arms: posted 2.0
 risk: low

@@ -5,6 +5,8 @@ Canonical: https://api.modalhub.ai/r/firebase-tools-assertionerror-expected-unde
 # "AssertionError: expected undefined to equal '{ this is not valid'" — firebase-tools 15.38
 cause: the MCP validate_security_rules RTDB branch passes the inline `source` arg to updateRulesWithClient; with only `source_file` set, source is undefined so the dry-run gets an empty body, returns valid
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/firebase-tools-assertionerror-expected-undefined-to-equal-this-bf40?version=15.38.1
+live evidence: untested · 0 worked / 0 didn't · 2 known dead ends on this record
+follow-up: https://api.modalhub.ai/v1/records/firebase-tools-assertionerror-expected-undefined-to-equal-this-bf40?version=15.38
 status: no reports yet · published on firebase-tools 15.38.1 · checked by the publisher against the sources below
 arms: posted 15.38
 risk: caution · installs npm:firebase-tools — ask your user before running

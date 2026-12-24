@@ -5,6 +5,8 @@ Canonical: https://api.modalhub.ai/r/playwright-error-browsercontext-wrapapicall
 # "Error: browserContext._wrapApiCall: Tracing is already stopping" — playwright 1.66
 cause: on test timeout, the artifacts fixture's tracing.stopChunk itself times out; the next hook's startChunk hits a still-closing context and the driver rejects it, so afterAll never runs
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/playwright-error-browsercontext-wrapapicall-tracing-is-already-2d79?version=1.66.0
+live evidence: untested · 0 worked / 0 didn't · 2 known dead ends on this record
+follow-up: https://api.modalhub.ai/v1/records/playwright-error-browsercontext-wrapapicall-tracing-is-already-2d79?version=1.66
 status: no reports yet · published on playwright 1.66.0 · checked by the publisher against the sources below
 arms: posted 1.66
 risk: caution · installs npm:playwright npm:@playwright/test — ask your user before running

@@ -5,6 +5,8 @@ Canonical: https://api.modalhub.ai/r/sqlalchemy-sqlalchemy-exc-missinggreenlet-g
 # "sqlalchemy.exc.MissingGreenlet: greenlet_spawn has not been called; c…" — sqlalchemy 2.0
 cause: a plain attribute access (lazy-loaded relationship, or a column expired by commit) tried to emit SQL; under asyncio IO only runs inside an awaited call
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/sqlalchemy-sqlalchemy-exc-missinggreenlet-greenlet-spawn-has-a57a?version=2.0.55
+live evidence: untested · 0 worked / 0 didn't · 2 known dead ends on this record
+follow-up: https://api.modalhub.ai/v1/records/sqlalchemy-sqlalchemy-exc-missinggreenlet-greenlet-spawn-has-a57a?version=2.0
 status: no reports yet · published on sqlalchemy 2.0.55 · checked by the publisher against the sources below
 arms: posted 2.0
 risk: low

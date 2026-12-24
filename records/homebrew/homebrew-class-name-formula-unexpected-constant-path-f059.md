@@ -6,6 +6,8 @@ Canonical: https://api.modalhub.ai/r/homebrew-class-name-formula-unexpected-cons
 seen as: class 98fmplayer < Formula ^~ unexpected constant path after `class`
 cause: brew create derives the Ruby class name from the URL basename by upper-casing the first letter; a digit-leading basename yields an illegal constant name, so the generated file fails to parse on load
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/homebrew-class-name-formula-unexpected-constant-path-f059?version=7.0.21
+live evidence: untested · 0 worked / 0 didn't · 3 known dead ends on this record
+follow-up: https://api.modalhub.ai/v1/records/homebrew-class-name-formula-unexpected-constant-path-f059?version=7.0
 status: no reports yet · published on homebrew 7.0.21 · checked by the publisher against the sources below
 arms: posted 7.0
 risk: low

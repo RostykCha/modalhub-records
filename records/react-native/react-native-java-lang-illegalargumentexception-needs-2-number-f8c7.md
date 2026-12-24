@@ -5,6 +5,8 @@ Canonical: https://api.modalhub.ai/r/react-native-java-lang-illegalargumentexcep
 # "java.lang.IllegalArgumentException: needs >= 2 number of colors" — react-native 0.84
 cause: processBackgroundImage validates only the conic case; a one-stop linear-gradient reaches android.graphics.LinearGradient#getShader, which throws and crashes the UI thread at draw
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/react-native-java-lang-illegalargumentexception-needs-2-number-f8c7?version=0.84.0
+live evidence: untested · 0 worked / 0 didn't · 2 known dead ends on this record
+follow-up: https://api.modalhub.ai/v1/records/react-native-java-lang-illegalargumentexception-needs-2-number-f8c7?version=0.84
 status: no reports yet · published on react-native 0.84.0 · checked by the publisher against the sources below
 arms: posted 0.84
 risk: low

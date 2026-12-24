@@ -5,6 +5,8 @@ Canonical: https://api.modalhub.ai/r/pnpm-error-err-pnpm-outdated-no-lockfile-7f
 # "Error: ERR_PNPM_OUTDATED_NO_LOCKFILE No lockfile in directory "<path>…" — pnpm 12.18
 cause: pnpm 12's Rust outdated reads only pnpm-lock.yaml and fails when it is absent, e.g. under lockfile: false, instead of falling back to the current lockfile install records, as pnpm 11 did
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/pnpm-error-err-pnpm-outdated-no-lockfile-7f86?version=12.18.0
+live evidence: untested · 0 worked / 0 didn't · 1 known dead ends on this record
+follow-up: https://api.modalhub.ai/v1/records/pnpm-error-err-pnpm-outdated-no-lockfile-7f86?version=12.18
 status: no reports yet · published on pnpm 12.18.0 · checked by the publisher against the sources below
 reproduced by the publisher: pnpm 12.18.0 outdated prints this error and exits 1; with packageManager pinned to 12.19.0 it prints the report table instead
 arms: posted 12.18

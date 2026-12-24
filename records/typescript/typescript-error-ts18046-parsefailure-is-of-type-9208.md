@@ -5,6 +5,8 @@ Canonical: https://api.modalhub.ai/r/typescript-error-ts18046-parsefailure-is-of
 # "error TS18046: 'parseFailure' is of type 'unknown'." — typescript 5.9
 cause: Strict checking treats caught values as unknown because code may throw strings or other non-Error values. The catch block reads message before narrowing the exception.
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/typescript-error-ts18046-parsefailure-is-of-type-9208?version=5.9.3
+live evidence: untested · 0 worked / 0 didn't · 0 known dead ends on this record
+follow-up: https://api.modalhub.ai/v1/records/typescript-error-ts18046-parsefailure-is-of-type-9208?version=5.9
 status: no reports yet · published on typescript 5.9.3 · checked by the publisher against the sources below
 reproduced by the publisher: TypeScript 5.9.3 reported only TS18046 for the removed lines in probe.ts. The added lines passed the same strict compiler checks.
 arms: posted 5.9

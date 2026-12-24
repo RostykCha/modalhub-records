@@ -6,6 +6,8 @@ Canonical: https://api.modalhub.ai/r/npm-npm-warn-install-scripts-n-packages-9d6
 seen as: npm warn install-scripts 2 packages had install scripts blocked because they are not covered by allowScripts:
 cause: npm 12 skips dependency preinstall/install/postinstall scripts unless the root package.json allowScripts policy approves the package; the install still exits 0
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/npm-npm-warn-install-scripts-n-packages-9d62?version=12.0.0
+live evidence: untested · 0 worked / 0 didn't · 2 known dead ends on this record
+follow-up: https://api.modalhub.ai/v1/records/npm-npm-warn-install-scripts-n-packages-9d62?version=12.0
 status: no reports yet · published on npm 12.0.0 · checked by the publisher against the sources below
 arms: posted 12.0
 risk: low

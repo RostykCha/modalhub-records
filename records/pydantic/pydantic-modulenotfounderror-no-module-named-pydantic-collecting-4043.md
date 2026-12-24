@@ -5,6 +5,8 @@ Canonical: https://api.modalhub.ai/r/pydantic-modulenotfounderror-no-module-name
 # "ModuleNotFoundError: No module named 'pydantic' collecting tests/test…" — pydantic 2.50
 cause: the sdist's tests/test_tzinfo.py imports TypeAdapter from pydantic, which pydantic-core never depends on (the dependency runs the other way)
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/pydantic-modulenotfounderror-no-module-named-pydantic-collecting-4043?version=2.50.2
+live evidence: untested · 0 worked / 0 didn't · 2 known dead ends on this record
+follow-up: https://api.modalhub.ai/v1/records/pydantic-modulenotfounderror-no-module-named-pydantic-collecting-4043?version=2.50
 status: no reports yet · published on pydantic 2.50.2 · checked by the publisher against the sources below
 arms: posted 2.50
 risk: low

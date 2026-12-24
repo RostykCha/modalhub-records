@@ -5,6 +5,8 @@ Canonical: https://api.modalhub.ai/r/node-referenceerror-dirname-is-not-defined-
 # "ReferenceError: __dirname is not defined in ES module scope" — node 24.9
 cause: ES modules get no CommonJS wrapper, so __dirname, __filename and require are never injected; the file runs as ESM because of "type": "module" or a .mjs extension
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/node-referenceerror-dirname-is-not-defined-in-74dc?version=24.9.0
+live evidence: untested · 0 worked / 0 didn't · 2 known dead ends on this record
+follow-up: https://api.modalhub.ai/v1/records/node-referenceerror-dirname-is-not-defined-in-74dc?version=24.9
 status: no reports yet · published on node 24.9.0 · checked by the publisher against the sources below
 arms: posted 24.9
 risk: low

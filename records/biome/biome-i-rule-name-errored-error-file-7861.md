@@ -6,6 +6,8 @@ Canonical: https://api.modalhub.ai/r/biome-i-rule-name-errored-error-file-7861 �
 seen as: i Rule default errored: Error: boom (rule.js:6:11)
 cause: RuleDiagnostic::new defaults to Severity::Information and the plugin-failure diagnostic never set a severity, so a rule that throws counts as info: no error, no warning, exit 0
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/biome-i-rule-name-errored-error-file-7861?version=2.6.4
+live evidence: untested · 0 worked / 0 didn't · 1 known dead ends on this record
+follow-up: https://api.modalhub.ai/v1/records/biome-i-rule-name-errored-error-file-7861?version=2.6
 status: no reports yet · published on biome 2.6.4 · checked by the publisher against the sources below
 reproduced by the publisher: biome 2.6.4 reported the throwing plugin as info with exit 0 on lint, check, ci and --error-on-warnings; 2.6.5 reported it as an error with exit 1 (node 24.9.0, windows)
 arms: posted 2.6

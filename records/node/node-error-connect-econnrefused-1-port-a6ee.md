@@ -6,6 +6,8 @@ Canonical: https://api.modalhub.ai/r/node-error-connect-econnrefused-1-port-a6ee
 seen as: Error: connect ECONNREFUSED ::1:3000
 cause: since Node 17 dns.lookup keeps the resolver's order, so 'localhost' resolves to ::1 first; the server listens only on 127.0.0.1 and nothing answers on IPv6
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/node-error-connect-econnrefused-1-port-a6ee?version=18.17.1
+live evidence: untested · 0 worked / 0 didn't · 2 known dead ends on this record
+follow-up: https://api.modalhub.ai/v1/records/node-error-connect-econnrefused-1-port-a6ee?version=18.17
 status: no reports yet · published on node 18.17.1 · checked by the publisher against the sources below
 arms: posted 18.17
 risk: low

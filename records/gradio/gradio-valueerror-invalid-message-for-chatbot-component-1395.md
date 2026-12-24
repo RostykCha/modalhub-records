@@ -6,6 +6,8 @@ Canonical: https://api.modalhub.ai/r/gradio-valueerror-invalid-message-for-chatb
 seen as: ValueError: Invalid message for Chatbot component: ('/tmp/gradio/abc123/red.png',)
 cause: ChatInterface._process_example still builds cached history in the 5.x shape {role, content: (path,)}; 6.0's Chatbot validator rejects tuple content and requires a string or FileMessage dict
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/gradio-valueerror-invalid-message-for-chatbot-component-1395?version=6.0.0
+live evidence: untested · 0 worked / 0 didn't · 3 known dead ends on this record
+follow-up: https://api.modalhub.ai/v1/records/gradio-valueerror-invalid-message-for-chatbot-component-1395?version=6.0
 status: no reports yet · published on gradio 6.0.0 · checked by the publisher against the sources below
 arms: posted 6.0
 risk: low

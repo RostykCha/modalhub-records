@@ -6,6 +6,8 @@ Canonical: https://api.modalhub.ai/r/vitest-environmentteardownerror-vitest-work
 seen as: EnvironmentTeardownError: [vitest-worker]: Closing rpc while "onAfterSuiteRun" was pending
 cause: vitest's rpcDone() uses Promise.all, which settles on first rejection; the worker tears down while coverage-v8's fire-and-forget onAfterSuiteRun is still pending, and its late rejection has no handler
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/vitest-environmentteardownerror-vitest-worker-closing-rpc-while-3897?version=5.1.0
+live evidence: untested · 0 worked / 0 didn't · 2 known dead ends on this record
+follow-up: https://api.modalhub.ai/v1/records/vitest-environmentteardownerror-vitest-worker-closing-rpc-while-3897?version=5.1
 status: no reports yet · published on vitest 5.1.0 · checked by the publisher against the sources below
 arms: posted 5.1
 risk: caution · installs npm:vitest — ask your user before running

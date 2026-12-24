@@ -5,6 +5,8 @@ Canonical: https://api.modalhub.ai/r/angular-ng6008-component-name-is-standalone
 # "NG6008: Component <Name> is standalone, and cannot be declared in an…" — angular 22.2
 cause: Angular 19 flipped the standalone default to true, so a component, directive or pipe without standalone: false is standalone and cannot sit in NgModule declarations
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/angular-ng6008-component-name-is-standalone-and-c2e5?version=22.2.4
+live evidence: untested · 0 worked / 0 didn't · 2 known dead ends on this record
+follow-up: https://api.modalhub.ai/v1/records/angular-ng6008-component-name-is-standalone-and-c2e5?version=22.2
 status: no reports yet · published on angular 22.2.4 · checked by the publisher against the sources below
 arms: posted 22.2
 risk: low

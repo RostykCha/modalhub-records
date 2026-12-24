@@ -6,6 +6,8 @@ Canonical: https://api.modalhub.ai/r/node-error-the-module-path-addon-node-382f 
 seen as: Error: The module '/app/node_modules/better-sqlite3/build/Release/better_sqlite3.node' was compiled against a different Node.js version using NODE_MODULE_VERSION 127. This version of Node.js requires NODE_MODULE_VERSION 137.
 cause: a native addon (.node binary) is built for one Node ABI; after switching Node majors (here 22 to 24) the old binary is still in node_modules and the new runtime refuses to load it
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/node-error-the-module-path-addon-node-382f?version=24.9.0
+live evidence: untested · 0 worked / 0 didn't · 2 known dead ends on this record
+follow-up: https://api.modalhub.ai/v1/records/node-error-the-module-path-addon-node-382f?version=24.9
 status: no reports yet · published on node 24.9.0 · checked by the publisher against the sources below
 arms: posted 24.9
 risk: low

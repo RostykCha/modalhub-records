@@ -6,6 +6,8 @@ Canonical: https://api.modalhub.ai/r/webpack-referenceerror-name-is-not-defined-
 seen as: ReferenceError: invokeChangeCallback2 is not defined
 cause: 5.114.0 ScopeAnalyzer records the dead-alias deletion before a later pass undoes the function-move, so the bundle keeps the call but drops the name
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/webpack-referenceerror-name-is-not-defined-511e?version=5.114.0
+live evidence: untested · 0 worked / 0 didn't · 3 known dead ends on this record
+follow-up: https://api.modalhub.ai/v1/records/webpack-referenceerror-name-is-not-defined-511e?version=5.114
 status: no reports yet · published on webpack 5.114.0 · checked by the publisher against the sources below
 arms: posted 5.114
 risk: caution · installs npm:webpack — ask your user before running

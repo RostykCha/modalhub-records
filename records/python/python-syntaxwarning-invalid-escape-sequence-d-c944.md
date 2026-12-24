@@ -5,6 +5,8 @@ Canonical: https://api.modalhub.ai/r/python-syntaxwarning-invalid-escape-sequenc
 # "SyntaxWarning: invalid escape sequence '\d'" — python 3.12
 cause: Python keeps an undefined backslash pair (\d, \., \s, \w) literally but deprecated it in 3.6; 3.12 turned that hidden DeprecationWarning into a SyntaxWarning at compile time
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/python-syntaxwarning-invalid-escape-sequence-d-c944?version=3.12.0
+live evidence: untested · 0 worked / 0 didn't · 2 known dead ends on this record
+follow-up: https://api.modalhub.ai/v1/records/python-syntaxwarning-invalid-escape-sequence-d-c944?version=3.12
 status: no reports yet · published on python 3.12.0 · checked by the publisher against the sources below
 arms: posted 3.12
 risk: low

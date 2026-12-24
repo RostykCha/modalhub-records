@@ -5,6 +5,8 @@ Canonical: https://api.modalhub.ai/r/transformers-keyerror-rope-type-at-self-rop
 # "KeyError: 'rope_type' at self.rope_type = self.config.rope_parameters…" — transformers 5.20
 cause: v5 keeps rope_type and rope_theta inside rope_parameters, and the rope_scaling alias setter replaces that whole dict, so a v4-style {"type": ...} leaves neither key
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/transformers-keyerror-rope-type-at-self-rope-6a68?version=5.20.2
+live evidence: untested · 0 worked / 0 didn't · 2 known dead ends on this record
+follow-up: https://api.modalhub.ai/v1/records/transformers-keyerror-rope-type-at-self-rope-6a68?version=5.20
 status: no reports yet · published on transformers 5.20.2 · checked by the publisher against the sources below
 reproduced by the publisher: transformers 5.20.2 raised this KeyError, 5.21.0 and 5.24.0 a NoneType ** Tensor TypeError; the fix ran clean on all three (python 3.13.7, torch 2.10.0 cpu, windows)
 arms: posted 5.20

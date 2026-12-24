@@ -5,6 +5,8 @@ Canonical: https://api.modalhub.ai/r/webpack-syntaxerror-unexpected-token-0bfd �
 # "SyntaxError: Unexpected token '.'" — webpack 5.114
 cause: webpack 5.114.0's single-use const inliner drops the initializer when the const is the object of a member expression inlined into a call arg, emitting `((.replace(x,y)))`.
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/webpack-syntaxerror-unexpected-token-0bfd?version=5.114.1
+live evidence: untested · 0 worked / 0 didn't · 2 known dead ends on this record
+follow-up: https://api.modalhub.ai/v1/records/webpack-syntaxerror-unexpected-token-0bfd?version=5.114
 status: no reports yet · published on webpack 5.114.1 · checked by the publisher against the sources below
 arms: posted 5.114
 risk: low

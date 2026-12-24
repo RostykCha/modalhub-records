@@ -5,6 +5,8 @@ Canonical: https://api.modalhub.ai/r/python-modulenotfounderror-no-module-named-
 # "ModuleNotFoundError: No module named 'imghdr'" — python 3.13
 cause: PEP 594 removed 19 'dead battery' modules from the 3.13 stdlib (imghdr, cgi, cgitb, telnetlib, pipes, crypt, audioop and more), all deprecated since 3.11
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/python-modulenotfounderror-no-module-named-imghdr-64c5?version=3.13
+live evidence: untested · 0 worked / 0 didn't · 2 known dead ends on this record
+follow-up: https://api.modalhub.ai/v1/records/python-modulenotfounderror-no-module-named-imghdr-64c5?version=3.13
 status: no reports yet · published on python 3.13 · checked by the publisher against the sources below
 arms: posted 3.13
 risk: caution · installs pypi:standard-imghdr — ask your user before running

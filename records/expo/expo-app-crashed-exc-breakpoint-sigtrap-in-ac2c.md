@@ -6,6 +6,8 @@ Canonical: https://api.modalhub.ai/r/expo-app-crashed-exc-breakpoint-sigtrap-in-
 seen as: MyApp crashed. EXC_BREAKPOINT (SIGTRAP) in _dispatch_assert_queue_fail on expo.modules.AsyncFunctionQueue
 cause: expo-file-system 58.0.15 calls @MainActor ExpoAppDelegateSubscriberRepository from the module queue in createBackgroundSession; Swift actor isolation traps on the first background URLSession
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/expo-app-crashed-exc-breakpoint-sigtrap-in-ac2c?version=58.0.15
+live evidence: untested · 0 worked / 0 didn't · 2 known dead ends on this record
+follow-up: https://api.modalhub.ai/v1/records/expo-app-crashed-exc-breakpoint-sigtrap-in-ac2c?version=58.0
 status: no reports yet · published on expo 58.0.15 · checked by the publisher against the sources below
 arms: posted 58.0
 risk: low

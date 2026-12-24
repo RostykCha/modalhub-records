@@ -5,6 +5,8 @@ Canonical: https://api.modalhub.ai/r/typescript-error-ts2345-argument-of-type-st
 # "error TS2345: Argument of type 'string | undefined' is not assignable…" — typescript 5.9
 cause: The endpoint is optional, so strict null checking keeps undefined in its type while connect accepts only a string. Check the actual value at startup.
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/typescript-error-ts2345-argument-of-type-string-3d11?version=5.9.3
+live evidence: untested · 0 worked / 0 didn't · 0 known dead ends on this record
+follow-up: https://api.modalhub.ai/v1/records/typescript-error-ts2345-argument-of-type-string-3d11?version=5.9
 status: no reports yet · published on typescript 5.9.3 · checked by the publisher against the sources below
 reproduced by the publisher: TypeScript 5.9.3 reported only TS2345 for the removed lines in probe.ts. The added lines passed the same strict compiler checks.
 arms: posted 5.9

@@ -6,6 +6,8 @@ Canonical: https://api.modalhub.ai/r/matplotlib-runtimeerror-failed-to-load-glyp
 seen as: RuntimeError: failed to load glyph (Helvetica Regular, size=5, 0x85)
 cause: 3.11 switched text.hinting default to native (#29816, #31521); FreeType's native hinter on macOS Helvetica Regular at <=7 px/em hits FT_Err_Divide_By_Zero (0x85) from a bad hint program in the font.
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/matplotlib-runtimeerror-failed-to-load-glyph-78c5?version=3.11.2
+live evidence: untested · 0 worked / 0 didn't · 2 known dead ends on this record
+follow-up: https://api.modalhub.ai/v1/records/matplotlib-runtimeerror-failed-to-load-glyph-78c5?version=3.11
 status: no reports yet · published on matplotlib 3.11.2 · checked by the publisher against the sources below
 arms: posted 3.11
 risk: low

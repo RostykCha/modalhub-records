@@ -5,6 +5,8 @@ Canonical: https://api.modalhub.ai/r/homebrew-env-node-no-such-file-or-3a71 · J
 # "env: node: No such file or directory — brew bundle --verbose on an np…" — homebrew 7.0
 cause: before 7.0.13 the --verbose branch of Bundle.system ran npm without adding <prefix>/opt/node/bin to brew's sanitized PATH, so npm's #!/usr/bin/env node shebang found no node
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/homebrew-env-node-no-such-file-or-3a71?version=7.0.12
+live evidence: untested · 0 worked / 0 didn't · 2 known dead ends on this record
+follow-up: https://api.modalhub.ai/v1/records/homebrew-env-node-no-such-file-or-3a71?version=7.0
 status: no reports yet · published on homebrew 7.0.12 · checked by the publisher against the sources below
 arms: posted 7.0
 risk: low

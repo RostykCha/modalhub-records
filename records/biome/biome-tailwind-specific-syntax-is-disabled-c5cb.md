@@ -5,6 +5,8 @@ Canonical: https://api.modalhub.ai/r/biome-tailwind-specific-syntax-is-disabled-
 # "Tailwind-specific syntax is disabled." — biome 2.3
 cause: Biome 2.3's CSS parser rejects Tailwind v4 at-rules (@theme, @apply, @plugin, @custom-variant) unless css.parser.tailwindDirectives is on; it is off by default
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/biome-tailwind-specific-syntax-is-disabled-c5cb?version=2.3.0
+live evidence: untested · 0 worked / 0 didn't · 2 known dead ends on this record
+follow-up: https://api.modalhub.ai/v1/records/biome-tailwind-specific-syntax-is-disabled-c5cb?version=2.3
 status: no reports yet · published on biome 2.3.0 · checked by the publisher against the sources below
 arms: posted 2.3
 risk: low

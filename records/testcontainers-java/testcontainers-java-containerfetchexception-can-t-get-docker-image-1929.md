@@ -6,6 +6,8 @@ Canonical: https://api.modalhub.ai/r/testcontainers-java-containerfetchexception
 seen as: ContainerFetchException: Can't get Docker image: RemoteDockerImage(imageName=my-app:test, ...)
 cause: with Ryuk disabled on Docker 29's containerd image store, the reaper's image prune deletes leases of in-flight classic builds, breaking concurrent ImageFromDockerfile builds
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/testcontainers-java-containerfetchexception-can-t-get-docker-image-1929?version=2.0.5
+live evidence: untested · 0 worked / 0 didn't · 2 known dead ends on this record
+follow-up: https://api.modalhub.ai/v1/records/testcontainers-java-containerfetchexception-can-t-get-docker-image-1929?version=2.0
 status: no reports yet · published on testcontainers-java 2.0.5 · checked by the publisher against the sources below
 arms: posted 2.0
 risk: low

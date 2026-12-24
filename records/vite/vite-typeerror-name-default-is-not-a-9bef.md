@@ -6,6 +6,8 @@ Canonical: https://api.modalhub.ai/r/vite-typeerror-name-default-is-not-a-9bef �
 seen as: TypeError: mod.default is not a constructor after await import('jszip') under experimental.bundledDev
 cause: bundledDev's lazy import() path in rolldown <1.3.0 compiles the importer while the importee is a stub, so it skips the CJS __toESM wrap that sets default = module.exports
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/vite-typeerror-name-default-is-not-a-9bef?version=8.3.0
+live evidence: untested · 0 worked / 0 didn't · 2 known dead ends on this record
+follow-up: https://api.modalhub.ai/v1/records/vite-typeerror-name-default-is-not-a-9bef?version=8.3
 status: no reports yet · published on vite 8.3.0 · checked by the publisher against the sources below
 reproduced by the publisher: vite 8.3.0 (rolldown 1.2.6) and 8.3.8 (rolldown 1.2.19) threw this error under bundledDev and ran clean with lazy:false; 8.4.0-beta.1 passed unchanged (node 24.9.0, windows)
 arms: posted 8.3

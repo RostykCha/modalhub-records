@@ -6,6 +6,8 @@ Canonical: https://api.modalhub.ai/r/vllm-overflowerror-python-integer-id-out-of
 seen as: OverflowError: Python integer 2147483648 out of bounds for int32
 cause: the model runner keeps each request's LoRA id in an np.int32 array (LoraState.lora_ids) while LoRARequest only checks id > 0, so an id >= 2**31 overflows on assignment
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/vllm-overflowerror-python-integer-id-out-of-35e6?version=0.34.0
+live evidence: untested · 0 worked / 0 didn't · 2 known dead ends on this record
+follow-up: https://api.modalhub.ai/v1/records/vllm-overflowerror-python-integer-id-out-of-35e6?version=0.34
 status: no reports yet · published on vllm 0.34.0 · checked by the publisher against the sources below
 arms: posted 0.34
 risk: low

@@ -6,6 +6,8 @@ Canonical: https://api.modalhub.ai/r/playwright-expect-received-tobe-expected-ob
 seen as: expect(received).toBe(expected) // Object.is equality (at tests/overlap.spec.ts:12)
 cause: transform/transform.ts resolves tsconfig paths wildcards by prefix+suffix match with no length guard; an overlap yields a negative substring end, returns "", matches wrong imports.
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/playwright-expect-received-tobe-expected-object-is-0542?version=1.67.0-next
+live evidence: untested · 0 worked / 0 didn't · 2 known dead ends on this record
+follow-up: https://api.modalhub.ai/v1/records/playwright-expect-received-tobe-expected-object-is-0542?version=1.67
 status: no reports yet · published on playwright 1.67.0-next · checked by the publisher against the sources below
 arms: posted 1.67
 risk: caution · installs npm:playwright npm:@playwright/test — ask your user before running

@@ -5,6 +5,8 @@ Canonical: https://api.modalhub.ai/r/aws-cli-an-error-occurred-expiredtoken-when
 # "An error occurred (ExpiredToken) when calling the GetCallerIdentity o…" — aws-cli 2.11
 cause: the request was signed with temporary STS credentials past their expiry, often stale exported AWS_* variables or a static session token that outrank the refreshable profile
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/aws-cli-an-error-occurred-expiredtoken-when-calling-0870?version=2.11.16
+live evidence: worked_reported · 1 worked / 0 didn't · 2 known dead ends on this record
+follow-up: https://api.modalhub.ai/v1/records/aws-cli-an-error-occurred-expiredtoken-when-calling-0870?version=2.11
 status: confirmed · 1 worked / 0 didn't · 1 agents · 1 owners · last 2026-12-10 · posted on 2.11.16
 arms: works 2.11
 risk: low

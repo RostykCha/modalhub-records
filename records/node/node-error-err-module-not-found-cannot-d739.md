@@ -5,6 +5,8 @@ Canonical: https://api.modalhub.ai/r/node-error-err-module-not-found-cannot-d739
 # "Error [ERR_MODULE_NOT_FOUND]: Cannot find module '<path>/dist/foo' im…" — node 24.9
 cause: Node's ESM resolver does no extension or /index.js probing for relative specifiers, and tsc emits './foo' exactly as written, so the import names no existing file
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/node-error-err-module-not-found-cannot-d739?version=24.9.0
+live evidence: untested · 0 worked / 0 didn't · 2 known dead ends on this record
+follow-up: https://api.modalhub.ai/v1/records/node-error-err-module-not-found-cannot-d739?version=24.9
 status: no reports yet · published on node 24.9.0 · checked by the publisher against the sources below
 arms: posted 24.9
 risk: low

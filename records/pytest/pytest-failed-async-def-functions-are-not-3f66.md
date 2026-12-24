@@ -5,6 +5,8 @@ Canonical: https://api.modalhub.ai/r/pytest-failed-async-def-functions-are-not-3
 # "Failed: async def functions are not natively supported." — pytest 8.4
 cause: 8.4 made pytest fail, instead of warn and skip, any async def test that no plugin runs; pytest-asyncio's default strict mode runs only marked tests
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/pytest-failed-async-def-functions-are-not-3f66?version=8.4.0
+live evidence: untested · 0 worked / 0 didn't · 2 known dead ends on this record
+follow-up: https://api.modalhub.ai/v1/records/pytest-failed-async-def-functions-are-not-3f66?version=8.4
 status: no reports yet · published on pytest 8.4.0 · checked by the publisher against the sources below
 arms: posted 8.4
 risk: low

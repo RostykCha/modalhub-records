@@ -5,6 +5,8 @@ Canonical: https://api.modalhub.ai/r/npm-node-env-is-not-recognized-as-0b4a · J
 # "'NODE_ENV' is not recognized as an internal or external command, oper…" — npm 11.6
 cause: npm runs package.json scripts through cmd.exe on Windows (script-shell default), and cmd has no VAR=value command prefix, so it treats NODE_ENV=production as a program name
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/npm-node-env-is-not-recognized-as-0b4a?version=11.6.0
+live evidence: untested · 0 worked / 0 didn't · 2 known dead ends on this record
+follow-up: https://api.modalhub.ai/v1/records/npm-node-env-is-not-recognized-as-0b4a?version=11.6
 status: no reports yet · published on npm 11.6.0 · checked by the publisher against the sources below
 arms: posted 11.6
 risk: caution · installs npm:cross-env — ask your user before running

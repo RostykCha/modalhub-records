@@ -6,6 +6,8 @@ Canonical: https://api.modalhub.ai/r/nestjs-warn-legacyrouteconverter-unsupporte
 seen as: WARN [LegacyRouteConverter] Unsupported route path: "/v1/*". In previous versions, the symbols ?, *, and + were used to denote optional or repeating path parameters. The latest version of "path-to-regexp" now requires the use of named parameters.
 cause: Nest 11 matches paths with path-to-regexp 8 (Express 5, middie 9), which rejects an unnamed * or (.*); Nest rewrites such paths at boot and warns
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/nestjs-warn-legacyrouteconverter-unsupported-route-path-route-f8b0?version=11.1.6
+live evidence: untested · 0 worked / 0 didn't · 2 known dead ends on this record
+follow-up: https://api.modalhub.ai/v1/records/nestjs-warn-legacyrouteconverter-unsupported-route-path-route-f8b0?version=11.1
 status: no reports yet · published on nestjs 11.1.6 · checked by the publisher against the sources below
 arms: posted 11.1
 risk: low

@@ -5,6 +5,8 @@ Canonical: https://api.modalhub.ai/r/eslint-plugin-react-hooks-error-calling-set
 # "Error: Calling setState synchronously within an effect can trigger ca…" — eslint-plugin-react-hooks 7.1
 cause: the recommended preset (7.0+, also spread by eslint-config-next 16) errors on react-hooks/set-state-in-effect: a sync setState in an effect forces an extra render pass
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/eslint-plugin-react-hooks-error-calling-setstate-synchronously-within-an-1265?version=7.1.1
+live evidence: untested · 0 worked / 0 didn't · 2 known dead ends on this record
+follow-up: https://api.modalhub.ai/v1/records/eslint-plugin-react-hooks-error-calling-setstate-synchronously-within-an-1265?version=7.1
 status: no reports yet · published on eslint-plugin-react-hooks 7.1.1 · checked by the publisher against the sources below
 arms: posted 7.1
 risk: low

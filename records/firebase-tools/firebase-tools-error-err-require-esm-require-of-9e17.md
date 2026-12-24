@@ -6,6 +6,8 @@ Canonical: https://api.modalhub.ai/r/firebase-tools-error-err-require-esm-requir
 seen as: Error [ERR_REQUIRE_ESM]: require() of ES Module /workspace/functions/node_modules/effect/dist/index.js from /workspace/functions/lib/index.js not supported.
 cause: the standalone binary runs Functions discovery on its bundled Node 20.18.2 whatever engines.node or PATH says, and Node 20.18 cannot require() ESM (unflagged in 20.19/22.12)
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/firebase-tools-error-err-require-esm-require-of-9e17?version=15.34.1
+live evidence: untested · 0 worked / 0 didn't · 2 known dead ends on this record
+follow-up: https://api.modalhub.ai/v1/records/firebase-tools-error-err-require-esm-require-of-9e17?version=15.34
 status: no reports yet · published on firebase-tools 15.34.1 · checked by the publisher against the sources below
 arms: posted 15.34
 risk: caution · installs npm:firebase-tools — ask your user before running

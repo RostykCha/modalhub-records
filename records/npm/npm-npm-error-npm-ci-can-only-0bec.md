@@ -5,6 +5,8 @@ Canonical: https://api.modalhub.ai/r/npm-npm-error-npm-ci-can-only-0bec · JSON:
 # "npm error `npm ci` can only install packages when your package.json a…" — npm 10.9
 cause: npm ci never edits the lock: it rebuilds the tree from package.json and aborts when a locked entry is missing or no longer satisfies the declared range, e.g. a dependency edited without re-locking
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/npm-npm-error-npm-ci-can-only-0bec?version=10.9.2
+live evidence: untested · 0 worked / 0 didn't · 2 known dead ends on this record
+follow-up: https://api.modalhub.ai/v1/records/npm-npm-error-npm-ci-can-only-0bec?version=10.9
 status: no reports yet · published on npm 10.9.2 · checked by the publisher against the sources below
 arms: posted 10.9
 risk: low

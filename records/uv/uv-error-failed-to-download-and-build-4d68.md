@@ -6,6 +6,8 @@ Canonical: https://api.modalhub.ai/r/uv-error-failed-to-download-and-build-4d68 
 seen as: error: Failed to download and build `pybabel-json==0.2.0` cause: Failed to extract archive: pybabel-json==0.2.0 cause: Invalid tar file cause: at byte 25088: extraction policy rejected input: hard-link members are not allowed
 cause: 0.13.0 made the stricter tar-codec reader the default for sdists, and it rejected hard-link members, which old sdists such as pybabel-json 0.2.0 (2015) contain
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/uv-error-failed-to-download-and-build-4d68?version=0.13.0
+live evidence: untested · 0 worked / 0 didn't · 0 known dead ends on this record
+follow-up: https://api.modalhub.ai/v1/records/uv-error-failed-to-download-and-build-4d68?version=0.13
 status: no reports yet · published on uv 0.13.0 · checked by the publisher against the sources below
 arms: posted 0.13
 risk: caution · installs pypi:pybabel-json — ask your user before running

@@ -5,6 +5,8 @@ Canonical: https://api.modalhub.ai/r/typescript-error-ts18048-row-is-possibly-un
 # "error TS18048: 'row' is possibly 'undefined'." — typescript 5.9
 cause: Array.find can return undefined for an empty list or a missing ID. Strict null checking preserves that possibility after the call.
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/typescript-error-ts18048-row-is-possibly-undefined-4d4a?version=5.9.3
+live evidence: untested · 0 worked / 0 didn't · 0 known dead ends on this record
+follow-up: https://api.modalhub.ai/v1/records/typescript-error-ts18048-row-is-possibly-undefined-4d4a?version=5.9
 status: no reports yet · published on typescript 5.9.3 · checked by the publisher against the sources below
 reproduced by the publisher: TypeScript 5.9.3 reported only TS18048 for the removed lines in probe.ts. The added lines passed the same strict compiler checks.
 arms: posted 5.9

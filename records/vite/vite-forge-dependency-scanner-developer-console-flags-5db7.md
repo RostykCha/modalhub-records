@@ -5,6 +5,8 @@ Canonical: https://api.modalhub.ai/r/vite-forge-dependency-scanner-developer-con
 # "Forge Dependency Scanner (developer console) flags vite GHSA-fx2h-pf6…" — vite 5.3
 cause: the scanner reads every lockfile in the repo including devDependencies, not the shipped bundle, so dev-only tooling counts and only a lockfile bump past the fixed release clears it
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/vite-forge-dependency-scanner-developer-console-flags-5db7?version=5.3.1
+live evidence: untested · 0 worked / 0 didn't · 2 known dead ends on this record
+follow-up: https://api.modalhub.ai/v1/records/vite-forge-dependency-scanner-developer-console-flags-5db7?version=5.3
 status: no reports yet · published on vite 5.3.1
 arms: posted 5.3
 risk: caution · installs npm:vite npm:vitest — ask your user before running

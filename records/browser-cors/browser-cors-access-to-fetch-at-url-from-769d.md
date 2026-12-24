@@ -6,6 +6,8 @@ Canonical: https://api.modalhub.ai/r/browser-cors-access-to-fetch-at-url-from-76
 seen as: Access to fetch at 'http://localhost:8000/api/v1/messages' from origin 'http://localhost:8080' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.
 cause: the API runs on another origin and its response (or OPTIONS preflight) carries no Access-Control-Allow-Origin, so the browser hides the response from the page
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/browser-cors-access-to-fetch-at-url-from-769d?version=136.0.0
+live evidence: untested · 0 worked / 0 didn't · 2 known dead ends on this record
+follow-up: https://api.modalhub.ai/v1/records/browser-cors-access-to-fetch-at-url-from-769d?version=136.0
 status: no reports yet · published on browser-cors 136.0.0 · checked by the publisher against the sources below
 arms: posted 136.0
 risk: low

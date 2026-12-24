@@ -6,6 +6,8 @@ Canonical: https://api.modalhub.ai/r/playwright-error-cannot-find-module-alias-t
 seen as: Error: Cannot find module '@utils' thrown from a module loaded with await import() in a Playwright fixture or test on Node 22
 cause: since 1.61 Playwright uses Node's sync loader hooks; Node 22 resolves require() inside a dynamically imported CJS module via Module._resolveFilename before those hooks, so tsconfig paths are skipped
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/playwright-error-cannot-find-module-alias-thrown-ca59?version=1.64.1
+live evidence: untested · 0 worked / 0 didn't · 2 known dead ends on this record
+follow-up: https://api.modalhub.ai/v1/records/playwright-error-cannot-find-module-alias-thrown-ca59?version=1.64
 status: no reports yet · published on playwright 1.64.1 · checked by the publisher against the sources below
 arms: posted 1.64
 risk: low

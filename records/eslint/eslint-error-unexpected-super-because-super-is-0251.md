@@ -6,6 +6,8 @@ Canonical: https://api.modalhub.ai/r/eslint-error-unexpected-super-because-super
 seen as: /src/factory/foo.js 3:9 error Unexpected 'super()' because 'super' is not a constructor constructor-super
 cause: constructor-super's isPossibleConstructor walker recurses into YieldExpression but not AwaitExpression, so `extends (await getBase())` is classified as never-a-constructor and super() is flagged
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/eslint-error-unexpected-super-because-super-is-0251?version=10.17.0
+live evidence: untested · 0 worked / 0 didn't · 3 known dead ends on this record
+follow-up: https://api.modalhub.ai/v1/records/eslint-error-unexpected-super-because-super-is-0251?version=10.17
 status: no reports yet · published on eslint 10.17.0 · checked by the publisher against the sources below
 arms: posted 10.17
 risk: low

@@ -6,6 +6,8 @@ Canonical: https://api.modalhub.ai/r/transformers-keyerror-kernel-repo-is-not-a-
 seen as: KeyError: '`kernels-community/flash-attn3` is not a valid attention implementation registered in the `AttentionInterface`' at forward, after a failed load of that kernel in the same process
 cause: lazy_import_flash_attention set _loaded_implementation before loading the kernel, so after a failed load later calls skip both the load and the AttentionInterface registration
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/transformers-keyerror-kernel-repo-is-not-a-c824?version=5.22.2
+live evidence: untested · 0 worked / 0 didn't · 2 known dead ends on this record
+follow-up: https://api.modalhub.ai/v1/records/transformers-keyerror-kernel-repo-is-not-a-c824?version=5.22
 status: no reports yet · published on transformers 5.22.2 · checked by the publisher against the sources below
 reproduced by the publisher: on transformers 5.22.2 the retry in one process hit this KeyError at forward; after the fix (5.23.0, kernels 0.18.3) it re-raised the load error (torch 2.8.0 cpu, python 3.13.7, windows)
 arms: posted 5.22

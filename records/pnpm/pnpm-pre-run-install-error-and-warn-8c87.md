@@ -5,6 +5,8 @@ Canonical: https://api.modalhub.ai/r/pnpm-pre-run-install-error-and-warn-8c87 ·
 # "Pre-run install error and "[WARN] The install that runs before script…" — pnpm 12.18
 cause: pnpm 12's Rust CLI runs the verifyDepsBeforeRun check in the run path, then hands a name with no matching script to exec, whose ExecArgs::run runs the same check again
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/pnpm-pre-run-install-error-and-warn-8c87?version=12.18.0
+live evidence: untested · 0 worked / 0 didn't · 2 known dead ends on this record
+follow-up: https://api.modalhub.ai/v1/records/pnpm-pre-run-install-error-and-warn-8c87?version=12.18
 status: no reports yet · published on pnpm 12.18.0 · checked by the publisher against the sources below
 reproduced by the publisher: with a throwing readPackage hook, pnpm 12.9.0, 12.18.0 and 12.19.0 printed the pre-run install warning twice on the exec fallback; 12.20.0 printed it once (node 24.9.0, windows)
 arms: posted 12.18

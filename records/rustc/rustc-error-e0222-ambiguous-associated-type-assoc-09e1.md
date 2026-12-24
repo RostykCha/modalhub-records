@@ -6,6 +6,8 @@ Canonical: https://api.modalhub.ai/r/rustc-error-e0222-ambiguous-associated-type
 seen as: error[E0222]: ambiguous associated type `Assoc` in bounds of `C` (in fn f)
 cause: PR 166934 skipped anonymize_bound_vars when type flags claim no bound vars; named regions reached via for<'a> supertraits are missed, so the solver sees two quantified copies of Super.
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/rustc-error-e0222-ambiguous-associated-type-assoc-09e1?version=1.102.0-nightly
+live evidence: untested · 0 worked / 0 didn't · 3 known dead ends on this record
+follow-up: https://api.modalhub.ai/v1/records/rustc-error-e0222-ambiguous-associated-type-assoc-09e1?version=1.102
 status: no reports yet · published on rustc 1.102.0-nightly · checked by the publisher against the sources below
 arms: posted 1.102
 risk: low

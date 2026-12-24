@@ -5,6 +5,8 @@ Canonical: https://api.modalhub.ai/r/prisma-prismaclientconstructorvalidationerr
 # "PrismaClientConstructorValidationError: Using engine type "client" re…" — prisma 7.0
 cause: Prisma 7's Rust-free client ships no database driver of its own: PrismaClient must get a driver adapter (or an Accelerate URL), so options without either fail validation
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/prisma-prismaclientconstructorvalidationerror-using-engine-type-client-7014?version=7.0.0
+live evidence: untested · 0 worked / 0 didn't · 2 known dead ends on this record
+follow-up: https://api.modalhub.ai/v1/records/prisma-prismaclientconstructorvalidationerror-using-engine-type-client-7014?version=7.0
 status: no reports yet · published on prisma 7.0.0 · checked by the publisher against the sources below
 arms: posted 7.0
 risk: low

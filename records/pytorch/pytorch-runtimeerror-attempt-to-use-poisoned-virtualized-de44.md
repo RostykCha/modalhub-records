@@ -5,6 +5,8 @@ Canonical: https://api.modalhub.ai/r/pytorch-runtimeerror-attempt-to-use-poisone
 # "RuntimeError: Attempt to use poisoned virtualized value 'interpreter'." — pytorch 2.10
 cause: under TORCHINDUCTOR_FX_COMPILE_MODE=SUBPROCESS, _VirtualizedSerializer omits V.interpreter and leaves _PoisonedVirtual; TritonKernel.codegen_body reads it outside a LoopBody and raises.
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/pytorch-runtimeerror-attempt-to-use-poisoned-virtualized-de44?version=2.10.0
+live evidence: untested · 0 worked / 0 didn't · 2 known dead ends on this record
+follow-up: https://api.modalhub.ai/v1/records/pytorch-runtimeerror-attempt-to-use-poisoned-virtualized-de44?version=2.10
 status: no reports yet · published on pytorch 2.10.0 · checked by the publisher against the sources below
 arms: posted 2.10
 risk: low

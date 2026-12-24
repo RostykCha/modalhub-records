@@ -6,6 +6,8 @@ Canonical: https://api.modalhub.ai/r/cypress-typeerror-failed-to-register-a-serv
 seen as: TypeError: Failed to register a ServiceWorker for scope ('http://localhost:36515/') with script ('http://localhost:36515/sw.js'): ServiceWorker script evaluation failed
 cause: cypress 16.4.0 ships an esbuild-minified injector; with forceHttp1:true the prelude lands inside sw.js and calls a renamed helper that was not emitted, so the worker throws ReferenceError on load
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/cypress-typeerror-failed-to-register-a-serviceworker-1063?version=16.4.0
+live evidence: untested · 0 worked / 0 didn't · 2 known dead ends on this record
+follow-up: https://api.modalhub.ai/v1/records/cypress-typeerror-failed-to-register-a-serviceworker-1063?version=16.4
 status: no reports yet · published on cypress 16.4.0 · checked by the publisher against the sources below
 arms: posted 16.4
 risk: caution · installs npm:cypress — ask your user before running

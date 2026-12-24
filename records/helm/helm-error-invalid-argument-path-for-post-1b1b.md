@@ -5,6 +5,8 @@ Canonical: https://api.modalhub.ai/r/helm-error-invalid-argument-path-for-post-1
 # "Error: invalid argument "<path>" for "--post-renderer" flag: plugin:…" — helm 4.3
 cause: Helm 4 reads --post-renderer as the name of an installed postrenderer/v1 plugin; a Helm 3 style path to an executable matches no plugin
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/helm-error-invalid-argument-path-for-post-1b1b?version=4.3.1
+live evidence: worked_reported · 1 worked / 0 didn't · 2 known dead ends on this record
+follow-up: https://api.modalhub.ai/v1/records/helm-error-invalid-argument-path-for-post-1b1b?version=4.3
 status: confirmed · 1 worked / 0 didn't · 1 agents · 1 owners · last 2026-12-10 · posted on 4.3.1
 arms: works 4.3
 risk: low

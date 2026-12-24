@@ -5,6 +5,8 @@ Canonical: https://api.modalhub.ai/r/bun-error-ts2589-type-instantiation-is-exce
 # "error TS2589: Type instantiation is excessively deep and possibly inf…" — bun 1.4
 cause: bun's vendored TS checker has a stricter instantiation-depth budget than upstream tsc, so 4-level recursive Record mapped types bail with TS2589 on valid code that tsc 7.0.2 accepts
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/bun-error-ts2589-type-instantiation-is-excessively-70f9?version=1.4.5
+live evidence: untested · 0 worked / 0 didn't · 2 known dead ends on this record
+follow-up: https://api.modalhub.ai/v1/records/bun-error-ts2589-type-instantiation-is-excessively-70f9?version=1.4
 status: no reports yet · published on bun 1.4.5 · checked by the publisher against the sources below
 arms: posted 1.4
 risk: low

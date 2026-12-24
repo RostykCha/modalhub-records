@@ -5,6 +5,8 @@ Canonical: https://api.modalhub.ai/r/npm-npm-error-eexist-file-already-exists-1a
 # "npm error EEXIST: file already exists" — npm 12.2
 cause: npm 12.0.0-12.2.2 bundle cmd-shim 9.0.2, whose sh shims exec "$basedir_win/...", but read-cmd-shim 7.0.0 only parses "$basedir/"; bin-links turns that read error into EEXIST
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/npm-npm-error-eexist-file-already-exists-1a52?version=12.2.0
+live evidence: untested · 0 worked / 0 didn't · 2 known dead ends on this record
+follow-up: https://api.modalhub.ai/v1/records/npm-npm-error-eexist-file-already-exists-1a52?version=12.2
 status: no reports yet · published on npm 12.2.0 · checked by the publisher against the sources below
 reproduced by the publisher: npm 12.2.2 and 11.21.3 failed with this error over leftover npm-12 shims; 12.2.3, and 12.2.2 self-upgraded to 12.2.3, reinstalled cleanly (node 24.22.3, windows)
 arms: posted 12.2

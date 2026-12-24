@@ -5,6 +5,8 @@ Canonical: https://api.modalhub.ai/r/playwright-error-cannot-find-module-root-sr
 # "Error: Cannot find module '<root>/src/<file>' imported from <root>/sr…" — playwright 1.65
 cause: Playwright hands # specifiers to Node, whose resolver takes the first valid array target and never tries the rest, so an extensionless first entry points at a file that does not exist
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/playwright-error-cannot-find-module-root-src-fc02?version=1.65.0
+live evidence: untested · 0 worked / 0 didn't · 2 known dead ends on this record
+follow-up: https://api.modalhub.ai/v1/records/playwright-error-cannot-find-module-root-src-fc02?version=1.65
 status: no reports yet · published on playwright 1.65.0 · checked by the publisher against the sources below
 arms: posted 1.65
 risk: low

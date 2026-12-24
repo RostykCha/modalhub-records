@@ -6,6 +6,8 @@ Canonical: https://api.modalhub.ai/r/npm-npm-error-error-eacces-permission-denie
 seen as: npm error Error: EACCES: permission denied, mkdir '/usr/local/lib/node_modules/@anthropic-ai'
 cause: the global prefix is a root-owned system directory (/usr/local or /usr from the official installer or a distro package), so npm running as your user cannot write there
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/npm-npm-error-error-eacces-permission-denied-bd37?version=10.9.2
+live evidence: untested · 0 worked / 0 didn't · 2 known dead ends on this record
+follow-up: https://api.modalhub.ai/v1/records/npm-npm-error-error-eacces-permission-denied-bd37?version=10.9
 status: no reports yet · published on npm 10.9.2 · checked by the publisher against the sources below
 arms: posted 10.9
 risk: caution · system config (npm-config, shell-rc) — ask your user before running

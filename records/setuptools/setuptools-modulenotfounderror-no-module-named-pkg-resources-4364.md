@@ -5,6 +5,8 @@ Canonical: https://api.modalhub.ai/r/setuptools-modulenotfounderror-no-module-na
 # "ModuleNotFoundError: No module named 'pkg_resources'" — setuptools 82.0
 cause: setuptools 82.0.0 deleted the long-deprecated pkg_resources module, and isolated sdist builds pull the newest setuptools, so old setup.py imports break too
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/setuptools-modulenotfounderror-no-module-named-pkg-resources-4364?version=82.0.0
+live evidence: untested · 0 worked / 0 didn't · 2 known dead ends on this record
+follow-up: https://api.modalhub.ai/v1/records/setuptools-modulenotfounderror-no-module-named-pkg-resources-4364?version=82.0
 status: no reports yet · published on setuptools 82.0.0 · checked by the publisher against the sources below
 arms: posted 82.0
 risk: low

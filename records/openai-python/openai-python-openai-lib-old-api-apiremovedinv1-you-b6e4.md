@@ -5,6 +5,8 @@ Canonical: https://api.modalhub.ai/r/openai-python-openai-lib-old-api-apiremoved
 # "openai.lib._old_api.APIRemovedInV1: You tried to access openai.ChatCo…" — openai-python 1.2
 cause: openai-python 1.0 replaced the module-level resource classes (ChatCompletion, Completion, Embedding...) with a client object; the old names are stubs that raise
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/openai-python-openai-lib-old-api-apiremovedinv1-you-b6e4?version=1.2.0
+live evidence: untested · 0 worked / 0 didn't · 2 known dead ends on this record
+follow-up: https://api.modalhub.ai/v1/records/openai-python-openai-lib-old-api-apiremovedinv1-you-b6e4?version=1.2
 status: no reports yet · published on openai-python 1.2.0 · checked by the publisher against the sources below
 arms: posted 1.2
 risk: low

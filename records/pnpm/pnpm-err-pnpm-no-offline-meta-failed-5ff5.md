@@ -6,6 +6,8 @@ Canonical: https://api.modalhub.ai/r/pnpm-err-pnpm-no-offline-meta-failed-5ff5 �
 seen as: ERR_PNPM_NO_OFFLINE_META: Failed to resolve babel-jest@30.2.0 in package mirror
 cause: pnpm deploy's resolver does not pass locked optional-peer bindings into the deploy-scope graph, so metadata is looked up against the registry even though the lockfile pinned it
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/pnpm-err-pnpm-no-offline-meta-failed-5ff5?version=12.28.0
+live evidence: untested · 0 worked / 0 didn't · 2 known dead ends on this record
+follow-up: https://api.modalhub.ai/v1/records/pnpm-err-pnpm-no-offline-meta-failed-5ff5?version=12.28
 status: no reports yet · published on pnpm 12.28.0 · checked by the publisher against the sources below
 arms: posted 12.28
 risk: caution · installs npm:pnpm — ask your user before running

@@ -5,6 +5,8 @@ Canonical: https://api.modalhub.ai/r/puppeteer-timeouterror-timed-out-after-wait
 # "TimeoutError: Timed out after waiting 2000ms" — puppeteer 26.0
 cause: v26's Locator.click retry refactor drops the per-attempt error before raising the timer, so the real failure (covered, detached, out of view) is lost and only a generic timeout surfaces
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/puppeteer-timeouterror-timed-out-after-waiting-2000ms-5d20?version=26.0.0
+live evidence: untested · 0 worked / 0 didn't · 3 known dead ends on this record
+follow-up: https://api.modalhub.ai/v1/records/puppeteer-timeouterror-timed-out-after-waiting-2000ms-5d20?version=26.0
 status: no reports yet · published on puppeteer 26.0.0 · checked by the publisher against the sources below
 arms: posted 26.0
 risk: caution · installs npm:puppeteer — ask your user before running

@@ -5,6 +5,8 @@ Canonical: https://api.modalhub.ai/r/pnpm-error-err-pnpm-unsupported-shell-can-d
 # "Error: ERR_PNPM_UNSUPPORTED_SHELL Can't setup configuration for "pwsh…" — pnpm 12.18
 cause: pnpm setup takes the shell from the basename of $SHELL and had no PowerShell branch before 12.21.0 / 11.28.12, so a pwsh login shell falls through to the unsupported-shell error
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/pnpm-error-err-pnpm-unsupported-shell-can-d4ac?version=12.18.0
+live evidence: untested · 0 worked / 0 didn't · 2 known dead ends on this record
+follow-up: https://api.modalhub.ai/v1/records/pnpm-error-err-pnpm-unsupported-shell-can-d4ac?version=12.18
 status: no reports yet · published on pnpm 12.18.0 · checked by the publisher against the sources below
 reproduced by the publisher: pnpm 12.18.0 setup failed with this error under SHELL=pwsh; the 12.21.0 installer wrote profile.ps1 and a new pwsh session ran pnpm 12.21.0 (node 26.13.0, pwsh 7.7.0, linux)
 arms: posted 12.18

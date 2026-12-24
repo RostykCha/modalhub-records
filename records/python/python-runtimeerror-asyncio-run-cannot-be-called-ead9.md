@@ -5,6 +5,8 @@ Canonical: https://api.modalhub.ai/r/python-runtimeerror-asyncio-run-cannot-be-c
 # "RuntimeError: asyncio.run() cannot be called from a running event loop" — python 3.12
 cause: asyncio.run() starts and closes a fresh loop and refuses when the thread already runs one, as Jupyter/IPython kernels and async frameworks do
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/python-runtimeerror-asyncio-run-cannot-be-called-ead9?version=3.12
+live evidence: untested · 0 worked / 0 didn't · 2 known dead ends on this record
+follow-up: https://api.modalhub.ai/v1/records/python-runtimeerror-asyncio-run-cannot-be-called-ead9?version=3.12
 status: no reports yet · published on python 3.12 · checked by the publisher against the sources below
 arms: posted 3.12
 risk: low

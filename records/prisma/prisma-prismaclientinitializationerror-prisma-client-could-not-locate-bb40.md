@@ -5,6 +5,8 @@ Canonical: https://api.modalhub.ai/r/prisma-prismaclientinitializationerror-pris
 # "PrismaClientInitializationError: Prisma Client could not locate the Q…" — prisma 5.22
 cause: prisma generate bundles query engines only for its binaryTargets (by default the build machine's), and the deploy runtime, e.g. AWS Lambda on Node 20+, needs the rhel-openssl-3.0.x engine
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/prisma-prismaclientinitializationerror-prisma-client-could-not-locate-bb40?version=5.22.0
+live evidence: untested · 0 worked / 0 didn't · 2 known dead ends on this record
+follow-up: https://api.modalhub.ai/v1/records/prisma-prismaclientinitializationerror-prisma-client-could-not-locate-bb40?version=5.22
 status: no reports yet · published on prisma 5.22.0 · checked by the publisher against the sources below
 arms: posted 5.22
 risk: low

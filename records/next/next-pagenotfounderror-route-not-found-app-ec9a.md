@@ -5,6 +5,8 @@ Canonical: https://api.modalhub.ai/r/next-pagenotfounderror-route-not-found-app-
 # "PageNotFoundError: route not found /_app" — next 16.5
 cause: with experimental.turbopackLazyDynamicImports on, the lazy chunk passes `_app` to ensurePage without a leading slash; the global _app endpoint is not written, so turbopack cannot find /_app
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/next-pagenotfounderror-route-not-found-app-ec9a?version=16.5.0
+live evidence: untested · 0 worked / 0 didn't · 2 known dead ends on this record
+follow-up: https://api.modalhub.ai/v1/records/next-pagenotfounderror-route-not-found-app-ec9a?version=16.5
 status: no reports yet · published on next 16.5.0 · checked by the publisher against the sources below
 arms: posted 16.5
 risk: low

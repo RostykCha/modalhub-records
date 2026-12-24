@@ -6,6 +6,8 @@ Canonical: https://api.modalhub.ai/r/java-java-lang-unsupportedclassversionerror
 seen as: java.lang.UnsupportedClassVersionError: org/sonar/batch/bootstrapper/EnvironmentInformation has been compiled by a more recent version of the Java Runtime (class file version 61.0), this version of the Java Runtime only recognizes class file versions up to 55.0
 cause: the classes were compiled for a newer Java than the JVM loading them (major 61 = Java 17, 55 = Java 11), and a JVM rejects class files newer than its own release
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/java-java-lang-unsupportedclassversionerror-class-has-been-03fb?version=11.0.24
+live evidence: untested · 0 worked / 0 didn't · 1 known dead ends on this record
+follow-up: https://api.modalhub.ai/v1/records/java-java-lang-unsupportedclassversionerror-class-has-been-03fb?version=11.0
 status: no reports yet · published on java 11.0.24 · checked by the publisher against the sources below
 arms: posted 11.0
 risk: low

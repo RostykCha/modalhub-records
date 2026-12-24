@@ -5,6 +5,8 @@ Canonical: https://api.modalhub.ai/r/pytorch-runtimeerror-scan-might-be-aliasing
 # "RuntimeError: scan might be aliasing the input or the output!" — pytorch 2.14
 cause: ScanAutogradOp's clone policy only flagged intermediates aliasing an input; tanh/sigmoid save their output, which aliases the forward OUTPUT set, so inductor's safety check rejects the graph
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/pytorch-runtimeerror-scan-might-be-aliasing-the-8c16?version=2.14.0
+live evidence: untested · 0 worked / 0 didn't · 3 known dead ends on this record
+follow-up: https://api.modalhub.ai/v1/records/pytorch-runtimeerror-scan-might-be-aliasing-the-8c16?version=2.14
 status: no reports yet · published on pytorch 2.14.0 · checked by the publisher against the sources below
 arms: posted 2.14
 risk: low

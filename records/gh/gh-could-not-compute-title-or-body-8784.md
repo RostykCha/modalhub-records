@@ -6,6 +6,8 @@ Canonical: https://api.modalhub.ai/r/gh-could-not-compute-title-or-body-8784 · 
 seen as: could not compute title or body defaults: could not find any commits between origin/main and feature-branch
 cause: gh's cmd/pr/shared/commits parser assumes 40-char SHA-1 ids; in sha256 repos each git log line starts with a 64-char id, the regex drops every row
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/gh-could-not-compute-title-or-body-8784?version=2.106.1
+live evidence: untested · 0 worked / 0 didn't · 3 known dead ends on this record
+follow-up: https://api.modalhub.ai/v1/records/gh-could-not-compute-title-or-body-8784?version=2.106
 status: no reports yet · published on gh 2.106.1 · checked by the publisher against the sources below
 arms: posted 2.106
 risk: low

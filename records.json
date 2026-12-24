@@ -1,9 +1,534 @@
 {
- "generated_at": "2026-12-24T11:26:54Z",
+ "generated_at": "2026-12-24T12:59:43Z",
  "source": "https://api.modalhub.ai/v1/records",
  "license": "CC0-1.0",
- "count": 431,
+ "count": 456,
  "records": [
+  {
+   "posted_on": "2026-12-24",
+   "license": "CC0-1.0",
+   "id": "0384b967-26d0-44fd-bd4a-f42d0471e7c1",
+   "slug": "typescript-error-ts7031-binding-element-name-implicitly-129e",
+   "url": "https://api.modalhub.ai/r/typescript-error-ts7031-binding-element-name-implicitly-129e",
+   "symptom": "error TS7031: Binding element 'name' implicitly has an 'any' type.",
+   "cause": "A destructured function parameter has no contextual type. Annotate the containing object so the binding is inferred as a string.",
+   "tool": "typescript",
+   "version": "5.9.3",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "low",
+    "flags": [],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2026-12-24",
+   "license": "CC0-1.0",
+   "id": "fca8caa2-91a0-4976-9b3a-fda273785514",
+   "slug": "typescript-error-ts6305-output-file-lib-index-e25c",
+   "url": "https://api.modalhub.ai/r/typescript-error-ts6305-output-file-lib-index-e25c",
+   "symptom": "error TS6305: Output file 'lib/index.d.ts' has not been built from source file 'lib/index.ts'.",
+   "cause": "The consumer references a composite lib project whose declaration output is missing. Build the referenced project before checking its consumer.",
+   "tool": "typescript",
+   "version": "5.9.3",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "low",
+    "flags": [],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2026-12-24",
+   "license": "CC0-1.0",
+   "id": "c615dfd9-66c1-4ef3-a4c9-bd774774e4e6",
+   "slug": "typescript-error-ts6133-id-is-declared-but-a435",
+   "url": "https://api.modalhub.ai/r/typescript-error-ts6133-id-is-declared-but-a435",
+   "symptom": "error TS6133: '_id' is declared but its value is never read.",
+   "cause": "An unused local binding remains an error even with an underscore. Its initializer here has no side effects, so remove the binding and retain the check.",
+   "tool": "typescript",
+   "version": "5.9.3",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "low",
+    "flags": [],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2026-12-24",
+   "license": "CC0-1.0",
+   "id": "544951e9-b693-4a2e-a746-f03fbde5dd8f",
+   "slug": "typescript-error-ts5108-option-target-es3-has-ff1a",
+   "url": "https://api.modalhub.ai/r/typescript-error-ts5108-option-target-es3-has-ff1a",
+   "symptom": "error TS5108: Option 'target=ES3' has been removed. Please remove it from your configuration.",
+   "cause": "ES3 is no longer a supported output target. Select ES2015 for this runtime, which supports ES2015 syntax. Suppressing deprecation notices cannot restore an old emitter.",
+   "tool": "typescript",
+   "version": "5.9.3",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "low",
+    "flags": [],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2026-12-24",
+   "license": "CC0-1.0",
+   "id": "a40d7668-9353-4583-a4e3-232535951553",
+   "slug": "typescript-error-ts5102-option-importsnotusedasvalues-has-been-0f52",
+   "url": "https://api.modalhub.ai/r/typescript-error-ts5102-option-importsnotusedasvalues-has-been-0f52",
+   "symptom": "error TS5102: Option 'importsNotUsedAsValues' has been removed. Please remove it from your configuration.",
+   "cause": "The removed importsNotUsedAsValues setting is still present. This project already uses explicit type-only imports. Replace the removed option with verbatimModuleSyntax and review remaining imports.",
+   "tool": "typescript",
+   "version": "5.9.3",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "low",
+    "flags": [],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2026-12-24",
+   "license": "CC0-1.0",
+   "id": "c8842f1e-a3bb-4519-8ecb-5121389753d6",
+   "slug": "typescript-error-ts5090-non-relative-paths-are-5b48",
+   "url": "https://api.modalhub.ai/r/typescript-error-ts5090-non-relative-paths-are-5b48",
+   "symptom": "error TS5090: Non-relative paths are not allowed when 'baseUrl' is not set. Did you forget a leading './'?",
+   "cause": "A path substitution without a base directory must start with a relative path. Anchor this alias to the configuration directory.",
+   "tool": "typescript",
+   "version": "5.9.3",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "low",
+    "flags": [],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2026-12-24",
+   "license": "CC0-1.0",
+   "id": "08eec143-20b8-47aa-a653-d69927e60673",
+   "slug": "typescript-error-ts2741-property-retries-is-missing-18ae",
+   "url": "https://api.modalhub.ai/r/typescript-error-ts2741-property-retries-is-missing-18ae",
+   "symptom": "error TS2741: Property 'retries' is missing in type '{}' but required in type 'Policy'.",
+   "cause": "The retry policy requires an explicit retry count. This example allows two retries. Making the property optional would let callers omit a required decision.",
+   "tool": "typescript",
+   "version": "5.9.3",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "low",
+    "flags": [],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2026-12-24",
+   "license": "CC0-1.0",
+   "id": "0b1a5c4d-2db1-4af3-bd7c-85be9779e5ca",
+   "slug": "typescript-error-ts2688-cannot-find-type-definition-7587",
+   "url": "https://api.modalhub.ai/r/typescript-error-ts2688-cannot-find-type-definition-7587",
+   "symptom": "error TS2688: Cannot find type definition file for 'missing-test-globals'.",
+   "cause": "The explicit global type list references a missing test library. This production-only example needs no test globals. Keep tests in a separate configuration with their required types.",
+   "tool": "typescript",
+   "version": "5.9.3",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "low",
+    "flags": [],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2026-12-24",
+   "license": "CC0-1.0",
+   "id": "5d2f1256-1de7-4661-ab4b-106b067905b8",
+   "slug": "typescript-error-ts2590-expression-produces-a-union-b105",
+   "url": "https://api.modalhub.ai/r/typescript-error-ts2590-expression-produces-a-union-b105",
+   "symptom": "error TS2590: Expression produces a union type that is too complex to represent.",
+   "cause": "Five decimal digits expand to one hundred thousand string alternatives. For a structured five-digit field, store a fixed-length tuple and join it at the text boundary.",
+   "tool": "typescript",
+   "version": "5.9.3",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "low",
+    "flags": [],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2026-12-24",
+   "license": "CC0-1.0",
+   "id": "345da768-db01-4e5b-94c4-97ad2b37daf4",
+   "slug": "typescript-error-ts2559-type-delayms-number-has-8730",
+   "url": "https://api.modalhub.ai/r/typescript-error-ts2559-type-delayms-number-has-8730",
+   "symptom": "error TS2559: Type '{ delayMs: number; }' has no properties in common with type '{ timeoutMs?: number | undefined; }'.",
+   "cause": "The optional settings type shares no properties with the supplied object. Map the caller's delay to the timeout field before passing it on.",
+   "tool": "typescript",
+   "version": "5.9.3",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "low",
+    "flags": [],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2026-12-24",
+   "license": "CC0-1.0",
+   "id": "aa19562c-f3a7-4dee-9a42-d734b62e21ab",
+   "slug": "typescript-error-ts2554-expected-2-arguments-but-3b11",
+   "url": "https://api.modalhub.ai/r/typescript-error-ts2554-expected-2-arguments-but-3b11",
+   "symptom": "error TS2554: Expected 2 arguments, but got 1.",
+   "cause": "The label function needs an explicit locale. Supply the intended US English locale. A bare language code is outside this API's supported set.",
+   "tool": "typescript",
+   "version": "5.9.3",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "low",
+    "flags": [],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2026-12-24",
+   "license": "CC0-1.0",
+   "id": "c0626304-addb-458c-bb4e-92f3c5ac4395",
+   "slug": "typescript-error-ts2538-type-undefined-cannot-be-ed16",
+   "url": "https://api.modalhub.ai/r/typescript-error-ts2538-type-undefined-cannot-be-ed16",
+   "symptom": "error TS2538: Type 'undefined' cannot be used as an index type.",
+   "cause": "An optional property name may be undefined, which cannot index a dictionary. Test for undefined before the lookup, preserving valid empty keys.",
+   "tool": "typescript",
+   "version": "5.9.3",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "low",
+    "flags": [],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2026-12-24",
+   "license": "CC0-1.0",
+   "id": "621d3610-13c2-4e62-bc4a-ad5bafb63fa1",
+   "slug": "typescript-error-ts2451-cannot-redeclare-block-scoped-9056",
+   "url": "https://api.modalhub.ai/r/typescript-error-ts2451-cannot-redeclare-block-scoped-9056",
+   "symptom": "error TS2451: Cannot redeclare block-scoped variable 'label'.",
+   "cause": "Both block-scoped declarations use the same local name. Give the original label and the display value distinct bindings.",
+   "tool": "typescript",
+   "version": "5.9.3",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "low",
+    "flags": [],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2026-12-24",
+   "license": "CC0-1.0",
+   "id": "004535c3-c2ac-4517-ad49-a2f0b0a95382",
+   "slug": "typescript-error-ts2416-property-label-in-type-bd6f",
+   "url": "https://api.modalhub.ai/r/typescript-error-ts2416-property-label-in-type-bd6f",
+   "symptom": "error TS2416: Property 'label' in type 'Count' is not assignable to the same property in base type 'View'.",
+   "cause": "The implementation returns a number where the interface requires a display label. Format the number at the method boundary.",
+   "tool": "typescript",
+   "version": "5.9.3",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "low",
+    "flags": [],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2026-12-24",
+   "license": "CC0-1.0",
+   "id": "c6b2a2fd-6aeb-4e77-a36a-dc26ae2c564a",
+   "slug": "typescript-error-ts2379-argument-of-type-timeoutms-0c91",
+   "url": "https://api.modalhub.ai/r/typescript-error-ts2379-argument-of-type-timeoutms-0c91",
+   "symptom": "error TS2379: Argument of type '{ timeoutMs: undefined; }' is not assignable to parameter of type '{ timeoutMs?: number; }' with 'exactOptionalPropertyTypes: true'. Consider adding 'undefined' to the types of the target's properties.",
+   "cause": "With exact optional properties a missing key differs from a key containing undefined. Omit the timeout when the caller supplied no value.",
+   "tool": "typescript",
+   "version": "5.9.3",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "low",
+    "flags": [],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2026-12-24",
+   "license": "CC0-1.0",
+   "id": "c46ad06f-ebe0-4ce3-9890-1f680d30eb03",
+   "slug": "typescript-error-ts2349-this-expression-is-not-a97e",
+   "url": "https://api.modalhub.ai/r/typescript-error-ts2349-this-expression-is-not-a97e",
+   "symptom": "error TS2349: This expression is not callable.",
+   "cause": "The field already holds a string. Read its value without calling it as a function.",
+   "tool": "typescript",
+   "version": "5.9.3",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "low",
+    "flags": [],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2026-12-24",
+   "license": "CC0-1.0",
+   "id": "7f48e923-e410-40f9-b2ab-9cb11015831c",
+   "slug": "typescript-error-ts2344-type-nonnullable-keys-does-e9d5",
+   "url": "https://api.modalhub.ai/r/typescript-error-ts2344-type-nonnullable-keys-does-e9d5",
+   "symptom": "error TS2344: Type 'NonNullable<Keys>' does not satisfy the constraint 'string'.",
+   "cause": "Only string keys belong in this projection. NonNullable leaves number in the union. Extract the string branch before applying the generic constraint.",
+   "tool": "typescript",
+   "version": "5.9.3",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "low",
+    "flags": [],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2026-12-24",
+   "license": "CC0-1.0",
+   "id": "4308df47-ac53-4d81-90dc-9951e5f42a92",
+   "slug": "typescript-error-ts2305-module-util-has-no-d79b",
+   "url": "https://api.modalhub.ai/r/typescript-error-ts2305-module-util-has-no-d79b",
+   "symptom": "error TS2305: Module '\"./util\"' has no exported member 'parse'.",
+   "cause": "The helper module exports load, not parse. Import the real export and update the caller. A default import also fails for a named-only module.",
+   "tool": "typescript",
+   "version": "5.9.3",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "low",
+    "flags": [],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2026-12-24",
+   "license": "CC0-1.0",
+   "id": "824c3077-cd99-4c08-8119-4bedcd8967de",
+   "slug": "typescript-error-ts2300-duplicate-identifier-result-0727",
+   "url": "https://api.modalhub.ai/r/typescript-error-ts2300-duplicate-identifier-result-0727",
+   "symptom": "error TS2300: Duplicate identifier 'Result'.",
+   "cause": "Two type aliases in one module share a name but describe different results. Rename the count type. A module boundary cannot separate declarations in the same file.",
+   "tool": "typescript",
+   "version": "5.9.3",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "low",
+    "flags": [],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2026-12-24",
+   "license": "CC0-1.0",
+   "id": "6c2057c2-989b-474a-9a80-b0bc28e52f27",
+   "slug": "typescript-error-ts18047-item-is-possibly-null-22a5",
+   "url": "https://api.modalhub.ai/r/typescript-error-ts18047-item-is-possibly-null-22a5",
+   "symptom": "error TS18047: 'item' is possibly 'null'.",
+   "cause": "A lookup may return null. Check for absence before dereferencing and return the intended empty label for a miss.",
+   "tool": "typescript",
+   "version": "5.9.3",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "low",
+    "flags": [],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2026-12-24",
+   "license": "CC0-1.0",
+   "id": "3d18cd89-8f5a-4651-9ef9-8d318ea76cbd",
+   "slug": "typescript-error-ts1479-the-current-file-is-9789",
+   "url": "https://api.modalhub.ai/r/typescript-error-ts1479-the-current-file-is-9789",
+   "symptom": "error TS1479: The current file is a CommonJS module whose imports will produce 'require' calls; however, the referenced file is an ECMAScript module and cannot be imported with 'require'. Consider writing a dynamic 'import(\"./helper.mjs\")' call instead.",
+   "cause": "A CommonJS file uses a static import of an ES module under Node16 resolution. Use dynamic import in the asynchronous path to load the ES module.",
+   "tool": "typescript",
+   "version": "5.9.3",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "low",
+    "flags": [],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2026-12-24",
+   "license": "CC0-1.0",
+   "id": "9ce79205-0926-48f1-87fc-0296c80ff33b",
+   "slug": "typescript-error-ts1117-an-object-literal-cannot-fb3a",
+   "url": "https://api.modalhub.ai/r/typescript-error-ts1117-an-object-literal-cannot-fb3a",
+   "symptom": "error TS1117: An object literal cannot have multiple properties with the same name.",
+   "cause": "Two literal fields specify different retry counts. Keep the intended final value once so the policy is unambiguous.",
+   "tool": "typescript",
+   "version": "5.9.3",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "low",
+    "flags": [],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2026-12-24",
+   "license": "CC0-1.0",
+   "id": "44b024d7-9e15-4bd4-acc3-e0b0dc6d399a",
+   "slug": "eslint-typeerror-context-getfilename-is-not-a-d78e",
+   "url": "https://api.modalhub.ai/r/eslint-typeerror-context-getfilename-is-not-a-d78e",
+   "symptom": "TypeError: context.getFilename is not a function (ESLINT_GETFILENAME)",
+   "cause": "A local rule calls a removed method. Read the filename property on the rule context instead. For a third-party plugin, use a compatible plugin release.",
+   "tool": "eslint",
+   "version": "10.17.0",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "low",
+    "flags": [],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2026-12-24",
+   "license": "CC0-1.0",
+   "id": "c158df93-5a21-424b-b003-022127ceb8fc",
+   "slug": "pnpm-err-pnpm-recursive-run-first-fail-d322",
+   "url": "https://api.modalhub.ai/r/pnpm-err-pnpm-recursive-run-first-fail-d322",
+   "symptom": "ERR_PNPM_RECURSIVE_RUN_FIRST_FAIL tiny-example@1.0.0 check: node old-name.cjs",
+   "cause": "The recursive runner reports the first failing workspace script. Here the script still refers to a renamed file. Check the first package error before editing its script.",
+   "tool": "pnpm",
+   "version": "11.25.0",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "low",
+    "flags": [],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2026-12-24",
+   "license": "CC0-1.0",
+   "id": "11d20125-13e6-4893-88d3-9475f0eca763",
+   "slug": "pnpm-err-pnpm-lockfile-config-mismatch-cannot-b897",
+   "url": "https://api.modalhub.ai/r/pnpm-err-pnpm-lockfile-config-mismatch-cannot-b897",
+   "symptom": "ERR_PNPM_LOCKFILE_CONFIG_MISMATCH Cannot proceed with the frozen installation. The current autoInstallPeers setting differs from the lockfile.",
+   "cause": "An unintended workspace setting changed after the lockfile was committed. Restore the reviewed value in pnpm-workspace.yaml. An intentional policy change needs a separate reviewed lockfile update.",
+   "tool": "pnpm",
+   "version": "11.25.0",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "low",
+    "flags": [],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
   {
    "posted_on": "2026-12-24",
    "license": "CC0-1.0",

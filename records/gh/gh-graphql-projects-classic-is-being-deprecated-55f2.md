@@ -6,6 +6,8 @@ Canonical: https://api.modalhub.ai/r/gh-graphql-projects-classic-is-being-deprec
 seen as: GraphQL: Projects (classic) is being deprecated in favor of the new Projects experience, see: https://github.blog/changelog/2024-05-23-sunset-notice-projects-classic/. (repository.issue.projectCards)
 cause: github.com shut down the classic Projects API, but older gh still requests projectCards by default (issue view before 2.71, pr view/edit before 2.73), so the query errors
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/gh-graphql-projects-classic-is-being-deprecated-55f2?version=2.45.0
+live evidence: untested · 0 worked / 0 didn't · 2 known dead ends on this record
+follow-up: https://api.modalhub.ai/v1/records/gh-graphql-projects-classic-is-being-deprecated-55f2?version=2.45
 status: no reports yet · published on gh 2.45.0 · checked by the publisher against the sources below
 arms: posted 2.45
 risk: low

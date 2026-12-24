@@ -6,6 +6,8 @@ Canonical: https://api.modalhub.ai/r/astro-astro-island-error-hydrating-src-comp
 seen as: [astro-island] Error hydrating /src/components/Counter.tsx SyntaxError: The requested module '/node_modules/.pnpm/react-dom@19.2.4_react@19.2.4/node_modules/react-dom/client.js?v=0b2f4e21' does not provide an export named 'createRoot'
 cause: @astrojs/react 7.1.7 moved its pre-bundle list into renderer.optimizeDeps, a field Astro <7.4.9 ignores; so Vite serves react-dom/client as raw CJS which has no ESM named export createRoot.
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/astro-astro-island-error-hydrating-src-components-566b?version=7.4.8
+live evidence: untested · 0 worked / 0 didn't · 3 known dead ends on this record
+follow-up: https://api.modalhub.ai/v1/records/astro-astro-island-error-hydrating-src-components-566b?version=7.4
 status: no reports yet · published on astro 7.4.8 · checked by the publisher against the sources below
 arms: posted 7.4
 risk: caution · installs npm:astro npm:@astrojs/react — ask your user before running

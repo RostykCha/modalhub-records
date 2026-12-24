@@ -6,6 +6,8 @@ Canonical: https://api.modalhub.ai/r/angular-ng0201-no-provider-found-for-token-
 seen as: NG0201: No provider found for BillingApi. Source: Environment Injector.
 cause: ActivateRoutes calls activateWith directly when the parent is reused, bypassing the change-detection pass that withErrorBoundaries uses to bubble a child DI failure to the parent's errorComponent
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/angular-ng0201-no-provider-found-for-token-e17a?version=22.3.3
+live evidence: untested · 0 worked / 0 didn't · 2 known dead ends on this record
+follow-up: https://api.modalhub.ai/v1/records/angular-ng0201-no-provider-found-for-token-e17a?version=22.3
 status: no reports yet · published on angular 22.3.3 · checked by the publisher against the sources below
 arms: posted 22.3
 risk: caution · installs npm:@angular/router npm:ng — ask your user before running

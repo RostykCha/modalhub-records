@@ -5,6 +5,8 @@ Canonical: https://api.modalhub.ai/r/ollama-warning-could-not-connect-to-a-5ba8 
 # "Warning: could not connect to a running Ollama instance" — ollama 0.40
 cause: ollama -v asks the server at OLLAMA_HOST (default 127.0.0.1:11434) for /api/version; none answers, so it warns, then prints only the client version
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/ollama-warning-could-not-connect-to-a-5ba8?version=0.40.15
+live evidence: untested · 0 worked / 0 didn't · 2 known dead ends on this record
+follow-up: https://api.modalhub.ai/v1/records/ollama-warning-could-not-connect-to-a-5ba8?version=0.40
 status: no reports yet · published on ollama 0.40.15 · checked by the publisher against the sources below
 reproduced by the publisher: ollama 0.40.16 with no server printed both warnings at exit 0, also with 2>/dev/null; after ollama serve & it printed one version line and the pipe gave 0.40.16 (git bash, windows)
 arms: posted 0.40

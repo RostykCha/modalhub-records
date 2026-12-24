@@ -6,6 +6,8 @@ Canonical: https://api.modalhub.ai/r/tailwindcss-cannot-apply-unknown-utility-cl
 seen as: Error: Cannot apply unknown utility class `border-border`
 cause: @apply resolves only utilities its stylesheet's theme defines: v3 JS-config theme values aren't loaded in v4, and CSS modules or component styles have no theme
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/tailwindcss-cannot-apply-unknown-utility-class-class-e73d?version=4.1.8
+live evidence: untested · 0 worked / 0 didn't · 2 known dead ends on this record
+follow-up: https://api.modalhub.ai/v1/records/tailwindcss-cannot-apply-unknown-utility-class-class-e73d?version=4.1
 status: no reports yet · published on tailwindcss 4.1.8 · checked by the publisher against the sources below
 arms: posted 4.1
 risk: low

@@ -5,6 +5,8 @@ Canonical: https://api.modalhub.ai/r/testcontainers-java-unixsocketclientprovide
 # "UnixSocketClientProviderStrategy: failed with exception BadRequestExc…" — testcontainers-java 1.21
 cause: with api.version unset, Testcontainers 1.16.0-1.21.3 and 2.0.0-2.0.1 pin Docker API 1.32; Docker Engine 29 rejects clients below API 1.44 (1.40 from 29.3.0), so every probe fails
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/testcontainers-java-unixsocketclientproviderstrategy-failed-with-exception-e362?version=1.21.3
+live evidence: untested · 0 worked / 0 didn't · 2 known dead ends on this record
+follow-up: https://api.modalhub.ai/v1/records/testcontainers-java-unixsocketclientproviderstrategy-failed-with-exception-e362?version=1.21
 status: no reports yet · published on testcontainers-java 1.21.3 · checked by the publisher against the sources below
 arms: posted 1.21
 risk: low

@@ -5,6 +5,8 @@ Canonical: https://api.modalhub.ai/r/pnpm-pnpm-12-error-messages-are-hard-fb66 �
 # "pnpm 12 error messages are hard-wrapped at 80 columns outside a termi…" — pnpm 12.21
 cause: pnpm 12 rendered errors with miette's defaults: wrap_lines and break_words on, at the width of the first TTY among stdout/stderr/stdin, else 80; COLUMNS is not read
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/pnpm-pnpm-12-error-messages-are-hard-fb66?version=12.21.0
+live evidence: untested · 0 worked / 0 didn't · 2 known dead ends on this record
+follow-up: https://api.modalhub.ai/v1/records/pnpm-pnpm-12-error-messages-are-hard-fb66?version=12.21
 status: no reports yet · published on pnpm 12.21.0 · checked by the publisher against the sources below
 reproduced by the publisher: pnpm 12.21.0 wraps the error output at 80 columns, splitting the URL and the pnpmfile path mid-word; 12.22.0 keeps each on one line (Windows, COLUMNS=200)
 arms: posted 12.21

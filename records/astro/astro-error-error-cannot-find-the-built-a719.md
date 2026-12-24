@@ -6,6 +6,8 @@ Canonical: https://api.modalhub.ai/r/astro-error-error-cannot-find-the-built-a71
 seen as: [ERROR] Error: Cannot find the built path for /src/components/Counter.tsx
 cause: @astrojs/vite-plugin-astro 0.1.5 emits root-relative component ids, but Astro 7.4.x's manifest still keys by absolute path, so the lookup misses
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/astro-error-error-cannot-find-the-built-a719?version=7.4.13
+live evidence: untested · 0 worked / 0 didn't · 2 known dead ends on this record
+follow-up: https://api.modalhub.ai/v1/records/astro-error-error-cannot-find-the-built-a719?version=7.4
 status: no reports yet · published on astro 7.4.13 · checked by the publisher against the sources below
 arms: posted 7.4
 risk: low

@@ -5,6 +5,8 @@ Canonical: https://api.modalhub.ai/r/trpc-trpcclienterror-unexpected-end-of-json
 # "TRPCClientError: Unexpected end of JSON input (BAD_REQUEST 400) from…" — trpc 11.25
 cause: httpLink sends no POST body when input is undefined, and the server's JSON content-type handler called req.json() on the empty body, which throws
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/trpc-trpcclienterror-unexpected-end-of-json-input-524b?version=11.25.0
+live evidence: untested · 0 worked / 0 didn't · 1 known dead ends on this record
+follow-up: https://api.modalhub.ai/v1/records/trpc-trpcclienterror-unexpected-end-of-json-input-524b?version=11.25
 status: no reports yet · published on trpc 11.25.0 · checked by the publisher against the sources below
 reproduced by the publisher: tRPC 11.25.0 and 11.25.1 return this error for mutate() with no argument on an .optional() input, on 11.25.2 the same call works (Node 24.9.0, zod 4.6.7)
 arms: posted 11.25

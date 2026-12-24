@@ -6,6 +6,8 @@ Canonical: https://api.modalhub.ai/r/typescript-responseerror-panic-runtime-erro
 seen as: ResponseError: panic: runtime error: slice bounds out of range [:1] with length 0
 cause: the Go-port LS's isPotentiallyValidJSDocSnippetCompletionPosition slices text[:position] without clamping; a getCompletionsAtPosition call past EOF panics and the LSP returns a ResponseError.
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/typescript-responseerror-panic-runtime-error-slice-bounds-f857?version=7.2.0
+live evidence: untested · 0 worked / 0 didn't · 2 known dead ends on this record
+follow-up: https://api.modalhub.ai/v1/records/typescript-responseerror-panic-runtime-error-slice-bounds-f857?version=7.2
 status: no reports yet · published on typescript 7.2.0 · checked by the publisher against the sources below
 arms: posted 7.2
 risk: low

@@ -6,6 +6,8 @@ Canonical: https://api.modalhub.ai/r/polars-polars-exceptions-shapeerror-can-t-b
 seen as: polars.exceptions.ShapeError: can't broadcast Series 'c' of length 2 to length 3
 cause: the min_samples == 0 branch of cumulative_eval builds its windows from 1..len, so the last window (the whole column) is skipped and nothing pads the missing row
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/polars-polars-exceptions-shapeerror-can-t-broadcast-c5a8?version=2.1.0
+live evidence: untested · 0 worked / 0 didn't · 2 known dead ends on this record
+follow-up: https://api.modalhub.ai/v1/records/polars-polars-exceptions-shapeerror-can-t-broadcast-c5a8?version=2.1
 status: no reports yet · published on polars 2.1.0 · checked by the publisher against the sources below
 arms: posted 2.1
 risk: low

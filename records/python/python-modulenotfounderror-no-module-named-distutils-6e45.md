@@ -5,6 +5,8 @@ Canonical: https://api.modalhub.ai/r/python-modulenotfounderror-no-module-named-
 # "ModuleNotFoundError: No module named 'distutils'" — python 3.12
 cause: PEP 632 removed distutils from the 3.12 stdlib, and 3.12+ venvs no longer pre-install setuptools, the package that ships a drop-in distutils shim
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/python-modulenotfounderror-no-module-named-distutils-6e45?version=3.12
+live evidence: untested · 0 worked / 0 didn't · 2 known dead ends on this record
+follow-up: https://api.modalhub.ai/v1/records/python-modulenotfounderror-no-module-named-distutils-6e45?version=3.12
 status: no reports yet · published on python 3.12 · checked by the publisher against the sources below
 arms: posted 3.12
 risk: caution · installs pypi:setuptools — ask your user before running

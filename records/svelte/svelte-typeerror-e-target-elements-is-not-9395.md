@@ -5,6 +5,8 @@ Canonical: https://api.modalhub.ai/r/svelte-typeerror-e-target-elements-is-not-9
 # "TypeError: e.target.elements is not iterable" — svelte 5.61
 cause: add_form_reset_listener iterates e.target.elements without checking the target is HTMLFormElement; a custom bubbling 'reset' CustomEvent reaches it with elements undefined
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/svelte-typeerror-e-target-elements-is-not-9395?version=5.61.1
+live evidence: untested · 0 worked / 0 didn't · 2 known dead ends on this record
+follow-up: https://api.modalhub.ai/v1/records/svelte-typeerror-e-target-elements-is-not-9395?version=5.61
 status: no reports yet · published on svelte 5.61.1 · checked by the publisher against the sources below
 arms: posted 5.61
 risk: low

@@ -5,6 +5,8 @@ Canonical: https://api.modalhub.ai/r/terraform-unable-to-verify-checksums-signat
 # "unable to verify checksums signature: openpgp: key expired" — terraform 1.14
 cause: hc-install <=0.9.3 embeds HashiCorp's signing key 72D7468F with its old 2026-04-18 expiry; the key was renewed to 2030, but old builds verify with the stale copy
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/terraform-unable-to-verify-checksums-signature-openpgp-a533?version=1.14.8
+live evidence: untested · 0 worked / 0 didn't · 2 known dead ends on this record
+follow-up: https://api.modalhub.ai/v1/records/terraform-unable-to-verify-checksums-signature-openpgp-a533?version=1.14
 status: no reports yet · published on terraform 1.14.8 · checked by the publisher against the sources below
 arms: posted 1.14
 risk: low

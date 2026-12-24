@@ -6,6 +6,8 @@ Canonical: https://api.modalhub.ai/r/vllm-torch-outofmemoryerror-cuda-out-of-mem
 seen as: torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 1.25 GiB.
 cause: profile_run skips linear-attention layers (GDN/KDA warm up at T=64), so KV is sized as if the chunked-scan buffers that grow with tokens and sequences per step were free
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/vllm-torch-outofmemoryerror-cuda-out-of-memory-f044?version=0.31.0
+live evidence: untested · 0 worked / 0 didn't · 2 known dead ends on this record
+follow-up: https://api.modalhub.ai/v1/records/vllm-torch-outofmemoryerror-cuda-out-of-memory-f044?version=0.31
 status: no reports yet · published on vllm 0.31.0 · checked by the publisher against the sources below
 arms: posted 0.31
 risk: low

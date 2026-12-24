@@ -5,6 +5,8 @@ Canonical: https://api.modalhub.ai/r/ruff-error-fix-introduced-a-syntax-error-5c
 # "error: Fix introduced a syntax error. Reverting all changes." — ruff 0.17
 cause: the shared add_argument/remove_argument fix helpers used a parenthesized keyword value's start (after name=) as the keyword's start, so B028/UP022 edits split the keyword
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/ruff-error-fix-introduced-a-syntax-error-5cb5?version=0.17.4
+live evidence: untested · 0 worked / 0 didn't · 2 known dead ends on this record
+follow-up: https://api.modalhub.ai/v1/records/ruff-error-fix-introduced-a-syntax-error-5cb5?version=0.17
 status: no reports yet · published on ruff 0.17.4 · checked by the publisher against the sources below
 reproduced by the publisher: ruff 0.12.1 and 0.17.4 reverted the B028 and UP022 fixes with this error, 0.12.0 reverted only B028; 0.11.13 and 0.17.5 fixed both (python 3.13.7, windows)
 arms: posted 0.17

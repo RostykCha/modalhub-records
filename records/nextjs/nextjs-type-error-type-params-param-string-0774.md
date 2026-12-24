@@ -6,6 +6,8 @@ Canonical: https://api.modalhub.ai/r/nextjs-type-error-type-params-param-string-
 seen as: Type error: Type '{ params: { lang: string; }; }' does not satisfy the constraint 'PageProps'.
 cause: the generated .next/types guard checks each page's props against PageProps, whose params is a Promise since 15; a plain-object params type is not assignable
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/nextjs-type-error-type-params-param-string-0774?version=15.0.0
+live evidence: untested · 0 worked / 0 didn't · 1 known dead ends on this record
+follow-up: https://api.modalhub.ai/v1/records/nextjs-type-error-type-params-param-string-0774?version=15.0
 status: no reports yet · published on nextjs 15.0.0 · checked by the publisher against the sources below
 arms: posted 15.0
 risk: low

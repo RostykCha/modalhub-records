@@ -5,6 +5,8 @@ Canonical: https://api.modalhub.ai/r/node-syntaxerror-err-unsupported-typescript
 # "SyntaxError [ERR_UNSUPPORTED_TYPESCRIPT_SYNTAX]: TypeScript enum is n…" — node 22.18
 cause: Node runs .ts by default since 22.18.0/23.6.0 but only strips erasable type syntax; an enum (const enum too) needs generated JavaScript, so the parser rejects it
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/node-syntaxerror-err-unsupported-typescript-syntax-typescript-f84e?version=22.18.0
+live evidence: untested · 0 worked / 0 didn't · 2 known dead ends on this record
+follow-up: https://api.modalhub.ai/v1/records/node-syntaxerror-err-unsupported-typescript-syntax-typescript-f84e?version=22.18
 status: no reports yet · published on node 22.18.0 · checked by the publisher against the sources below
 arms: posted 22.18
 risk: low

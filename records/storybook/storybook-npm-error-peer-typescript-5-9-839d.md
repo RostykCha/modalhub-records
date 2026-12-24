@@ -5,6 +5,8 @@ Canonical: https://api.modalhub.ai/r/storybook-npm-error-peer-typescript-5-9-839
 # "npm error peer typescript@"^5.9.0 || ^6.0.0 || ^7.0.0" from node_modu…" — storybook 11.0
 cause: Storybook 11 renderers pin TS peer to ^5.9 || ^6 || ^7; a TS 7.1 prerelease does not satisfy ^7.0.0 under npm semver, and create-storybook <11.0.0-rc.3 swallowed the failed install
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/storybook-npm-error-peer-typescript-5-9-839d?version=11.0.0-beta.3
+live evidence: untested · 0 worked / 0 didn't · 2 known dead ends on this record
+follow-up: https://api.modalhub.ai/v1/records/storybook-npm-error-peer-typescript-5-9-839d?version=11.0
 status: no reports yet · published on storybook 11.0.0-beta.3 · checked by the publisher against the sources below
 arms: posted 11.0
 risk: caution · installs npm:create-storybook — ask your user before running

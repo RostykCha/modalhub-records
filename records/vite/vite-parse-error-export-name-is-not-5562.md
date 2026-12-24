@@ -6,6 +6,8 @@ Canonical: https://api.modalhub.ai/r/vite-parse-error-export-name-is-not-5562 ·
 seen as: [PARSE_ERROR] Export 'myCard' is not defined
 cause: vite's rolldown dep scanner extracts a Svelte <script module> into a virtual module and re-parses it; a name exported from a template #snippet has no declaration in that script, so the scan aborts
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/vite-parse-error-export-name-is-not-5562?version=8.4.1
+live evidence: untested · 0 worked / 0 didn't · 2 known dead ends on this record
+follow-up: https://api.modalhub.ai/v1/records/vite-parse-error-export-name-is-not-5562?version=8.4
 status: no reports yet · published on vite 8.4.1 · checked by the publisher against the sources below
 arms: posted 8.4
 risk: caution · installs npm:vite — ask your user before running

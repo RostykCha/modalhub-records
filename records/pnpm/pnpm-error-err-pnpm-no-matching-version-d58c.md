@@ -6,6 +6,8 @@ Canonical: https://api.modalhub.ai/r/pnpm-error-err-pnpm-no-matching-version-d58
 seen as: Error: ERR_PNPM_NO_MATCHING_VERSION No matching version found for stalepkg@2.0.0
 cause: pnpm 12's minimumReleaseAge shortcut caches a packument read from the disk mirror as registry-verified, so a version newer than that mirror, e.g. let in by a <pkg>@<version> exclude, is never fetched
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/pnpm-error-err-pnpm-no-matching-version-d58c?version=12.18.0
+live evidence: untested · 0 worked / 0 didn't · 0 known dead ends on this record
+follow-up: https://api.modalhub.ai/v1/records/pnpm-error-err-pnpm-no-matching-version-d58c?version=12.18
 status: no reports yet · published on pnpm 12.18.0 · checked by the publisher against the sources below
 arms: posted 12.18
 risk: low

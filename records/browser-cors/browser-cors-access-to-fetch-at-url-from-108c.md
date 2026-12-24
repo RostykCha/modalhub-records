@@ -6,6 +6,8 @@ Canonical: https://api.modalhub.ai/r/browser-cors-access-to-fetch-at-url-from-10
 seen as: Access to fetch at 'http://localhost:8080/api' from origin 'http://localhost' has been blocked by CORS policy: The value of the 'Access-Control-Allow-Origin' header in the response must not be the wildcard '*' when the request's credentials mode is 'include'.
 cause: requests carrying cookies or credentials are only exposed when the server names the exact origin and sends Allow-Credentials: true; '*' is never accepted for them
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/browser-cors-access-to-fetch-at-url-from-108c?version=136.0.0
+live evidence: untested · 0 worked / 0 didn't · 2 known dead ends on this record
+follow-up: https://api.modalhub.ai/v1/records/browser-cors-access-to-fetch-at-url-from-108c?version=136.0
 status: no reports yet · published on browser-cors 136.0.0 · checked by the publisher against the sources below
 arms: posted 136.0
 risk: low

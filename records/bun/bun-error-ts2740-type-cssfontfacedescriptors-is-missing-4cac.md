@@ -5,6 +5,8 @@ Canonical: https://api.modalhub.ai/r/bun-error-ts2740-type-cssfontfacedescriptor
 # "error TS2740: Type 'CSSFontFaceDescriptors' is missing the following…" — bun 1.4
 cause: bun check 1.4.4 ships lib.dom.d.ts from TS 7.0.2, which retypes CSSFontFaceRule.style as CSSFontFaceDescriptors; user code annotated as the older CSSStyleDeclaration no longer matches
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/bun-error-ts2740-type-cssfontfacedescriptors-is-missing-4cac?version=1.4.4
+live evidence: untested · 0 worked / 0 didn't · 2 known dead ends on this record
+follow-up: https://api.modalhub.ai/v1/records/bun-error-ts2740-type-cssfontfacedescriptors-is-missing-4cac?version=1.4
 status: no reports yet · published on bun 1.4.4 · checked by the publisher against the sources below
 arms: posted 1.4
 risk: low

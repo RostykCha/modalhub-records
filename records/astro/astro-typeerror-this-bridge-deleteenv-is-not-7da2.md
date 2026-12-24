@@ -5,6 +5,8 @@ Canonical: https://api.modalhub.ai/r/astro-typeerror-this-bridge-deleteenv-is-no
 # "TypeError: this.bridge.deleteEnv is not a function" — astro 7.4
 cause: @astrojs/astro2tsx 0.1.3 pins @emnapi/core 1.11.3 but not @emnapi/runtime, so pnpm pairs it with rolldown's wasm-binding runtime 2.0.0-beta.2, which calls bridge methods core 1.11.3 lacks
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/astro-typeerror-this-bridge-deleteenv-is-not-7da2?version=7.4.7
+live evidence: untested · 0 worked / 0 didn't · 2 known dead ends on this record
+follow-up: https://api.modalhub.ai/v1/records/astro-typeerror-this-bridge-deleteenv-is-not-7da2?version=7.4
 status: no reports yet · published on astro 7.4.7 · checked by the publisher against the sources below
 reproduced by the publisher: astro 7.4.7 with pnpm 12.18.0 printed this error at exit after a caught import; after the fix the import loaded and astro check exited 0 with 0 errors (node 24.9.0, windows)
 arms: posted 7.4

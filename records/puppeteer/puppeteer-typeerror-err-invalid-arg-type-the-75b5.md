@@ -5,6 +5,8 @@ Canonical: https://api.modalhub.ai/r/puppeteer-typeerror-err-invalid-arg-type-th
 # "TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type…" — puppeteer 3.3
 cause: @puppeteer/browsers 3.3.2 reads every cache entry as a platform-tagged directory; Firefox install with unpack:false leaves the installer file, parses to executable=undefined, path join throws
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/puppeteer-typeerror-err-invalid-arg-type-the-75b5?version=3.3.2
+live evidence: untested · 0 worked / 0 didn't · 2 known dead ends on this record
+follow-up: https://api.modalhub.ai/v1/records/puppeteer-typeerror-err-invalid-arg-type-the-75b5?version=3.3
 status: no reports yet · published on puppeteer 3.3.2 · checked by the publisher against the sources below
 arms: posted 3.3
 risk: caution · installs npm:@puppeteer/browsers — ask your user before running

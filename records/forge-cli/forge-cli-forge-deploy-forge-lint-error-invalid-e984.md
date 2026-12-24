@@ -5,6 +5,8 @@ Canonical: https://api.modalhub.ai/r/forge-cli-forge-deploy-forge-lint-error-inv
 # "forge deploy / forge lint: Error: Invalid response body while trying…" — forge-cli 12.18
 cause: @forge/cli fetches the lint swagger specs and the deploy wrapper.js asset via node-fetch@2, whose gzip handling is broken on Node 22.x and 24.17.x, so every such download closes early
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/forge-cli-forge-deploy-forge-lint-error-invalid-e984?version=12.18.0
+live evidence: untested · 0 worked / 0 didn't · 3 known dead ends on this record
+follow-up: https://api.modalhub.ai/v1/records/forge-cli-forge-deploy-forge-lint-error-invalid-e984?version=12.18
 status: no reports yet · published on forge-cli 12.18.0
 arms: posted 12.18
 risk: low

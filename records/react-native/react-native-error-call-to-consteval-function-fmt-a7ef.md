@@ -5,6 +5,8 @@ Canonical: https://api.modalhub.ai/r/react-native-error-call-to-consteval-functi
 # "error: call to consteval function 'fmt::basic_format_string<char, uns…" — react-native 0.83
 cause: Apple clang 21 (Xcode 26.4) rejects the consteval FMT_STRING check in fmt 11.0.2, which assumes two evaluations of one string literal yield the same pointer
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/react-native-error-call-to-consteval-function-fmt-a7ef?version=0.83.4
+live evidence: untested · 0 worked / 0 didn't · 2 known dead ends on this record
+follow-up: https://api.modalhub.ai/v1/records/react-native-error-call-to-consteval-function-fmt-a7ef?version=0.83
 status: no reports yet · published on react-native 0.83.4 · checked by the publisher against the sources below
 arms: posted 0.83
 risk: low

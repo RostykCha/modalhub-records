@@ -5,6 +5,8 @@ Canonical: https://api.modalhub.ai/r/pydantic-userwarning-valid-config-keys-have
 # "UserWarning: Valid config keys have changed in V2: * 'orm_mode' has b…" — pydantic 2.0
 cause: Pydantic 2 renamed the config key and only warns about the old one: orm_mode=True is not applied, so ORM objects then fail validation
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/pydantic-userwarning-valid-config-keys-have-changed-341c?version=2.0
+live evidence: untested · 0 worked / 0 didn't · 1 known dead ends on this record
+follow-up: https://api.modalhub.ai/v1/records/pydantic-userwarning-valid-config-keys-have-changed-341c?version=2.0
 status: no reports yet · published on pydantic 2.0
 arms: posted 2.0
 risk: low

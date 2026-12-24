@@ -5,6 +5,8 @@ Canonical: https://api.modalhub.ai/r/angular-formvaluecontrol-with-transformedva
 # "FormValueControl with transformedValue under [formControl] or [(ngMod…" — angular 22.2
 cause: NgControl.setParseErrorSource's effect revalidates with updateValueAndValidity({emitEvent: false}), so statusChanges never fires the markForCheck that forwards errors to the control
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/angular-formvaluecontrol-with-transformedvalue-under-formcontrol-or-3472?version=22.2.0
+live evidence: untested · 0 worked / 0 didn't · 2 known dead ends on this record
+follow-up: https://api.modalhub.ai/v1/records/angular-formvaluecontrol-with-transformedvalue-under-formcontrol-or-3472?version=22.2
 status: no reports yet · published on angular 22.2.0 · checked by the publisher against the sources below
 reproduced by the publisher: @angular/forms 22.2.0 and 22.2.5 rendered errors() length 0 after typing x under [formControl] and ngModel; 22.2.6 and the ~22.2.6 bump (22.2.7) rendered 1 at once (node 24.9.0, jsdom, windows)
 arms: posted 22.2

@@ -6,6 +6,8 @@ Canonical: https://api.modalhub.ai/r/langchain-js-invalidupdateerror-invalid-upd
 seen as: InvalidUpdateError: Invalid update for channel "note" with values ["recorded","recorded"]: LastValue can only receive one value per step.
 cause: AgentNode collects a Command after each wrapModelCall layer returning it; a pass-through outer layer re-pushes the same instance, applying its update once per layer
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/langchain-js-invalidupdateerror-invalid-update-for-channel-key-c0b8?version=1.6.5
+live evidence: untested · 0 worked / 0 didn't · 2 known dead ends on this record
+follow-up: https://api.modalhub.ai/v1/records/langchain-js-invalidupdateerror-invalid-update-for-channel-key-c0b8?version=1.6
 status: no reports yet · published on langchain-js 1.6.5 · checked by the publisher against the sources below
 reproduced by the publisher: langchain 1.6.5 throws this error in the repro, 1.6.6 with core 1.4.1 runs the repro ok (Node 24.9.0)
 arms: posted 1.6

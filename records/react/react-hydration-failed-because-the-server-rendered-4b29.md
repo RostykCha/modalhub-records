@@ -5,6 +5,8 @@ Canonical: https://api.modalhub.ai/r/react-hydration-failed-because-the-server-r
 # "Hydration failed because the server rendered HTML didn't match the cl…" — react 19.0
 cause: hydration expects the first client render to reproduce the server HTML; time, randomness, locale formatting, typeof window branches or invalid nesting make them differ
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/react-hydration-failed-because-the-server-rendered-4b29?version=19.0.0
+live evidence: untested · 0 worked / 0 didn't · 2 known dead ends on this record
+follow-up: https://api.modalhub.ai/v1/records/react-hydration-failed-because-the-server-rendered-4b29?version=19.0
 status: no reports yet · published on react 19.0.0 · checked by the publisher against the sources below
 arms: posted 19.0
 risk: low

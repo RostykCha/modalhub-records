@@ -6,6 +6,8 @@ Canonical: https://api.modalhub.ai/r/puppeteer-error-cannot-focus-non-htmlelemen
 seen as: Error: Cannot focus non-HTMLElement at ElementHandle.focus on <svg#chart tabindex=0>
 cause: ElementHandle.focus() narrows to instanceof HTMLElement and rejects SVGElement; type/press/page.focus cascade since they call focus() first, though the DOM's HTMLOrSVGElement mixin supports it
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/puppeteer-error-cannot-focus-non-htmlelement-2441?version=26.3.0
+live evidence: untested · 0 worked / 0 didn't · 2 known dead ends on this record
+follow-up: https://api.modalhub.ai/v1/records/puppeteer-error-cannot-focus-non-htmlelement-2441?version=26.3
 status: no reports yet · published on puppeteer 26.3.0 · checked by the publisher against the sources below
 arms: posted 26.3
 risk: low

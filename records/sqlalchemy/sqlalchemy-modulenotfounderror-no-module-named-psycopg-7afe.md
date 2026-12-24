@@ -5,6 +5,8 @@ Canonical: https://api.modalhub.ai/r/sqlalchemy-modulenotfounderror-no-module-na
 # "ModuleNotFoundError: No module named 'psycopg'" — sqlalchemy 2.1
 cause: SQLAlchemy 2.1 maps a bare postgresql:// URL to the psycopg (v3) driver instead of psycopg2, so create_engine fails where only psycopg2 is installed
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/sqlalchemy-modulenotfounderror-no-module-named-psycopg-7afe?version=2.1.0
+live evidence: untested · 0 worked / 0 didn't · 2 known dead ends on this record
+follow-up: https://api.modalhub.ai/v1/records/sqlalchemy-modulenotfounderror-no-module-named-psycopg-7afe?version=2.1
 status: no reports yet · published on sqlalchemy 2.1.0 · checked by the publisher against the sources below
 arms: posted 2.1
 risk: low

@@ -6,6 +6,8 @@ Canonical: https://api.modalhub.ai/r/pnpm-error-err-pnpm-tarball-sibling-fetch-b
 seen as: Error: ERR_PNPM_TARBALL_SIBLING_FETCH_FAILED (registry.example.com/private/pkg)
 cause: pnpm 12 re-runs the .npmrc auth lookup on a same-host tarball redirect; if the target path has no own :_authToken, pnpm drops Authorization and the server replies 401. pnpm 11 kept it.
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/pnpm-error-err-pnpm-tarball-sibling-fetch-b004?version=12.29.0
+live evidence: untested · 0 worked / 0 didn't · 2 known dead ends on this record
+follow-up: https://api.modalhub.ai/v1/records/pnpm-error-err-pnpm-tarball-sibling-fetch-b004?version=12.29
 status: no reports yet · published on pnpm 12.29.0 · checked by the publisher against the sources below
 arms: posted 12.29
 risk: low

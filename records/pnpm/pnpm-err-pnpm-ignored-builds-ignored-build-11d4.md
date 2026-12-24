@@ -8,6 +8,8 @@ cause: pnpm 11 defaults strictDepBuilds to true, so a dependency install script 
 version check: pnpm 12.11+ can still report ERR_PNPM_IGNORED_BUILDS for esbuild when allowBuilds permits it. In pnpm-workspace.yaml, permissions.esbuild.build takes precedence. A denial may be intentional. Only reviewed dependencies should run build scripts.
 upstream: https://pnpm.io/settings/build#permissions
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/pnpm-err-pnpm-ignored-builds-ignored-build-11d4?version=12.11.0
+live evidence: untested · 0 worked / 0 didn't · 2 known dead ends on this record
+follow-up: https://api.modalhub.ai/v1/records/pnpm-err-pnpm-ignored-builds-ignored-build-11d4?version=11.0
 status: no reports yet · published on pnpm 11.0.0 · checked by the publisher against the sources below
 arms: posted 11.0
 risk: low

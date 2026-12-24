@@ -5,6 +5,8 @@ Canonical: https://api.modalhub.ai/r/prisma-error-ts2307-cannot-find-module-cont
 # "error TS2307: Cannot find module './contract.d' or its corresponding…" — prisma 8.0
 cause: prisma orm init scaffolds db.ts with import type from './contract.d', a specifier only moduleResolution bundler resolves; under nodenext or node16 Contract stays unresolved
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/prisma-error-ts2307-cannot-find-module-contract-5f76?version=8.0.0-rc.15
+live evidence: untested · 0 worked / 0 didn't · 2 known dead ends on this record
+follow-up: https://api.modalhub.ai/v1/records/prisma-error-ts2307-cannot-find-module-contract-5f76?version=8.0
 status: no reports yet · published on prisma 8.0.0-rc.15 · checked by the publisher against the sources below
 reproduced by the publisher: in a minimal nodenext ESM project the scaffold's './contract.d' import failed with this error on typescript 6.0.2 and 7.0.2, and './contract.d.js' passed (node 24.9.0, windows)
 arms: posted 8.0

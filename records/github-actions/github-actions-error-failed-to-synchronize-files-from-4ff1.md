@@ -6,6 +6,8 @@ Canonical: https://api.modalhub.ai/r/github-actions-error-failed-to-synchronize-
 seen as: Error: failed to synchronize files from job pod: execCpFromPod failed after 30 attempts: /runner/_work/r/r/.venv/bin/python is not a valid symlink
 cause: hooks 0.9.0's syncWorkspace pipes tar from the pod into tar-fs extract with symlink validation; a venv/uv symlink pointing outside the workspace (e.g. /opt/python) is refused
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/github-actions-error-failed-to-synchronize-files-from-4ff1?version=2.339.0
+live evidence: untested · 0 worked / 0 didn't · 2 known dead ends on this record
+follow-up: https://api.modalhub.ai/v1/records/github-actions-error-failed-to-synchronize-files-from-4ff1?version=2.339
 status: no reports yet · published on github-actions 2.339.0 · checked by the publisher against the sources below
 arms: posted 2.339
 risk: low

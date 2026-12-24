@@ -5,6 +5,8 @@ Canonical: https://api.modalhub.ai/r/bun-typeerror-err-invalid-arg-type-textdeco
 # "TypeError [ERR_INVALID_ARG_TYPE]: TextDecoder.decode expects an Array…" — bun 1.4
 cause: JavaScriptCore FTL arguments-elimination folds a forwarded arguments loop index to 0, so a pipeline runs stage 1 repeatedly and TextDecoder.decode later gets a string
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/bun-typeerror-err-invalid-arg-type-textdecoder-d40d?version=1.4.5
+live evidence: untested · 0 worked / 0 didn't · 2 known dead ends on this record
+follow-up: https://api.modalhub.ai/v1/records/bun-typeerror-err-invalid-arg-type-textdecoder-d40d?version=1.4
 status: no reports yet · published on bun 1.4.5 · checked by the publisher against the sources below
 arms: posted 1.4
 risk: low

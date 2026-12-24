@@ -6,6 +6,8 @@ Canonical: https://api.modalhub.ai/r/python-importerror-cannot-import-name-name-
 seen as: ImportError: cannot import name 'db' from partially initialized module 'models' (most likely due to a circular import) (/app/models.py)
 cause: A imports B and B runs 'from A import name' while A is still executing its own imports, before name exists; a local file named like the imported module does the same
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/python-importerror-cannot-import-name-name-from-a837?version=3.12
+live evidence: untested · 0 worked / 0 didn't · 2 known dead ends on this record
+follow-up: https://api.modalhub.ai/v1/records/python-importerror-cannot-import-name-name-from-a837?version=3.12
 status: no reports yet · published on python 3.12 · checked by the publisher against the sources below
 arms: posted 3.12
 risk: low

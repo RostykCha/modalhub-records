@@ -5,6 +5,8 @@ Canonical: https://api.modalhub.ai/r/pnpm-error-ts2769-no-overload-matches-this-
 # "error TS2769: No overload matches this call. Types of property 'pool'…" — pnpm 13.0
 cause: pnpm 13 removed dedupePeerDependents (#18781); shared devDeps like vitest get a per-project peer variant per optional-peer set and TS treats their private members as unrelated types
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/pnpm-error-ts2769-no-overload-matches-this-0381?version=13.0.0
+live evidence: untested · 0 worked / 0 didn't · 2 known dead ends on this record
+follow-up: https://api.modalhub.ai/v1/records/pnpm-error-ts2769-no-overload-matches-this-0381?version=13.0
 status: no reports yet · published on pnpm 13.0.0 · checked by the publisher against the sources below
 arms: posted 13.0
 risk: low

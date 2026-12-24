@@ -5,6 +5,8 @@ Canonical: https://api.modalhub.ai/r/terraform-error-couldn-t-show-local-plan-ca
 # "Error: Couldn't show local plan Plan read error: Module source has ch…" — terraform 1.16
 cause: show before 1.17.0 ignores the variable values saved in the plan, so a module source built from a const variable resolves from its default and mismatches
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/terraform-error-couldn-t-show-local-plan-ca65?version=1.16.7
+live evidence: untested · 0 worked / 0 didn't · 1 known dead ends on this record
+follow-up: https://api.modalhub.ai/v1/records/terraform-error-couldn-t-show-local-plan-ca65?version=1.16
 status: no reports yet · published on terraform 1.16.7 · checked by the publisher against the sources below
 arms: posted 1.16
 risk: low

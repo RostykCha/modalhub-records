@@ -5,6 +5,8 @@ Canonical: https://api.modalhub.ai/r/pnpm-error-err-pnpm-cmd-shim-chmod-8b25 · 
 # "Error: ERR_PNPM_CMD_SHIM_CHMOD" — pnpm 12.22
 cause: pnpm 12 chmods every link target unless all three execute bits are set; shared-group bins with mode 0770 lack others-exec, so a non-owner's install hits EPERM on an already-executable shim
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/pnpm-error-err-pnpm-cmd-shim-chmod-8b25?version=12.22.0
+live evidence: untested · 0 worked / 0 didn't · 2 known dead ends on this record
+follow-up: https://api.modalhub.ai/v1/records/pnpm-error-err-pnpm-cmd-shim-chmod-8b25?version=12.22
 status: no reports yet · published on pnpm 12.22.0 · checked by the publisher against the sources below
 arms: posted 12.22
 risk: caution · installs npm:pnpm — ask your user before running

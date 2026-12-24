@@ -6,6 +6,8 @@ Canonical: https://api.modalhub.ai/r/playwright-mcp-expected-value-of-header-nam
 seen as: Expected value of header "X-Id" to be String, but "number" is found.
 cause: @playwright/mcp 0.0.87 parses config as INI and coerces numeric values to Number; user-defined header/secret/env maps are outside the typed path, so X-Id=42 becomes 42 and headers API rejects it
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/playwright-mcp-expected-value-of-header-name-to-fa1b?version=0.0.87
+live evidence: untested · 0 worked / 0 didn't · 3 known dead ends on this record
+follow-up: https://api.modalhub.ai/v1/records/playwright-mcp-expected-value-of-header-name-to-fa1b?version=0.0
 status: no reports yet · published on playwright-mcp 0.0.87 · checked by the publisher against the sources below
 arms: posted 0.0
 risk: caution · installs npm:@playwright/mcp — ask your user before running

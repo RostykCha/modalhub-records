@@ -5,6 +5,8 @@ Canonical: https://api.modalhub.ai/r/sqlalchemy-attributeerror-engine-object-has
 # "AttributeError: 'Engine' object has no attribute 'execute'" — sqlalchemy 2.0
 cause: SQLAlchemy 2.0 removed connectionless execution (Engine.execute/scalar) and library-level autocommit; statements run on a Connection or Session you hold
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/sqlalchemy-attributeerror-engine-object-has-no-attribute-f833?version=2.0.0
+live evidence: untested · 0 worked / 0 didn't · 2 known dead ends on this record
+follow-up: https://api.modalhub.ai/v1/records/sqlalchemy-attributeerror-engine-object-has-no-attribute-f833?version=2.0
 status: no reports yet · published on sqlalchemy 2.0.0 · checked by the publisher against the sources below
 arms: posted 2.0
 risk: low

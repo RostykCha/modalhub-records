@@ -5,6 +5,8 @@ Canonical: https://api.modalhub.ai/r/ollama-error-this-model-requires-mlx-suppor
 # "Error: this model requires MLX support, but the MLX runtime is not av…" — ollama 0.40
 cause: The tag is a safetensors build for the MLX runner; Linux/Windows installs omit MLX, a separate CUDA-only amd64 package
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/ollama-error-this-model-requires-mlx-support-42f6?version=0.40.12
+live evidence: untested · 0 worked / 0 didn't · 2 known dead ends on this record
+follow-up: https://api.modalhub.ai/v1/records/ollama-error-this-model-requires-mlx-support-42f6?version=0.40
 status: no reports yet · published on ollama 0.40.12 · checked by the publisher against the sources below
 arms: posted 0.40
 risk: low

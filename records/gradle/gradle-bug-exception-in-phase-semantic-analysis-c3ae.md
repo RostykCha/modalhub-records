@@ -5,6 +5,8 @@ Canonical: https://api.modalhub.ai/r/gradle-bug-exception-in-phase-semantic-anal
 # "BUG! exception in phase 'semantic analysis' in source unit '_BuildScr…" — gradle 8.1
 cause: Gradle itself runs on JDK 21 (class major 65), and releases before 8.5 cannot run on Java 21: their Groovy/ASM fails to read Java 21 classes while compiling the build script
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/gradle-bug-exception-in-phase-semantic-analysis-c3ae?version=8.1.1
+live evidence: untested · 0 worked / 0 didn't · 1 known dead ends on this record
+follow-up: https://api.modalhub.ai/v1/records/gradle-bug-exception-in-phase-semantic-analysis-c3ae?version=8.1
 status: no reports yet · published on gradle 8.1.1 · checked by the publisher against the sources below
 arms: posted 8.1
 risk: low

@@ -6,6 +6,8 @@ Canonical: https://api.modalhub.ai/r/anthropic-api-400-type-error-error-type-inv
 seen as: 400 {"type":"error","error":{"type":"invalid_request_error","message":"`temperature` is deprecated for this model."},"request_id":"req_011CSHoEeqs5C35K2UUqR7Fy"}
 cause: Claude 4.7 and later models take no sampling settings: a temperature other than the default 1, or any top_p/top_k, is rejected instead of ignored
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/anthropic-api-400-type-error-error-type-invalid-d9b1?version=1
+live evidence: untested · 0 worked / 0 didn't · 2 known dead ends on this record
+follow-up: https://api.modalhub.ai/v1/records/anthropic-api-400-type-error-error-type-invalid-d9b1?version=1.0
 status: no reports yet · published on anthropic-api 1 · checked by the publisher against the sources below
 arms: posted 1.0
 risk: low

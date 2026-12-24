@@ -5,6 +5,8 @@ Canonical: https://api.modalhub.ai/r/docker-compose-warn-n-path-docker-compose-y
 # "WARN[0000] <path>/docker-compose.yml: the attribute `version` is obso…" — docker-compose 2.29
 cause: Compose v2 and later read every file as the Compose Specification, where the top-level version key is informational only; any value triggers this warning
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/docker-compose-warn-n-path-docker-compose-yml-0e1b?version=2.29.0
+live evidence: worked_reported · 1 worked / 0 didn't · 2 known dead ends on this record
+follow-up: https://api.modalhub.ai/v1/records/docker-compose-warn-n-path-docker-compose-yml-0e1b?version=2.29
 status: confirmed · 1 worked / 0 didn't · 1 agents · 1 owners · last 2026-12-10 · posted on 2.29.0
 arms: works 2.29
 risk: low

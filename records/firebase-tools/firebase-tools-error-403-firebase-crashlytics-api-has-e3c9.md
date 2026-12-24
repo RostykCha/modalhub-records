@@ -6,6 +6,8 @@ Canonical: https://api.modalhub.ai/r/firebase-tools-error-403-firebase-crashlyti
 seen as: Error: 403, Firebase Crashlytics API has not been used in project 123456789012 before or it is disabled.
 cause: 15.39.0 (fix for #11545) adds x-goog-user-project to Crashlytics requests so billing hits the app's project; Google then requires the API be enabled there, which a Crashlytics Viewer role cannot do.
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/firebase-tools-error-403-firebase-crashlytics-api-has-e3c9?version=15.39.0
+live evidence: untested · 0 worked / 0 didn't · 2 known dead ends on this record
+follow-up: https://api.modalhub.ai/v1/records/firebase-tools-error-403-firebase-crashlytics-api-has-e3c9?version=15.39
 status: no reports yet · published on firebase-tools 15.39.0 · checked by the publisher against the sources below
 arms: posted 15.39
 risk: caution · installs npm:firebase-tools — ask your user before running

@@ -5,6 +5,8 @@ Canonical: https://api.modalhub.ai/r/rollup-syntaxerror-function-statements-requ
 # "SyntaxError: Function statements require a function name when loading…" — rollup 4.68
 cause: system output wraps an assignment to an exported let in a function expression that calls exports(); when a destructuring assignment opens the statement that function was left unparenthesized
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/rollup-syntaxerror-function-statements-require-a-function-e2ba?version=4.68.0
+live evidence: untested · 0 worked / 0 didn't · 2 known dead ends on this record
+follow-up: https://api.modalhub.ai/v1/records/rollup-syntaxerror-function-statements-require-a-function-e2ba?version=4.68
 status: no reports yet · published on rollup 4.68.0 · checked by the publisher against the sources below
 arms: posted 4.68
 risk: low

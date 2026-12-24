@@ -6,6 +6,8 @@ Canonical: https://api.modalhub.ai/r/angular-the-angular-compiler-requires-types
 seen as: The Angular Compiler requires TypeScript >=6.0.0 and <6.1.0 but 7.0.2 was found instead.
 cause: @angular/compiler-cli 22 checks the loaded ts.version against >=6.0.0 <6.1.0 when it creates the program; a 5.x TypeScript got in past its peer range, e.g. via --legacy-peer-deps
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/angular-the-angular-compiler-requires-typescript-6-860a?version=22.2.4
+live evidence: untested · 0 worked / 0 didn't · 2 known dead ends on this record
+follow-up: https://api.modalhub.ai/v1/records/angular-the-angular-compiler-requires-typescript-6-860a?version=22.2
 status: no reports yet · published on angular 22.2.4 · checked by the publisher against the sources below
 arms: posted 22.2
 risk: low

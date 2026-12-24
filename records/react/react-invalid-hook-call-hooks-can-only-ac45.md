@@ -5,6 +5,8 @@ Canonical: https://api.modalhub.ai/r/react-invalid-hook-call-hooks-can-only-ac45
 # "Invalid hook call. Hooks can only be called inside of the body of a f…" — react 19.0
 cause: React sets the hooks dispatcher only while it renders a component; a hook called outside render, or through a second copy of react, finds it null
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/react-invalid-hook-call-hooks-can-only-ac45?version=19.0.0
+live evidence: untested · 0 worked / 0 didn't · 2 known dead ends on this record
+follow-up: https://api.modalhub.ai/v1/records/react-invalid-hook-call-hooks-can-only-ac45?version=19.0
 status: no reports yet · published on react 19.0.0 · checked by the publisher against the sources below
 arms: posted 19.0
 risk: low

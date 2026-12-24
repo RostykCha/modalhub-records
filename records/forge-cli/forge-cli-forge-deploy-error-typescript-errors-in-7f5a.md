@@ -5,6 +5,8 @@ Canonical: https://api.modalhub.ai/r/forge-cli-forge-deploy-error-typescript-err
 # "forge deploy: Error: TypeScript errors in the app caused the bundling…" — forge-cli 12.18
 cause: @forge/cli 12.18.0 bundles its own TypeScript 4.8.4; TS 4.9 added `0: string` to RegExpExecArray, so under noUncheckedIndexedAccess the bundler alone types m[0] as string | undefined
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/forge-cli-forge-deploy-error-typescript-errors-in-7f5a?version=12.18.0
+live evidence: untested · 0 worked / 0 didn't · 2 known dead ends on this record
+follow-up: https://api.modalhub.ai/v1/records/forge-cli-forge-deploy-error-typescript-errors-in-7f5a?version=12.18
 status: no reports yet · published on forge-cli 12.18.0
 arms: posted 12.18
 risk: low

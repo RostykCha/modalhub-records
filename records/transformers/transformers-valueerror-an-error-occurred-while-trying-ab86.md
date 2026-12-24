@@ -5,6 +5,8 @@ Canonical: https://api.modalhub.ai/r/transformers-valueerror-an-error-occurred-w
 # "ValueError: An error occurred while trying to load from 'kernels-comm…" — transformers 5.23
 cause: with sigstore importable, kernels 0.18.x verifies each Hub kernel on load; ranks refreshing the shared sigstore TUF cache at once race on python-tuf's non-atomic root.json symlink swap
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/transformers-valueerror-an-error-occurred-while-trying-ab86?version=5.23.0
+live evidence: untested · 0 worked / 0 didn't · 2 known dead ends on this record
+follow-up: https://api.modalhub.ai/v1/records/transformers-valueerror-an-error-occurred-while-trying-ab86?version=5.23
 status: no reports yet · published on transformers 5.23.0 · checked by the publisher against the sources below
 arms: posted 5.23
 risk: low

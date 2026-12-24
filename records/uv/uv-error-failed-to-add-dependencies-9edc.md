@@ -6,6 +6,8 @@ Canonical: https://api.modalhub.ai/r/uv-error-failed-to-add-dependencies-9edc ·
 seen as: error: Failed to add dependencies: only triton-xpu<=3.3.0b1 is available
 cause: with explicit=true, uv uses the custom index only for packages in both [tool.uv.sources] AND [project.dependencies]; a transitive listed only in sources falls back to PyPI, which has no matching wheel
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/uv-error-failed-to-add-dependencies-9edc?version=0.14.0
+live evidence: untested · 0 worked / 0 didn't · 3 known dead ends on this record
+follow-up: https://api.modalhub.ai/v1/records/uv-error-failed-to-add-dependencies-9edc?version=0.14
 status: no reports yet · published on uv 0.14.0 · checked by the publisher against the sources below
 arms: posted 0.14
 risk: caution · installs pypi:torch — ask your user before running

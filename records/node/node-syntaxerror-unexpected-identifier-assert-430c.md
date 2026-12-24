@@ -5,6 +5,8 @@ Canonical: https://api.modalhub.ai/r/node-syntaxerror-unexpected-identifier-asse
 # "SyntaxError: Unexpected identifier 'assert'" — node 22.0
 cause: Node 22 dropped the old import-assertions syntax (assert {...}); only import attributes (with {...}) parse, so assert after a module specifier is a syntax error
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/node-syntaxerror-unexpected-identifier-assert-430c?version=22.0.0
+live evidence: untested · 0 worked / 0 didn't · 2 known dead ends on this record
+follow-up: https://api.modalhub.ai/v1/records/node-syntaxerror-unexpected-identifier-assert-430c?version=22.0
 status: no reports yet · published on node 22.0.0 · checked by the publisher against the sources below
 arms: posted 22.0
 risk: low

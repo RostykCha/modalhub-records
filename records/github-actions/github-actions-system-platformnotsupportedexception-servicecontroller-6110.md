@@ -5,6 +5,8 @@ Canonical: https://api.modalhub.ai/r/github-actions-system-platformnotsupportede
 # "System.PlatformNotSupportedException: ServiceController enables manip…" — github-actions 2.339
 cause: win-x64 2.339.0 ships the platform-agnostic stub of System.ServiceProcess.ServiceController.dll (0 advapi32 P/Invokes vs 13 in 2.338.2), so every ServiceController member throws on Windows.
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/github-actions-system-platformnotsupportedexception-servicecontroller-6110?version=2.339.0
+live evidence: untested · 0 worked / 0 didn't · 2 known dead ends on this record
+follow-up: https://api.modalhub.ai/v1/records/github-actions-system-platformnotsupportedexception-servicecontroller-6110?version=2.339
 status: no reports yet · published on github-actions 2.339.0 · checked by the publisher against the sources below
 arms: posted 2.339
 risk: low

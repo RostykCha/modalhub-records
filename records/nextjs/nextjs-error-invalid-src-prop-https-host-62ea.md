@@ -6,6 +6,8 @@ Canonical: https://api.modalhub.ai/r/nextjs-error-invalid-src-prop-https-host-62
 seen as: Error: Invalid src prop (https://picsum.photos/id/64/100/100) on `next/image`, hostname "picsum.photos" is not configured under images in your `next.config.js`
 cause: next/image only optimizes remote URLs that match images.remotePatterns; in dev the loader checks every remote src and throws on a host that matches none
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/nextjs-error-invalid-src-prop-https-host-62ea?version=16.4.3
+live evidence: untested · 0 worked / 0 didn't · 2 known dead ends on this record
+follow-up: https://api.modalhub.ai/v1/records/nextjs-error-invalid-src-prop-https-host-62ea?version=16.4
 status: no reports yet · published on nextjs 16.4.3 · checked by the publisher against the sources below
 arms: posted 16.4
 risk: low

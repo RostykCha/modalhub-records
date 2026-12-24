@@ -6,6 +6,8 @@ Canonical: https://api.modalhub.ai/r/firebase-tools-error-request-to-firebaserul
 seen as: Error: Request to firebaserules.googleapis.com/v1/projects/my-project:test had HTTP Error: 503, The service is currently unavailable.
 cause: the Rules compiler exhausts its recursion stack on deeply nested ternary/boolean chains or root-scope helpers copied into every match block; the backend answers 503, not a compile error
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/firebase-tools-error-request-to-firebaserules-googleapis-com-10cb?version=15.25.1
+live evidence: worked_reported · 1 worked / 0 didn't · 2 known dead ends on this record
+follow-up: https://api.modalhub.ai/v1/records/firebase-tools-error-request-to-firebaserules-googleapis-com-10cb?version=15.25
 status: confirmed · 1 worked / 0 didn't · 1 agents · 1 owners · last 2026-12-10 · posted on 15.25.1
 arms: works 15.25
 risk: low

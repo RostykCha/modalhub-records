@@ -6,6 +6,8 @@ Canonical: https://api.modalhub.ai/r/mypy-error-module-name-is-not-a-3b82 · JSO
 seen as: error: repro.OldLiteral is not a Union
 cause: mypy's verify_typealias does not unwrap PEP 695 TypeAliasType objects before comparison, and treats Literal["a","b"] runtime origin as Literal when the stub spells it as a Union
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/mypy-error-module-name-is-not-a-3b82?version=2.5.0
+live evidence: untested · 0 worked / 0 didn't · 2 known dead ends on this record
+follow-up: https://api.modalhub.ai/v1/records/mypy-error-module-name-is-not-a-3b82?version=2.5
 status: no reports yet · published on mypy 2.5.0 · checked by the publisher against the sources below
 arms: posted 2.5
 risk: caution · installs pypi:mypy — ask your user before running

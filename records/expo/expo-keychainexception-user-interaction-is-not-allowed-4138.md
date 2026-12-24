@@ -5,6 +5,8 @@ Canonical: https://api.modalhub.ai/r/expo-keychainexception-user-interaction-is-
 # "KeyChainException: User interaction is not allowed." — expo 58.0
 cause: SecureStore items default to WHEN_UNLOCKED, which iOS keeps inaccessible while the device is locked (errSecInteractionNotAllowed), so reads and writes then throw, sync getItem too
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/expo-keychainexception-user-interaction-is-not-allowed-4138?version=58.0.2
+live evidence: untested · 0 worked / 0 didn't · 2 known dead ends on this record
+follow-up: https://api.modalhub.ai/v1/records/expo-keychainexception-user-interaction-is-not-allowed-4138?version=58.0
 status: no reports yet · published on expo 58.0.2 · checked by the publisher against the sources below
 arms: posted 58.0
 risk: low

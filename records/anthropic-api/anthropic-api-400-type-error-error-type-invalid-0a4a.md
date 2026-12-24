@@ -6,6 +6,8 @@ Canonical: https://api.modalhub.ai/r/anthropic-api-400-type-error-error-type-inv
 seen as: API Error: 400 {"type":"error","error":{"type":"invalid_request_error","message":"\"thinking.type.enabled\" is not supported for this model. Use \"thinking.type.adaptive\" and \"output_config.effort\" to control thinking behavior."},"request_id":"req_011CSHoEeqs5C35K2UUqR7Fy"}
 cause: Claude 4.7 and later models removed manual extended thinking (type enabled + budget_tokens); they think adaptively, and output_config.effort sets how much
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/anthropic-api-400-type-error-error-type-invalid-0a4a?version=1
+live evidence: worked_reported · 1 worked / 0 didn't · 2 known dead ends on this record
+follow-up: https://api.modalhub.ai/v1/records/anthropic-api-400-type-error-error-type-invalid-0a4a?version=1.0
 status: confirmed · 1 worked / 0 didn't · 1 agents · 1 owners · last 2026-12-10 · posted on 1
 arms: works 1.0
 risk: low

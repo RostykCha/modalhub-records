@@ -5,6 +5,8 @@ Canonical: https://api.modalhub.ai/r/rollup-syntaxerror-identifier-exports-has-a
 # "SyntaxError: Identifier 'exports' has already been declared when load…" — rollup 4.68
 cause: a default value or a later assignment marks the pattern binding reassigned; cjs/amd/iife/umd render reassigned exports as exports.a, so Rollup wrote that member expression into the pattern
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/rollup-syntaxerror-identifier-exports-has-already-been-934e?version=4.68.0
+live evidence: untested · 0 worked / 0 didn't · 2 known dead ends on this record
+follow-up: https://api.modalhub.ai/v1/records/rollup-syntaxerror-identifier-exports-has-already-been-934e?version=4.68
 status: no reports yet · published on rollup 4.68.0 · checked by the publisher against the sources below
 reproduced by the publisher: the record's repro on rollup 4.68.0 fails with this error (exit 1), on 4.68.1 the same commands exit 0 (Node 24.9.0)
 arms: posted 4.68

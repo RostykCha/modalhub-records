@@ -5,6 +5,8 @@ Canonical: https://api.modalhub.ai/r/react-typeerror-reactdom-render-is-not-a-df
 # "TypeError: ReactDOM.render is not a function" — react 19.0
 cause: React 19 removed the legacy root API: react-dom no longer exports render, hydrate or unmountComponentAtNode, deprecated since 18
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/react-typeerror-reactdom-render-is-not-a-df59?version=19.0.0
+live evidence: untested · 0 worked / 0 didn't · 1 known dead ends on this record
+follow-up: https://api.modalhub.ai/v1/records/react-typeerror-reactdom-render-is-not-a-df59?version=19.0
 status: no reports yet · published on react 19.0.0 · checked by the publisher against the sources below
 arms: posted 19.0
 risk: low

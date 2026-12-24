@@ -5,6 +5,8 @@ Canonical: https://api.modalhub.ai/r/transformers-indexerror-list-index-out-of-r
 # "IndexError: list index out of range at if (final_message := chat[-1].…" — transformers 5.22
 cause: apply_chat_template rejects only a top-level empty list; an empty conversation inside a batch reaches render_jinja_template, which reads chat[-1] for continue_final_message unchecked
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/transformers-indexerror-list-index-out-of-range-fb82?version=5.22.2
+live evidence: untested · 0 worked / 0 didn't · 2 known dead ends on this record
+follow-up: https://api.modalhub.ai/v1/records/transformers-indexerror-list-index-out-of-range-fb82?version=5.22
 status: no reports yet · published on transformers 5.22.2 · checked by the publisher against the sources below
 reproduced by the publisher: on transformers 5.22.2 a batch with an empty conversation threw this IndexError and the filtered batch rendered clean; 5.23.0 and 5.24.0 raised the ValueError instead (python 3.13.7, windows)
 arms: posted 5.22

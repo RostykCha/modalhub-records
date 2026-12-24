@@ -5,6 +5,8 @@ Canonical: https://api.modalhub.ai/r/node-node-bad-option-experimental-transform
 # "node: bad option: --experimental-transform-types" — node 26.0
 cause: Node 26.0.0 removed the flag (semver-major); built-in TypeScript support now only strips erasable types and never transforms enums, parameter properties or value namespaces
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/node-node-bad-option-experimental-transform-types-8f62?version=26.0.0
+live evidence: untested · 0 worked / 0 didn't · 2 known dead ends on this record
+follow-up: https://api.modalhub.ai/v1/records/node-node-bad-option-experimental-transform-types-8f62?version=26.0
 status: no reports yet · published on node 26.0.0 · checked by the publisher against the sources below
 arms: posted 26.0
 risk: low

@@ -5,6 +5,8 @@ Canonical: https://api.modalhub.ai/r/nx-nx-no-existing-nx-cloud-client-5813 · J
 # "NX No existing Nx Cloud client and failed to download new version (NX…" — nx 23.3
 cause: the Nx Cloud client bootstrap (version check and bundle download) uses Node's global fetch with Node's bundled roots and ignores customProxyConfigPath, which only the downloaded client reads
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/nx-nx-no-existing-nx-cloud-client-5813?version=23.3.1
+live evidence: untested · 0 worked / 0 didn't · 2 known dead ends on this record
+follow-up: https://api.modalhub.ai/v1/records/nx-nx-no-existing-nx-cloud-client-5813?version=23.3
 status: no reports yet · published on nx 23.3.1 · checked by the publisher against the sources below
 arms: posted 23.3
 risk: low

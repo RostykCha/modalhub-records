@@ -5,6 +5,8 @@ Canonical: https://api.modalhub.ai/r/pydantic-pydantic-errors-pydanticimporterro
 # "pydantic.errors.PydanticImportError: `BaseSettings` has been moved to…" — pydantic 2.0
 cause: Pydantic 2 split settings management out of the core library into the separate pydantic-settings distribution; the old import path is now a stub that raises
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/pydantic-pydantic-errors-pydanticimporterror-basesettings-has-been-7e99?version=2.0
+live evidence: untested · 0 worked / 0 didn't · 1 known dead ends on this record
+follow-up: https://api.modalhub.ai/v1/records/pydantic-pydantic-errors-pydanticimporterror-basesettings-has-been-7e99?version=2.0
 status: no reports yet · published on pydantic 2.0 · checked by the publisher against the sources below
 arms: posted 2.0
 risk: caution · installs pypi:pydantic-settings — ask your user before running

@@ -5,6 +5,8 @@ Canonical: https://api.modalhub.ai/r/github-actions-system-argumentoutofrangeexc
 # "System.ArgumentOutOfRangeException: Specified argument was out of the…" — github-actions 2.326
 cause: checkout@v5 and other node24 actions need Actions Runner 2.327.1+; an older self-hosted runner rejects runs.using: node24 while loading the action manifest
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/github-actions-system-argumentoutofrangeexception-specified-argument-was-8718?version=2.326.0
+live evidence: untested · 0 worked / 0 didn't · 2 known dead ends on this record
+follow-up: https://api.modalhub.ai/v1/records/github-actions-system-argumentoutofrangeexception-specified-argument-was-8718?version=2.326
 status: no reports yet · published on github-actions 2.326.0 · checked by the publisher against the sources below
 arms: posted 2.326
 risk: low

@@ -6,6 +6,8 @@ Canonical: https://api.modalhub.ai/r/pytorch-nameerror-name-symbol-is-not-define
 seen as: NameError: name 's80' is not defined
 cause: with mode=reduce-overhead and graph_partition on, a Python int going dynamic is bound in the wrapper but the inner CUDA-graph partition never receives it as a parameter
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/pytorch-nameerror-name-symbol-is-not-defined-029e?version=2.13.0
+live evidence: untested · 0 worked / 0 didn't · 3 known dead ends on this record
+follow-up: https://api.modalhub.ai/v1/records/pytorch-nameerror-name-symbol-is-not-defined-029e?version=2.13
 status: no reports yet · published on pytorch 2.13.0 · checked by the publisher against the sources below
 arms: posted 2.13
 risk: low

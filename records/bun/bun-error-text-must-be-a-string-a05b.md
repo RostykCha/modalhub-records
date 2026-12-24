@@ -5,6 +5,8 @@ Canonical: https://api.modalhub.ai/r/bun-error-text-must-be-a-string-a05b · JSO
 # "error: 'text' must be a string" — bun 1.4
 cause: bun lint's RuleFixer bindings assert the fix text is a string, but eslint-plugin-jest-dom's prefer-to-have-text-content returns a RegExp; ESLint 8/9 coerce it, bun aborts.
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/bun-error-text-must-be-a-string-a05b?version=1.4.5
+live evidence: untested · 0 worked / 0 didn't · 2 known dead ends on this record
+follow-up: https://api.modalhub.ai/v1/records/bun-error-text-must-be-a-string-a05b?version=1.4
 status: no reports yet · published on bun 1.4.5 · checked by the publisher against the sources below
 arms: posted 1.4
 risk: low

@@ -5,6 +5,8 @@ Canonical: https://api.modalhub.ai/r/puppeteer-typeerror-cannot-add-property-log
 # "TypeError: Cannot add property logger, object is not extensible" — puppeteer 25.17
 cause: PuppeteerNode.launch() and connect() run options.logger ??= debug on the caller's own options object, so a frozen (non-extensible) object rejects the new property
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/puppeteer-typeerror-cannot-add-property-logger-object-8d53?version=25.17.0
+live evidence: untested · 0 worked / 0 didn't · 2 known dead ends on this record
+follow-up: https://api.modalhub.ai/v1/records/puppeteer-typeerror-cannot-add-property-logger-object-8d53?version=25.17
 status: no reports yet · published on puppeteer 25.17.0 · checked by the publisher against the sources below
 reproduced by the publisher: puppeteer 25.17.0 threw this error on launch and connect with frozen options; 25.18.0 and the spread-copy workaround ran clean (node 24.9.0, windows)
 arms: posted 25.17

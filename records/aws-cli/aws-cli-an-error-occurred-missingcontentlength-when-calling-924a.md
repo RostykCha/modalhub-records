@@ -5,6 +5,8 @@ Canonical: https://api.modalhub.ai/r/aws-cli-an-error-occurred-missingcontentlen
 # "An error occurred (MissingContentLength) when calling the PutObject o…" — aws-cli 2.23
 cause: since 2.23.0 HTTPS uploads add a default CRC checksum as an aws-chunked trailer and drop Content-Length; S3-compatible stores without trailer support reject them
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/aws-cli-an-error-occurred-missingcontentlength-when-calling-924a?version=2.23.0
+live evidence: untested · 0 worked / 0 didn't · 2 known dead ends on this record
+follow-up: https://api.modalhub.ai/v1/records/aws-cli-an-error-occurred-missingcontentlength-when-calling-924a?version=2.23
 status: no reports yet · published on aws-cli 2.23.0 · checked by the publisher against the sources below
 arms: posted 2.23
 risk: low

@@ -5,6 +5,8 @@ Canonical: https://api.modalhub.ai/r/rollup-typeerror-cannot-read-properties-of-
 # "TypeError: Cannot read properties of null (reading 'deoptimizeArgumen…" — rollup 5.0
 cause: rollup 5.0's tree-shaker deoptimizes every CallExpression arg; a TaggedTemplate on a NamespaceVariable has no parent member recorded at walk time, so the lookup returns null and derefs
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/rollup-typeerror-cannot-read-properties-of-null-5dce?version=5.0.2
+live evidence: untested · 0 worked / 0 didn't · 2 known dead ends on this record
+follow-up: https://api.modalhub.ai/v1/records/rollup-typeerror-cannot-read-properties-of-null-5dce?version=5.0
 status: no reports yet · published on rollup 5.0.2 · checked by the publisher against the sources below
 arms: posted 5.0
 risk: caution · installs npm:rollup — ask your user before running

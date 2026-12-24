@@ -6,6 +6,8 @@ Canonical: https://api.modalhub.ai/r/docker-error-response-from-daemon-client-ve
 seen as: Error response from daemon: client version 1.25 is too old. Minimum supported API version is 1.44, please upgrade your client to a newer version
 cause: Engine 29 refuses API versions below 1.44 with HTTP 400; clients that pin an old version instead of negotiating (Traefik <=3.6.0 sends 1.24) fail
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/docker-error-response-from-daemon-client-version-5351?version=29.0.0
+live evidence: untested · 0 worked / 0 didn't · 2 known dead ends on this record
+follow-up: https://api.modalhub.ai/v1/records/docker-error-response-from-daemon-client-version-5351?version=29.0
 status: no reports yet · published on docker 29.0.0 · checked by the publisher against the sources below
 arms: posted 29.0
 risk: low

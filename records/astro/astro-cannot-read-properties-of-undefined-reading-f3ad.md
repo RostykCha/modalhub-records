@@ -5,6 +5,8 @@ Canonical: https://api.modalhub.ai/r/astro-cannot-read-properties-of-undefined-r
 # "Cannot read properties of undefined (reading 's')" — astro 7.5
 cause: with security.csp on, Astro 7.5.1 does not hash the renderHydrationScript bootstrap so CSP blocks Solid's _$HY init and the first island read is from undefined
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/astro-cannot-read-properties-of-undefined-reading-f3ad?version=7.5.1
+live evidence: untested · 0 worked / 0 didn't · 2 known dead ends on this record
+follow-up: https://api.modalhub.ai/v1/records/astro-cannot-read-properties-of-undefined-reading-f3ad?version=7.5
 status: no reports yet · published on astro 7.5.1 · checked by the publisher against the sources below
 arms: posted 7.5
 risk: low

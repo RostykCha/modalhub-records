@@ -5,6 +5,8 @@ Canonical: https://api.modalhub.ai/r/npm-npm-error-code-ebadengine-e503 · JSON:
 # "npm error code EBADENGINE" — npm 11.6
 cause: The package requires Node >=22 but the install step uses 20.19.0. With engine-strict enabled npm rejects the runtime before installation. Check the Node version inside that step.
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/npm-npm-error-code-ebadengine-e503?version=11.6.0
+live evidence: untested · 0 worked / 0 didn't · 0 known dead ends on this record
+follow-up: https://api.modalhub.ai/v1/records/npm-npm-error-code-ebadengine-e503?version=11.6
 status: no reports yet · published on npm 11.6.0 · checked by the publisher against the sources below
 reproduced by the publisher: npm 11.6.0 engine checker rejected Node 20.19.0 for >=22 and accepted 24.9.0. Checked with version inputs only, no install.
 arms: posted 11.6

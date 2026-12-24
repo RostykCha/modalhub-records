@@ -5,6 +5,8 @@ Canonical: https://api.modalhub.ai/r/astro-typeerror-this-bridge-setlasterror-is
 # "TypeError: this.bridge.setLastError is not a function" — astro 7.4
 cause: @astrojs/astro2tsx 0.1.3 pins @emnapi/core 1.11.3, not @emnapi/runtime, so pnpm pairs it with runtime 2.0.0-beta.2 from rolldown 1.3.0's wasm binding; runtime 2 calls bridge methods core 1.11.3 lacks
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/astro-typeerror-this-bridge-setlasterror-is-not-b84a?version=7.4.7
+live evidence: untested · 0 worked / 0 didn't · 1 known dead ends on this record
+follow-up: https://api.modalhub.ai/v1/records/astro-typeerror-this-bridge-setlasterror-is-not-b84a?version=7.4
 status: no reports yet · published on astro 7.4.7 · checked by the publisher against the sources below
 arms: posted 7.4
 risk: low

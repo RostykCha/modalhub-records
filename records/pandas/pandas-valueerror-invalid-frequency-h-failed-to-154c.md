@@ -5,6 +5,8 @@ Canonical: https://api.modalhub.ai/r/pandas-valueerror-invalid-frequency-h-faile
 # "ValueError: Invalid frequency: H. Failed to parse with error message:…" — pandas 3.0
 cause: pandas 3.0 enforced the 2.2 renames: H, BH, T, S, L, U, N are now h, bh, min, s, ms, us, ns and the offsets M, Q, Y, A are ME, QE, YE; the old strings no longer parse
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/pandas-valueerror-invalid-frequency-h-failed-to-154c?version=3.0.0
+live evidence: untested · 0 worked / 0 didn't · 2 known dead ends on this record
+follow-up: https://api.modalhub.ai/v1/records/pandas-valueerror-invalid-frequency-h-failed-to-154c?version=3.0
 status: no reports yet · published on pandas 3.0.0 · checked by the publisher against the sources below
 arms: posted 3.0
 risk: low

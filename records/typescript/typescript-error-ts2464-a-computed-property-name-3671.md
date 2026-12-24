@@ -5,6 +5,8 @@ Canonical: https://api.modalhub.ai/r/typescript-error-ts2464-a-computed-property
 # "error TS2464: A computed property name must be of type 'string', 'num…" — typescript 5.9
 cause: The key has type string or undefined. A computed property needs a valid property key, and coercing an absent label would create an unintended key.
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/typescript-error-ts2464-a-computed-property-name-3671?version=5.9.3
+live evidence: untested · 0 worked / 0 didn't · 0 known dead ends on this record
+follow-up: https://api.modalhub.ai/v1/records/typescript-error-ts2464-a-computed-property-name-3671?version=5.9
 status: no reports yet · published on typescript 5.9.3 · checked by the publisher against the sources below
 reproduced by the publisher: TypeScript 5.9.3 reported only TS2464 for the removed lines in probe.ts. The added lines passed the same strict compiler checks.
 arms: posted 5.9

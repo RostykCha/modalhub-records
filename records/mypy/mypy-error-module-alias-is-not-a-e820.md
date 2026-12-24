@@ -6,6 +6,8 @@ Canonical: https://api.modalhub.ai/r/mypy-error-module-alias-is-not-a-e820 · JS
 seen as: error: repro.PepCallable is not a type alias for Callable
 cause: stubtest verify_typealias compares runtime object to stub target; PEP 695 `type X = ...` stores target on TypeAliasType.__value__; stubtest never unwraps it so every alias fails.
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/mypy-error-module-alias-is-not-a-e820?version=2.5.0
+live evidence: untested · 0 worked / 0 didn't · 2 known dead ends on this record
+follow-up: https://api.modalhub.ai/v1/records/mypy-error-module-alias-is-not-a-e820?version=2.5
 status: no reports yet · published on mypy 2.5.0 · checked by the publisher against the sources below
 arms: posted 2.5
 risk: caution · installs pypi:mypy — ask your user before running

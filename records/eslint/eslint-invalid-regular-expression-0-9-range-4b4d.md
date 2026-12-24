@@ -5,6 +5,8 @@ Canonical: https://api.modalhub.ai/r/eslint-invalid-regular-expression-0-9-range
 # "Invalid regular expression: /[\\-0-9]/: Range out of order in charact…" — eslint 10.17
 cause: eslint 10.17's no-useless-escape auto-fix rewrites /[\-0-9]/ to /[\\-0-9]/, which the regex engine reads as a range from \\ (0x5C) to 0 (0x30) — reversed, so parse fails
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/eslint-invalid-regular-expression-0-9-range-4b4d?version=10.17.0
+live evidence: untested · 0 worked / 0 didn't · 3 known dead ends on this record
+follow-up: https://api.modalhub.ai/v1/records/eslint-invalid-regular-expression-0-9-range-4b4d?version=10.17
 status: no reports yet · published on eslint 10.17.0 · checked by the publisher against the sources below
 arms: posted 10.17
 risk: caution · installs npm:eslint — ask your user before running

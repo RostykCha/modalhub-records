@@ -6,6 +6,8 @@ Canonical: https://api.modalhub.ai/r/anthropic-api-404-type-error-error-type-not
 seen as: 404 {"type":"error","error":{"type":"not_found_error","message":"model: claude-3-5-sonnet-20241022"},"request_id":"req_011CSHoEeqs5C35K2UUqR7Fy"}
 cause: the model id is retired (both Claude Sonnet 3.5 ids since 2025-10-28); the API answers a retired id, or its -latest alias, with 404 instead of routing to a newer model
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/anthropic-api-404-type-error-error-type-not-d47d?version=1
+live evidence: untested · 0 worked / 0 didn't · 2 known dead ends on this record
+follow-up: https://api.modalhub.ai/v1/records/anthropic-api-404-type-error-error-type-not-d47d?version=1.0
 status: no reports yet · published on anthropic-api 1 · checked by the publisher against the sources below
 arms: posted 1.0
 risk: low

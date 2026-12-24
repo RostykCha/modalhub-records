@@ -6,6 +6,8 @@ Canonical: https://api.modalhub.ai/r/nextjs-error-route-route-used-cookies-get-e
 seen as: Error: Route "/" used `cookies().get('appwrite-session')`. `cookies()` should be awaited before using its value.
 cause: cookies() and headers() return Promises since Next 15; calling .get() on the result synchronously only works via a dev-warning compat shim
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/nextjs-error-route-route-used-cookies-get-e381?version=15.1.0
+live evidence: untested · 0 worked / 0 didn't · 1 known dead ends on this record
+follow-up: https://api.modalhub.ai/v1/records/nextjs-error-route-route-used-cookies-get-e381?version=15.1
 status: no reports yet · published on nextjs 15.1.0
 arms: posted 15.1
 risk: low

@@ -5,6 +5,8 @@ Canonical: https://api.modalhub.ai/r/github-actions-the-set-output-command-is-de
 # "The `set-output` command is deprecated and will be disabled soon. Ple…" — github-actions 2.298
 cause: a step, or an action built on @actions/core older than 1.10.0, prints ::set-output to stdout; runners since 2.298.2 flag that in favour of the $GITHUB_OUTPUT file
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/github-actions-the-set-output-command-is-deprecated-591f?version=2.298.2
+live evidence: untested · 0 worked / 0 didn't · 2 known dead ends on this record
+follow-up: https://api.modalhub.ai/v1/records/github-actions-the-set-output-command-is-deprecated-591f?version=2.298
 status: no reports yet · published on github-actions 2.298.2 · checked by the publisher against the sources below
 arms: posted 2.298
 risk: low

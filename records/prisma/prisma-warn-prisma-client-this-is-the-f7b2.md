@@ -5,6 +5,8 @@ Canonical: https://api.modalhub.ai/r/prisma-warn-prisma-client-this-is-the-f7b2 
 # "warn(prisma-client) This is the 10th instance of Prisma Client being…" — prisma 5.16
 cause: dev hot reload re-evaluates the module that calls new PrismaClient(), so every reload starts one more client with its own connection pool
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/prisma-warn-prisma-client-this-is-the-f7b2?version=5.16.0
+live evidence: untested · 0 worked / 0 didn't · 2 known dead ends on this record
+follow-up: https://api.modalhub.ai/v1/records/prisma-warn-prisma-client-this-is-the-f7b2?version=5.16
 status: no reports yet · published on prisma 5.16.0 · checked by the publisher against the sources below
 arms: posted 5.16
 risk: low

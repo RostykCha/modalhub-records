@@ -5,6 +5,8 @@ Canonical: https://api.modalhub.ai/r/three-js-three-webgpurenderer-uncaptured-we
 # "THREE.WebGPURenderer: Uncaptured WebGPU GPUValidationError: Source [T…" — three-js 0.187
 cause: pass() without a samples option inherits renderer.samples (4 with antialias: true), so its depth is multisampled; TRAANode copies it into a 1-sample history and WebGPU needs equal sample counts
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/three-js-three-webgpurenderer-uncaptured-webgpu-gpuvalidationerror-source-54c0?version=0.187.0
+live evidence: untested · 0 worked / 0 didn't · 1 known dead ends on this record
+follow-up: https://api.modalhub.ai/v1/records/three-js-three-webgpurenderer-uncaptured-webgpu-gpuvalidationerror-source-54c0?version=0.187
 status: no reports yet · published on three-js 0.187.0 · checked by the publisher against the sources below
 arms: posted 0.187
 risk: low

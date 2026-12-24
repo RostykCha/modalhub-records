@@ -5,6 +5,8 @@ Canonical: https://api.modalhub.ai/r/pnpm-pnpm-install-with-nodelinker-hoisted-w
 # "pnpm install with nodeLinker: hoisted writes <pkg> only at the worksp…" — pnpm 12.15
 cause: pnpm 12's hoister stamped every peer variant of a package version with the first-seen variant's snapshot key, so it saw one locator, deduped the variants and never nested the second
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/pnpm-pnpm-install-with-nodelinker-hoisted-writes-8d13?version=12.15.0
+live evidence: untested · 0 worked / 0 didn't · 2 known dead ends on this record
+follow-up: https://api.modalhub.ai/v1/records/pnpm-pnpm-install-with-nodelinker-hoisted-writes-8d13?version=12.15
 status: no reports yet · published on pnpm 12.15.0 · checked by the publisher against the sources below
 arms: posted 12.15
 risk: low

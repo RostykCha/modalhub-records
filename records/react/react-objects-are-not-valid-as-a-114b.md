@@ -6,6 +6,8 @@ Canonical: https://api.modalhub.ai/r/react-objects-are-not-valid-as-a-114b · JS
 seen as: Uncaught Error: Objects are not valid as a React child (found: object with keys {_id, name}). If you meant to render a collection of children, use an array instead.
 cause: JSX renders strings, numbers, elements and arrays of them; a plain object or a Date has no rendering, so React throws while reconciling children
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/react-objects-are-not-valid-as-a-114b?version=19.0.0
+live evidence: untested · 0 worked / 0 didn't · 1 known dead ends on this record
+follow-up: https://api.modalhub.ai/v1/records/react-objects-are-not-valid-as-a-114b?version=19.0
 status: no reports yet · published on react 19.0.0
 arms: posted 19.0
 risk: low

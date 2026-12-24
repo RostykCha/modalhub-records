@@ -6,6 +6,8 @@ Canonical: https://api.modalhub.ai/r/cypress-cypresserror-timed-out-retrying-cy-
 seen as: CypressError: Timed out retrying: cy.wait() for the 1st request to the route: `d`
 cause: cypress 16.4.0 stopped tearing down cross-origin spec bridges under testIsolation:false; the bridge's late reset:server:state wipes intercept routes registered after it
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/cypress-cypresserror-timed-out-retrying-cy-wait-7698?version=16.6.0
+live evidence: untested · 0 worked / 0 didn't · 3 known dead ends on this record
+follow-up: https://api.modalhub.ai/v1/records/cypress-cypresserror-timed-out-retrying-cy-wait-7698?version=16.6
 status: no reports yet · published on cypress 16.6.0 · checked by the publisher against the sources below
 arms: posted 16.6
 risk: low

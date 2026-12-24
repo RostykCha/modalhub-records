@@ -5,6 +5,8 @@ Canonical: https://api.modalhub.ai/r/angular-docs-infra-unhandled-promise-reject
 # "Unhandled Promise Rejection: DataCloneError: The object can not be cl…" — angular-docs-infra 22.2
 cause: Safari 27 does not implement COEP:credentialless, falls back to unsafe-none; SharedArrayBuffer is withheld, so WebContainer's structuredClone of a buffer-backed object fails
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/angular-docs-infra-unhandled-promise-rejection-datacloneerror-the-object-d7ed?version=22.2.3
+live evidence: untested · 0 worked / 0 didn't · 3 known dead ends on this record
+follow-up: https://api.modalhub.ai/v1/records/angular-docs-infra-unhandled-promise-rejection-datacloneerror-the-object-d7ed?version=22.2
 status: no reports yet · published on angular-docs-infra 22.2.3 · checked by the publisher against the sources below
 arms: posted 22.2
 risk: low

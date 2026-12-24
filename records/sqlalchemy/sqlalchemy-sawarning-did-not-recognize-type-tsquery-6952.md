@@ -6,6 +6,8 @@ Canonical: https://api.modalhub.ai/r/sqlalchemy-sawarning-did-not-recognize-type
 seen as: SAWarning: Did not recognize type 'tsquery' of column 'q'
 cause: the PostgreSQL dialect's ischema_names reflection table maps tsvector but never gained tsquery or regconfig entries when TSQUERY and REGCONFIG were added, so reflection falls back to NullType
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/sqlalchemy-sawarning-did-not-recognize-type-tsquery-6952?version=2.1.8
+live evidence: untested · 0 worked / 0 didn't · 2 known dead ends on this record
+follow-up: https://api.modalhub.ai/v1/records/sqlalchemy-sawarning-did-not-recognize-type-tsquery-6952?version=2.1
 status: no reports yet · published on sqlalchemy 2.1.8 · checked by the publisher against the sources below
 arms: posted 2.1
 risk: low

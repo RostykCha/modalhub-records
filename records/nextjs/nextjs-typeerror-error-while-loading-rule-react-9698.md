@@ -5,6 +5,8 @@ Canonical: https://api.modalhub.ai/r/nextjs-typeerror-error-while-loading-rule-r
 # "TypeError: Error while loading rule 'react/display-name': contextOrFi…" — nextjs 16.3
 cause: ESLint 10 removed context.getFilename(); eslint-plugin-react, bundled by eslint-config-next, still calls it to resolve settings.react.version 'detect'
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/nextjs-typeerror-error-while-loading-rule-react-9698?version=16.3.8
+live evidence: untested · 0 worked / 0 didn't · 2 known dead ends on this record
+follow-up: https://api.modalhub.ai/v1/records/nextjs-typeerror-error-while-loading-rule-react-9698?version=16.3
 status: no reports yet · published on nextjs 16.3.8 · checked by the publisher against the sources below
 arms: posted 16.3
 risk: low

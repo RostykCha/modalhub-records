@@ -6,6 +6,8 @@ Canonical: https://api.modalhub.ai/r/nestjs-the-packet-length-n-exceeds-the-22b6
 seen as: The packet length (40770) exceeds the maximum allowed length
 cause: JsonSocket compared maxBufferSize with everything buffered from one read before taking complete packets off it, so several packets that each fit the limit exceeded it together
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/nestjs-the-packet-length-n-exceeds-the-22b6?version=12.4.2
+live evidence: untested · 0 worked / 0 didn't · 2 known dead ends on this record
+follow-up: https://api.modalhub.ai/v1/records/nestjs-the-packet-length-n-exceeds-the-22b6?version=12.4
 status: no reports yet · published on nestjs 12.4.2 · checked by the publisher against the sources below
 arms: posted 12.4
 risk: low

@@ -5,6 +5,8 @@ Canonical: https://api.modalhub.ai/r/node-error-invalid-package-config-nul-packa
 # "Error: Invalid package config \\.\nul\package.json." — node 26.12
 cause: A SEA built with useVfs mounts its assets VFS only in the main thread, so a Worker given a path inside it reads the real file system, here the NUL device
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/node-error-invalid-package-config-nul-package-e1cb?version=26.12.1
+live evidence: untested · 0 worked / 0 didn't · 2 known dead ends on this record
+follow-up: https://api.modalhub.ai/v1/records/node-error-invalid-package-config-nul-package-e1cb?version=26.12
 status: no reports yet · published on node 26.12.1 · checked by the publisher against the sources below
 arms: posted 26.12
 risk: low

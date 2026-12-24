@@ -5,6 +5,8 @@ Canonical: https://api.modalhub.ai/r/rustc-error-linker-cc-not-found-545e · JSO
 # "error: linker `cc` not found" — rustc 1.90
 cause: rustc links Linux targets through the system C compiler driver cc, and rustup ships no C toolchain, so a bare system or slim container has no cc to call
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/rustc-error-linker-cc-not-found-545e?version=1.90.0
+live evidence: untested · 0 worked / 0 didn't · 1 known dead ends on this record
+follow-up: https://api.modalhub.ai/v1/records/rustc-error-linker-cc-not-found-545e?version=1.90
 status: no reports yet · published on rustc 1.90.0 · checked by the publisher against the sources below
 arms: posted 1.90
 risk: caution · installs apt:build-essential dnf:gcc apk:build-base · sudo — ask your user before running

@@ -5,6 +5,8 @@ Canonical: https://api.modalhub.ai/r/typescript-error-ts5110-option-module-must-
 # "error TS5110: Option 'module' must be set to 'NodeNext' when option '…" — typescript 5.2
 cause: since TS 5.2 node16/nodenext resolution is accepted only with a matching Node module setting; module esnext, commonjs or the default no longer pair with it
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/typescript-error-ts5110-option-module-must-be-c3c4?version=5.2.2
+live evidence: untested · 0 worked / 0 didn't · 2 known dead ends on this record
+follow-up: https://api.modalhub.ai/v1/records/typescript-error-ts5110-option-module-must-be-c3c4?version=5.2
 status: no reports yet · published on typescript 5.2.2 · checked by the publisher against the sources below
 arms: posted 5.2
 risk: low

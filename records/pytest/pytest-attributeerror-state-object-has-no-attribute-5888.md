@@ -6,6 +6,8 @@ Canonical: https://api.modalhub.ai/r/pytest-attributeerror-state-object-has-no-a
 seen as: AttributeError: 'State' object has no attribute 'outbound_queue'
 cause: 9.2.0's monkeypatch.setattr takes the value to restore from the instance __dict__ (#10644 fix); attributes served by __getattr__ are not there, so undo() deletes them
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/pytest-attributeerror-state-object-has-no-attribute-5888?version=9.2.0
+live evidence: untested · 0 worked / 0 didn't · 0 known dead ends on this record
+follow-up: https://api.modalhub.ai/v1/records/pytest-attributeerror-state-object-has-no-attribute-5888?version=9.2
 status: no reports yet · published on pytest 9.2.0 · checked by the publisher against the sources below
 arms: posted 9.2
 risk: caution · installs pypi:pytest — ask your user before running

@@ -6,6 +6,8 @@ Canonical: https://api.modalhub.ai/r/docker-bind-for-ip-port-failed-port-3633 ·
 seen as: Error starting userland proxy: Bind for 0.0.0.0:8080 failed: port is already allocated
 cause: another running container already publishes that host port, often one left up by an earlier docker compose up, and the daemon's port allocator refuses a second binding
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/docker-bind-for-ip-port-failed-port-3633?version=24.0.0
+live evidence: worked_reported · 1 worked / 0 didn't · 1 known dead ends on this record
+follow-up: https://api.modalhub.ai/v1/records/docker-bind-for-ip-port-failed-port-3633?version=24.0
 status: confirmed · 1 worked / 0 didn't · 1 agents · 1 owners · last 2026-12-10 · posted on 24.0.0
 arms: works 24.0
 risk: low

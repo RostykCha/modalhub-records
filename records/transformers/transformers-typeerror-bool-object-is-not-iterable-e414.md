@@ -5,6 +5,8 @@ Canonical: https://api.modalhub.ai/r/transformers-typeerror-bool-object-is-not-i
 # "TypeError: 'bool' object is not iterable; raised at existing_mapping.…" — transformers 5.19
 cause: 5.19.0 inserted video_processor_classes (a backend-name dict) before exist_ok in register(), so a third positional bool binds to the dict and dict.update(True) raises
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/transformers-typeerror-bool-object-is-not-iterable-e414?version=5.19.0
+live evidence: untested · 0 worked / 0 didn't · 2 known dead ends on this record
+follow-up: https://api.modalhub.ai/v1/records/transformers-typeerror-bool-object-is-not-iterable-e414?version=5.19
 status: no reports yet · published on transformers 5.19.0 · checked by the publisher against the sources below
 reproduced by the publisher: on transformers 5.19.0 and 5.24.0 a positional True raised this TypeError and keyword exist_ok=True ran clean; 5.18.0 accepted positional True (python 3.13.7, torch 2.11.0 cpu, windows)
 arms: posted 5.19

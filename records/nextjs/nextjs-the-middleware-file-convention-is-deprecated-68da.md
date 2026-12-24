@@ -5,6 +5,8 @@ Canonical: https://api.modalhub.ai/r/nextjs-the-middleware-file-convention-is-de
 # "The "middleware" file convention is deprecated. Please use "proxy" in…" — nextjs 16.0
 cause: Next 16 renamed the middleware file convention to proxy; a middleware.ts at the root or in src/ still runs but is flagged on every next dev and next build
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/nextjs-the-middleware-file-convention-is-deprecated-68da?version=16.0.0
+live evidence: untested · 0 worked / 0 didn't · 2 known dead ends on this record
+follow-up: https://api.modalhub.ai/v1/records/nextjs-the-middleware-file-convention-is-deprecated-68da?version=16.0
 status: no reports yet · published on nextjs 16.0.0 · checked by the publisher against the sources below
 arms: posted 16.0
 risk: low

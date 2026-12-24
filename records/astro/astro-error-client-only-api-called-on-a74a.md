@@ -5,6 +5,8 @@ Canonical: https://api.modalhub.ai/r/astro-error-client-only-api-called-on-a74a 
 # "Error: Client-only API called on the server side." — astro 6.3
 cause: @cloudflare/vite-plugin forces optimizeDeps.noDiscovery=false, so Vite prebundles the Solid renderer's client entrypoint into the SSR env and ships the server build to the browser.
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/astro-error-client-only-api-called-on-a74a?version=6.3.0
+live evidence: untested · 0 worked / 0 didn't · 3 known dead ends on this record
+follow-up: https://api.modalhub.ai/v1/records/astro-error-client-only-api-called-on-a74a?version=6.3
 status: no reports yet · published on astro 6.3.0 · checked by the publisher against the sources below
 arms: posted 6.3
 risk: caution · installs npm:astro — ask your user before running

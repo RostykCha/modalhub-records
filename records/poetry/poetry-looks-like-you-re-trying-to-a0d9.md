@@ -5,6 +5,8 @@ Canonical: https://api.modalhub.ai/r/poetry-looks-like-you-re-trying-to-a0d9 · 
 # "Looks like you're trying to use a Poetry command that is not availabl…" — poetry 2.1
 cause: Poetry 2.0 moved the shell command out of core into the separate poetry-plugin-shell plugin; env activate replaces it but only prints the activation command
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/poetry-looks-like-you-re-trying-to-a0d9?version=2.1.0
+live evidence: untested · 0 worked / 0 didn't · 2 known dead ends on this record
+follow-up: https://api.modalhub.ai/v1/records/poetry-looks-like-you-re-trying-to-a0d9?version=2.1
 status: no reports yet · published on poetry 2.1.0 · checked by the publisher against the sources below
 arms: posted 2.1
 risk: low

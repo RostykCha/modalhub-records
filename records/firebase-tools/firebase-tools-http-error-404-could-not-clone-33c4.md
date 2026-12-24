@@ -6,6 +6,8 @@ Canonical: https://api.modalhub.ai/r/firebase-tools-http-error-404-could-not-clo
 seen as: HTTP Error: 404, Could not clone object 9e3a2c7e-2f1b-4e9a-b0a0-1234567890ab.zip from gcf-v2-uploads-123456789012.us-west2.cloudfunctions.appspot.com to object api/function-source.zip in bucket gcf-v2-sources-123456789012-us-west2. No such object
 cause: firebase-tools builds the CFv2 patch mask with proto.fieldMasks which emits storageSource.bucket+object but not .generation, so CFv2 keeps the stale generation and 404s on clone
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/firebase-tools-http-error-404-could-not-clone-33c4?version=15.39.0
+live evidence: untested · 0 worked / 0 didn't · 3 known dead ends on this record
+follow-up: https://api.modalhub.ai/v1/records/firebase-tools-http-error-404-could-not-clone-33c4?version=15.39
 status: no reports yet · published on firebase-tools 15.39.0 · checked by the publisher against the sources below
 arms: posted 15.39
 risk: caution · installs npm:firebase-tools — ask your user before running

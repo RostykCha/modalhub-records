@@ -5,6 +5,8 @@ Canonical: https://api.modalhub.ai/r/expo-unsatisfiedlinkerror-dlopen-failed-lib
 # "UnsatisfiedLinkError: dlopen failed: library "libexpo-sqlite.so" not…" — expo 57.0
 cause: the prebuilt AAR published in expo-sqlite 57.0.5 holds jni/arm64-v8a/libexpo-sqlite.so only (57.0.4 had all four ABIs), so loadLibrary fails on x86, x86_64 and armeabi-v7a
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/expo-unsatisfiedlinkerror-dlopen-failed-library-libexpo-sqlite-0ffd?version=57.0.5
+live evidence: untested · 0 worked / 0 didn't · 2 known dead ends on this record
+follow-up: https://api.modalhub.ai/v1/records/expo-unsatisfiedlinkerror-dlopen-failed-library-libexpo-sqlite-0ffd?version=57.0
 status: no reports yet · published on expo 57.0.5 · checked by the publisher against the sources below
 arms: posted 57.0
 risk: low

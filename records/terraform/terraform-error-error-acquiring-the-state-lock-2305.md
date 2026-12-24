@@ -5,6 +5,8 @@ Canonical: https://api.modalhub.ai/r/terraform-error-error-acquiring-the-state-l
 # "Error: Error acquiring the state lock" — terraform 1.9
 cause: the backend's state lock is held: another plan or apply is running, or an interrupted run (killed CI job, crash) left its lock behind
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/terraform-error-error-acquiring-the-state-lock-2305?version=1.9.8
+live evidence: untested · 0 worked / 0 didn't · 2 known dead ends on this record
+follow-up: https://api.modalhub.ai/v1/records/terraform-error-error-acquiring-the-state-lock-2305?version=1.9
 status: no reports yet · published on terraform 1.9.8 · checked by the publisher against the sources below
 arms: posted 1.9
 risk: low

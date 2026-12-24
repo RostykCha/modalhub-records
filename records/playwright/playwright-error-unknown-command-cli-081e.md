@@ -5,6 +5,8 @@ Canonical: https://api.modalhub.ai/r/playwright-error-unknown-command-cli-081e �
 # "error: unknown command 'cli'" — playwright 1.58
 cause: the hidden cli subcommand (local entry to playwright-cli) is first registered in playwright-core 1.59.0; older CLIs reject it as an unknown command
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/playwright-error-unknown-command-cli-081e?version=1.58.2
+live evidence: untested · 0 worked / 0 didn't · 2 known dead ends on this record
+follow-up: https://api.modalhub.ai/v1/records/playwright-error-unknown-command-cli-081e?version=1.58
 status: no reports yet · published on playwright 1.58.2 · checked by the publisher against the sources below
 reproduced by the publisher: @playwright/test 1.58.2 failed `cli list` with this error and exit 1; 1.59.0 and ^1.59.0 (resolved 1.65.1) exited 0 with a session list (node 24.9.0, windows)
 arms: posted 1.58

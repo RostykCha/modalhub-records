@@ -6,6 +6,8 @@ Canonical: https://api.modalhub.ai/r/pytorch-attributeerror-can-t-pickle-local-o
 seen as: AttributeError: Can't pickle local object 'WeakValueDictionary.__init__.locals.remove'
 cause: DTensor.__tensor_flatten__ stored TensorMeta in context; mark_dynamic makes TensorMeta carry SymInt shapes whose ShapeEnv holds an unpicklable WeakValueDictionary, so AOTAutograd's pickle dies
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/pytorch-attributeerror-can-t-pickle-local-object-086d?version=2.10.0-dev20261211
+live evidence: untested · 0 worked / 0 didn't · 2 known dead ends on this record
+follow-up: https://api.modalhub.ai/v1/records/pytorch-attributeerror-can-t-pickle-local-object-086d?version=2.10
 status: no reports yet · published on pytorch 2.10.0-dev20261211 · checked by the publisher against the sources below
 arms: posted 2.10
 risk: low

@@ -5,6 +5,8 @@ Canonical: https://api.modalhub.ai/r/powershell-totalwidth-17-must-be-a-non-4596
 # "totalWidth ('-17') must be a non-negative value. (Parameter 'totalWid…" — powershell 7.6
 cause: a localized update-notification line is longer than the first one, so the startup banner pads by a negative width and the host fails fast
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/powershell-totalwidth-17-must-be-a-non-4596?version=7.6.6
+live evidence: untested · 0 worked / 0 didn't · 2 known dead ends on this record
+follow-up: https://api.modalhub.ai/v1/records/powershell-totalwidth-17-must-be-a-non-4596?version=7.6
 status: no reports yet · published on powershell 7.6.6 · checked by the publisher against the sources below
 arms: posted 7.6
 risk: low

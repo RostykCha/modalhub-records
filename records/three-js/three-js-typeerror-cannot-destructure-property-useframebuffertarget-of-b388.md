@@ -5,6 +5,8 @@ Canonical: https://api.modalhub.ai/r/three-js-typeerror-cannot-destructure-prope
 # "TypeError: Cannot destructure property 'useFrameBufferTarget' of 'thi…" — three-js 0.187
 cause: r187's compileAsync() keeps its pre-compile state in one renderer field across an await; a second call overwrites and clears it, so the first restores the wrong state and the other reads null
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/three-js-typeerror-cannot-destructure-property-useframebuffertarget-of-b388?version=0.187.0
+live evidence: untested · 0 worked / 0 didn't · 0 known dead ends on this record
+follow-up: https://api.modalhub.ai/v1/records/three-js-typeerror-cannot-destructure-property-useframebuffertarget-of-b388?version=0.187
 status: no reports yet · published on three-js 0.187.0 · checked by the publisher against the sources below
 arms: posted 0.187
 risk: low

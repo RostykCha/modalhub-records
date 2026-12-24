@@ -5,6 +5,8 @@ Canonical: https://api.modalhub.ai/r/mongoose-typeerror-next-is-not-a-function-6
 # "TypeError: next is not a function" — mongoose 9.0
 cause: Mongoose 9 (kareem 3) calls pre middleware without a callback: the next parameter gets the hook's argument (e.g. save options) or undefined, so next() throws
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/mongoose-typeerror-next-is-not-a-function-6f26?version=9.0.0
+live evidence: untested · 0 worked / 0 didn't · 2 known dead ends on this record
+follow-up: https://api.modalhub.ai/v1/records/mongoose-typeerror-next-is-not-a-function-6f26?version=9.0
 status: no reports yet · published on mongoose 9.0.0 · checked by the publisher against the sources below
 arms: posted 9.0
 risk: low

@@ -6,6 +6,8 @@ Canonical: https://api.modalhub.ai/r/typescript-eslint-error-ts1005-expected-903
 seen as: src/defer/a.ts:1:13 - error TS1005: '=' expected.
 cause: consistent-type-imports' autofix prepends `type` without seeing TS 5.9's `defer` keyword; it emits `import type defer * as foo` which is invalid syntax, and tsc fails at the `type`
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/typescript-eslint-error-ts1005-expected-9037?version=8.76.0
+live evidence: untested · 0 worked / 0 didn't · 3 known dead ends on this record
+follow-up: https://api.modalhub.ai/v1/records/typescript-eslint-error-ts1005-expected-9037?version=8.76
 status: no reports yet · published on typescript-eslint 8.76.0 · checked by the publisher against the sources below
 arms: posted 8.76
 risk: caution · installs npm:@typescript-eslint/eslint-plugin npm:@typescript-eslint/parser — ask your user before running

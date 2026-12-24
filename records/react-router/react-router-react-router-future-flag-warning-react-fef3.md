@@ -5,6 +5,8 @@ Canonical: https://api.modalhub.ai/r/react-router-react-router-future-flag-warni
 # "⚠️ React Router Future Flag Warning: React Router will begin wrapping…" — react-router 6.30
 cause: 6.28+ console.warns once per v7 behavior change whose future flag is undefined; v7_startTransition is read from the BrowserRouter or RouterProvider future prop
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/react-router-react-router-future-flag-warning-react-fef3?version=6.30.1
+live evidence: untested · 0 worked / 0 didn't · 2 known dead ends on this record
+follow-up: https://api.modalhub.ai/v1/records/react-router-react-router-future-flag-warning-react-fef3?version=6.30
 status: no reports yet · published on react-router 6.30.1 · checked by the publisher against the sources below
 arms: posted 6.30
 risk: low

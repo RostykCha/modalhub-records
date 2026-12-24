@@ -5,6 +5,8 @@ Canonical: https://api.modalhub.ai/r/jest-syntaxerror-unexpected-token-export-b6
 # "SyntaxError: Unexpected token 'export'" — jest 29.7
 cause: Jest runs tests as CommonJS and its default transformIgnorePatterns skips node_modules, so an ESM-only dependency reaches the CommonJS loader untranspiled
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/jest-syntaxerror-unexpected-token-export-b6fe?version=29.7.0
+live evidence: untested · 0 worked / 0 didn't · 2 known dead ends on this record
+follow-up: https://api.modalhub.ai/v1/records/jest-syntaxerror-unexpected-token-export-b6fe?version=29.7
 status: no reports yet · published on jest 29.7.0 · checked by the publisher against the sources below
 arms: posted 29.7
 risk: low

@@ -5,6 +5,8 @@ Canonical: https://api.modalhub.ai/r/eslint-plugin-react-hooks-npm-error-peer-es
 # "npm error peer eslint@"^3.0.0 || ^4.0.0 || ^5.0.0 || ^6.0.0 || ^7.0.0…" — eslint-plugin-react-hooks 7.0
 cause: 7.0.1 declares eslint peers only up to ^9, so npm 7+ will not build a tree that pairs it with eslint 10; 7.1.0 is the first release that lists ^10.0.0
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/eslint-plugin-react-hooks-npm-error-peer-eslint-3-0-55d9?version=7.0.1
+live evidence: untested · 0 worked / 0 didn't · 2 known dead ends on this record
+follow-up: https://api.modalhub.ai/v1/records/eslint-plugin-react-hooks-npm-error-peer-eslint-3-0-55d9?version=7.0
 status: no reports yet · published on eslint-plugin-react-hooks 7.0.1 · checked by the publisher against the sources below
 arms: posted 7.0
 risk: low

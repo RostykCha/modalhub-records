@@ -6,6 +6,8 @@ Canonical: https://api.modalhub.ai/r/powershell-version-7-7-0-of-package-6c1c ·
 seen as: Version 7.7.0 of package powershell.linux-x64 is not found in NuGet feeds https://api.nuget.org/v3/index.json.
 cause: the 7.7.0 PowerShell package on nuget.org is a 31 KB pointer whose DotnetToolSettings.xml maps each RID to a PowerShell.<rid> package, and none of those eight RID packages were published
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/powershell-version-7-7-0-of-package-6c1c?version=7.7.0
+live evidence: untested · 0 worked / 0 didn't · 2 known dead ends on this record
+follow-up: https://api.modalhub.ai/v1/records/powershell-version-7-7-0-of-package-6c1c?version=7.7
 status: no reports yet · published on powershell 7.7.0 · checked by the publisher against the sources below
 arms: posted 7.7
 risk: low

@@ -5,6 +5,8 @@ Canonical: https://api.modalhub.ai/r/node-typeerror-cannot-read-properties-of-un
 # "TypeError: Cannot read properties of undefined (reading 'prototype')…" — node 25.0
 cause: Node 25 removed buffer.SlowBuffer; buffer-equal-constant-time reads SlowBuffer.prototype at load, and jwa before 1.4.2/2.0.1 (via jsonwebtoken > jws) requires it eagerly
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/node-typeerror-cannot-read-properties-of-undefined-e45d?version=25.0.0
+live evidence: untested · 0 worked / 0 didn't · 2 known dead ends on this record
+follow-up: https://api.modalhub.ai/v1/records/node-typeerror-cannot-read-properties-of-undefined-e45d?version=25.0
 status: no reports yet · published on node 25.0.0 · checked by the publisher against the sources below
 arms: posted 25.0
 risk: low

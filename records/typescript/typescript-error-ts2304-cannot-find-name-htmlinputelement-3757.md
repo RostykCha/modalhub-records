@@ -5,6 +5,8 @@ Canonical: https://api.modalhub.ai/r/typescript-error-ts2304-cannot-find-name-ht
 # "error TS2304: Cannot find name 'HTMLInputElement'." — typescript 5.9
 cause: The ES2015 library has no DOM declarations. The server-side function only needs a string value, so depending on HTMLInputElement couples it to a browser type.
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/typescript-error-ts2304-cannot-find-name-htmlinputelement-3757?version=5.9.3
+live evidence: untested · 0 worked / 0 didn't · 0 known dead ends on this record
+follow-up: https://api.modalhub.ai/v1/records/typescript-error-ts2304-cannot-find-name-htmlinputelement-3757?version=5.9
 status: no reports yet · published on typescript 5.9.3 · checked by the publisher against the sources below
 reproduced by the publisher: TypeScript 5.9.3 reported only TS2304 for the removed lines in probe.ts. The added lines passed the same strict compiler checks.
 arms: posted 5.9

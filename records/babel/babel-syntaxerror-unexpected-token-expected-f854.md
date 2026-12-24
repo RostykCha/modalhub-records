@@ -6,6 +6,8 @@ Canonical: https://api.modalhub.ai/r/babel-syntaxerror-unexpected-token-expected
 seen as: SyntaxError: Unexpected token, expected ";" (2:0)
 cause: @babel/generator's TSNonNullExpression printer calls print(expression) without noLineTerminatorAfter; a trailing line/block comment inside drops the parens and re-parse splits ! from its operand
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/babel-syntaxerror-unexpected-token-expected-f854?version=8.1.5
+live evidence: untested · 0 worked / 0 didn't · 3 known dead ends on this record
+follow-up: https://api.modalhub.ai/v1/records/babel-syntaxerror-unexpected-token-expected-f854?version=8.1
 status: no reports yet · published on babel 8.1.5 · checked by the publisher against the sources below
 arms: posted 8.1
 risk: low

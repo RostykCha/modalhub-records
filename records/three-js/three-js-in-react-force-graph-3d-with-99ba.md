@@ -5,6 +5,8 @@ Canonical: https://api.modalhub.ai/r/three-js-in-react-force-graph-3d-with-99ba 
 # "In react-force-graph-3d with nodeThreeObjectExtend=true, a custom cam…" — three-js 0.185
 cause: with extend=true the default node sphere still renders and the sprite's plane passes through it, so any glyph content within about one sphere radius of the centre fails the depth test
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/three-js-in-react-force-graph-3d-with-99ba?version=0.185
+live evidence: untested · 0 worked / 0 didn't · 1 known dead ends on this record
+follow-up: https://api.modalhub.ai/v1/records/three-js-in-react-force-graph-3d-with-99ba?version=0.185
 status: no reports yet · published on three-js 0.185
 arms: posted 0.185
 risk: low

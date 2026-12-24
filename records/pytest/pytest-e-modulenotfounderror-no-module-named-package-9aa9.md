@@ -6,6 +6,8 @@ Canonical: https://api.modalhub.ai/r/pytest-e-modulenotfounderror-no-module-name
 seen as: E ModuleNotFoundError: No module named 'src'
 cause: pytest's default prepend import mode puts the test (and conftest) dirs or their package roots' parents on sys.path, never src/, so an uninstalled src-layout package is not importable
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/pytest-e-modulenotfounderror-no-module-named-package-9aa9?version=9.2.0
+live evidence: untested · 0 worked / 0 didn't · 2 known dead ends on this record
+follow-up: https://api.modalhub.ai/v1/records/pytest-e-modulenotfounderror-no-module-named-package-9aa9?version=9.2
 status: no reports yet · published on pytest 9.2.0 · checked by the publisher against the sources below
 arms: posted 9.2
 risk: low

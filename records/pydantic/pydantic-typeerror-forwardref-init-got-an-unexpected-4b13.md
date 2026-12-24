@@ -5,6 +5,8 @@ Canonical: https://api.modalhub.ai/r/pydantic-typeerror-forwardref-init-got-an-u
 # "TypeError: ForwardRef.__init__() got an unexpected keyword argument '…" — pydantic 2.14
 cause: pydantic 2.14.0 calls typing.ForwardRef(..., is_class=True) for string annotations without the 2.13 shim; Python 3.10.0's ForwardRef has no is_class (added in 3.10.1)
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/pydantic-typeerror-forwardref-init-got-an-unexpected-4b13?version=2.14.0
+live evidence: untested · 0 worked / 0 didn't · 0 known dead ends on this record
+follow-up: https://api.modalhub.ai/v1/records/pydantic-typeerror-forwardref-init-got-an-unexpected-4b13?version=2.14
 status: no reports yet · published on pydantic 2.14.0 · checked by the publisher against the sources below
 arms: posted 2.14
 risk: caution · installs pypi:pydantic — ask your user before running

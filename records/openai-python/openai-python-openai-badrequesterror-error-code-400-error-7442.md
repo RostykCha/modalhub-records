@@ -5,6 +5,8 @@ Canonical: https://api.modalhub.ai/r/openai-python-openai-badrequesterror-error-
 # "openai.BadRequestError: Error code: 400 - {'error': {'message': "Unsu…" — openai-python 1.99
 cause: reasoning models (o-series, gpt-5 family except gpt-5-chat) reject the legacy max_tokens on Chat Completions; their cap is max_completion_tokens, which also counts reasoning tokens
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/openai-python-openai-badrequesterror-error-code-400-error-7442?version=1.99.9
+live evidence: untested · 0 worked / 0 didn't · 2 known dead ends on this record
+follow-up: https://api.modalhub.ai/v1/records/openai-python-openai-badrequesterror-error-code-400-error-7442?version=1.99
 status: no reports yet · published on openai-python 1.99.9 · checked by the publisher against the sources below
 arms: posted 1.99
 risk: low

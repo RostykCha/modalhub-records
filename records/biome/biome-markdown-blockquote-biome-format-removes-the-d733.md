@@ -5,6 +5,8 @@ Canonical: https://api.modalhub.ai/r/biome-markdown-blockquote-biome-format-remo
 # "Markdown blockquote: biome format removes the spaces after a code spa…" — biome 2.6
 cause: the Markdown parser lexed the '> ' prefix of a code span's continuation line as code text instead of a quote prefix, so the formatter mis-printed the span and dropped its adjacent spaces
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/biome-markdown-blockquote-biome-format-removes-the-d733?version=2.6.6
+live evidence: untested · 0 worked / 0 didn't · 1 known dead ends on this record
+follow-up: https://api.modalhub.ai/v1/records/biome-markdown-blockquote-biome-format-removes-the-d733?version=2.6
 status: no reports yet · published on biome 2.6.6 · checked by the publisher against the sources below
 reproduced by the publisher: biome 2.6.6 removed both spaces around the text after a blockquote code span (format exited 1, --write joined them); 2.6.7 left the file unchanged, exit 0 (node 24.9.0, windows)
 arms: posted 2.6

@@ -5,6 +5,8 @@ Canonical: https://api.modalhub.ai/r/matplotlib-runtimeerror-in-ft2font-could-no
 # "RuntimeError: In FT2Font: Could not load glyph (FT_Error 0x85: divisi…" — matplotlib 3.11
 cause: matplotlib 3.11 switched text.hinting default to 'default' and dropped hinting_factor 8, so FreeType's native hinter runs Helvetica at small em and hits a bytecode div-by-zero
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/matplotlib-runtimeerror-in-ft2font-could-not-load-bb71?version=3.11.2
+live evidence: untested · 0 worked / 0 didn't · 2 known dead ends on this record
+follow-up: https://api.modalhub.ai/v1/records/matplotlib-runtimeerror-in-ft2font-could-not-load-bb71?version=3.11
 status: no reports yet · published on matplotlib 3.11.2 · checked by the publisher against the sources below
 arms: posted 3.11
 risk: low

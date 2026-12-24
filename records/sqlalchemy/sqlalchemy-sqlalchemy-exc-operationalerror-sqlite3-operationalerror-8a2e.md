@@ -5,6 +5,8 @@ Canonical: https://api.modalhub.ai/r/sqlalchemy-sqlalchemy-exc-operationalerror-
 # "sqlalchemy.exc.OperationalError: (sqlite3.OperationalError) database…" — sqlalchemy 2.1
 cause: a task cancelled mid cursor.execute() on aiosqlite leaves the driver cursor open; Python 3.11+ sqlite3.Connection.close() no longer finalizes outstanding statements, so the read lock holds until GC
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/sqlalchemy-sqlalchemy-exc-operationalerror-sqlite3-operationalerror-8a2e?version=2.1.9
+live evidence: untested · 0 worked / 0 didn't · 3 known dead ends on this record
+follow-up: https://api.modalhub.ai/v1/records/sqlalchemy-sqlalchemy-exc-operationalerror-sqlite3-operationalerror-8a2e?version=2.1
 status: no reports yet · published on sqlalchemy 2.1.9 · checked by the publisher against the sources below
 arms: posted 2.1
 risk: low

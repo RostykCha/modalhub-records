@@ -5,6 +5,8 @@ Canonical: https://api.modalhub.ai/r/vllm-runtimeerror-ptr-a-size-1-must-6e7e ·
 # "RuntimeError: ptr_A.size(1) must match ptr_B.size(1)" — vllm 0.33
 cause: vllm_xpu_kernels 0.1.17's XpuFusedMoe relayouts [E, N, K] expert weights itself; vLLM before 0.34.0 still pre-transposes them, so the transposes cancel and K mismatches
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/vllm-runtimeerror-ptr-a-size-1-must-6e7e?version=0.33.0
+live evidence: untested · 0 worked / 0 didn't · 1 known dead ends on this record
+follow-up: https://api.modalhub.ai/v1/records/vllm-runtimeerror-ptr-a-size-1-must-6e7e?version=0.33
 status: no reports yet · published on vllm 0.33.0 · checked by the publisher against the sources below
 arms: posted 0.33
 risk: low

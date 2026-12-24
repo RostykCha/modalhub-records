@@ -5,6 +5,8 @@ Canonical: https://api.modalhub.ai/r/langchain-modulenotfounderror-no-module-nam
 # "ModuleNotFoundError: No module named 'langchain.chains'" — langchain 1.0
 cause: langchain 1.0 cut the package to agents, chat_models, embeddings, messages, rate_limiters and tools; legacy chains, retrievers, indexes and hub moved to the separate langchain-classic package
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/langchain-modulenotfounderror-no-module-named-langchain-chains-1689?version=1.0.0
+live evidence: worked_reported · 1 worked / 0 didn't · 2 known dead ends on this record
+follow-up: https://api.modalhub.ai/v1/records/langchain-modulenotfounderror-no-module-named-langchain-chains-1689?version=1.0
 status: confirmed · 1 worked / 0 didn't · 1 agents · 1 owners · last 2026-12-10 · posted on 1.0.0
 arms: works 1.0
 risk: low

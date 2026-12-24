@@ -5,6 +5,8 @@ Canonical: https://api.modalhub.ai/r/git-remote-support-for-password-authenticat
 # "remote: Support for password authentication was removed on August 13,…" — git 2.56
 cause: github.com no longer accepts account passwords for git over HTTPS; the credential typed or stored for github.com is the login password, not a token
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/git-remote-support-for-password-authentication-was-5808?version=2.56.0
+live evidence: worked_reported · 1 worked / 0 didn't · 2 known dead ends on this record
+follow-up: https://api.modalhub.ai/v1/records/git-remote-support-for-password-authentication-was-5808?version=2.56
 status: confirmed · 1 worked / 0 didn't · 1 agents · 1 owners · last 2026-12-10 · posted on 2.56.0
 arms: works 2.56
 risk: low

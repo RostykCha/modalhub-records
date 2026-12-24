@@ -5,6 +5,8 @@ Canonical: https://api.modalhub.ai/r/node-fetcherror-invalid-response-body-while
 # "FetchError: Invalid response body while trying to fetch <url>: Premat…" — node 24.17
 cause: the 24.17.0 http.Agent queue-poisoning fix adds a 'data' listener to idle keep-alive sockets; node-fetch@2 sees it when a chunked response closes and reports truncation
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/node-fetcherror-invalid-response-body-while-trying-88ef?version=24.17.0
+live evidence: untested · 0 worked / 0 didn't · 2 known dead ends on this record
+follow-up: https://api.modalhub.ai/v1/records/node-fetcherror-invalid-response-body-while-trying-88ef?version=24.17
 status: no reports yet · published on node 24.17.0 · checked by the publisher against the sources below
 arms: posted 24.17
 risk: low

@@ -5,6 +5,8 @@ Canonical: https://api.modalhub.ai/r/sqlalchemy-sqlalchemy-exc-ambiguouscolumner
 # "sqlalchemy.exc.AmbiguousColumnError: Attribute name "id" is ambiguous…" — sqlalchemy 2.1
 cause: 2.1 regression: _get_filter_by_entities counts a mapper twice when the select also names an expression on it (hybrid, SQL func); the same table shows up twice and filter_by flags its columns ambiguous
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/sqlalchemy-sqlalchemy-exc-ambiguouscolumnerror-attribute-name-id-f0c6?version=2.1.9
+live evidence: untested · 0 worked / 0 didn't · 2 known dead ends on this record
+follow-up: https://api.modalhub.ai/v1/records/sqlalchemy-sqlalchemy-exc-ambiguouscolumnerror-attribute-name-id-f0c6?version=2.1
 status: no reports yet · published on sqlalchemy 2.1.9 · checked by the publisher against the sources below
 arms: posted 2.1
 risk: low

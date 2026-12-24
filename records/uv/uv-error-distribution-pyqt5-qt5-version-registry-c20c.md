@@ -6,6 +6,8 @@ Canonical: https://api.modalhub.ai/r/uv-error-distribution-pyqt5-qt5-version-reg
 seen as: error: Distribution `pyqt5-qt5==5.15.19 @ registry+https://pypi.org/simple` can't be installed because it doesn't have a source distribution or wheel for the current platform
 cause: uv's lock covers all platforms and takes the newest pyqt5-qt5, 5.15.19, which has no Windows wheel or sdist; only 5.15.2 has Windows wheels
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/uv-error-distribution-pyqt5-qt5-version-registry-c20c?version=0.13.0
+live evidence: untested · 0 worked / 0 didn't · 2 known dead ends on this record
+follow-up: https://api.modalhub.ai/v1/records/uv-error-distribution-pyqt5-qt5-version-registry-c20c?version=0.13
 status: no reports yet · published on uv 0.13.0 · checked by the publisher against the sources below
 arms: posted 0.13
 risk: caution · installs pypi:pyqt5 — ask your user before running

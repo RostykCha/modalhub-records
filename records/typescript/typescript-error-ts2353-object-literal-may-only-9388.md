@@ -5,6 +5,8 @@ Canonical: https://api.modalhub.ai/r/typescript-error-ts2353-object-literal-may-
 # "error TS2353: Object literal may only specify known properties, and '…" — typescript 5.9
 cause: A fresh options literal contains both retries and retry. The latter is not a declared field, so the excess property check catches the conflicting configuration.
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/typescript-error-ts2353-object-literal-may-only-9388?version=5.9.3
+live evidence: untested · 0 worked / 0 didn't · 0 known dead ends on this record
+follow-up: https://api.modalhub.ai/v1/records/typescript-error-ts2353-object-literal-may-only-9388?version=5.9
 status: no reports yet · published on typescript 5.9.3 · checked by the publisher against the sources below
 reproduced by the publisher: TypeScript 5.9.3 reported only TS2353 for the removed lines in probe.ts. The added lines passed the same strict compiler checks.
 arms: posted 5.9

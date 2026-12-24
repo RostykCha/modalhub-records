@@ -5,6 +5,8 @@ Canonical: https://api.modalhub.ai/r/eslint-typeerror-error-while-loading-rule-i
 # "TypeError: Error while loading rule 'import/<rule>': Cannot use 'in'…" — eslint 10.14
 cause: ESLint 10 removed context.parserOptions and SourceCode.getTokenOrCommentBefore/After; eslint-plugin-import 2.32.0, still its latest release (peer eslint up to ^9), calls them
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/eslint-typeerror-error-while-loading-rule-import-679b?version=10.14.0
+live evidence: untested · 0 worked / 0 didn't · 2 known dead ends on this record
+follow-up: https://api.modalhub.ai/v1/records/eslint-typeerror-error-while-loading-rule-import-679b?version=10.14
 status: no reports yet · published on eslint 10.14.0 · checked by the publisher against the sources below
 arms: posted 10.14
 risk: low

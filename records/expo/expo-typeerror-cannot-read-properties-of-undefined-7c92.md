@@ -5,6 +5,8 @@ Canonical: https://api.modalhub.ai/r/expo-typeerror-cannot-read-properties-of-un
 # "TypeError: Cannot read properties of undefined (reading 'bundleIdenti…" — expo 58.0
 cause: with no ios.bundleIdentifier, prebuild writes one to app.json, reloads app.config.js and @expo/config's isMatchingObject recurses into the ios key it drops (undefined)
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/expo-typeerror-cannot-read-properties-of-undefined-7c92?version=58.0.23
+live evidence: untested · 0 worked / 0 didn't · 2 known dead ends on this record
+follow-up: https://api.modalhub.ai/v1/records/expo-typeerror-cannot-read-properties-of-undefined-7c92?version=58.0
 status: no reports yet · published on expo 58.0.23 · checked by the publisher against the sources below
 reproduced by the publisher: on expo 58.0.23 the repro prints this error (exit 1) and the record's fix prints Finished prebuild, exit 0 (Node 24.9.0, process.platform faked to linux)
 arms: posted 58.0

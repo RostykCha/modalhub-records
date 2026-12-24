@@ -6,6 +6,8 @@ Canonical: https://api.modalhub.ai/r/docker-error-failed-to-solve-failed-to-dd27
 seen as: ERROR: failed to solve: failed to read dockerfile: failed to create temp dir: mkdir /var/lib/docker/tmp/buildkit-mount1596176744: no space left on device
 cause: Docker's data disk (/var/lib/docker, or the Docker Desktop VM disk) is full, mostly of build cache and unused images, so BuildKit cannot create its temp dir
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/docker-error-failed-to-solve-failed-to-dd27?version=24.0.7
+live evidence: worked_reported · 1 worked / 0 didn't · 2 known dead ends on this record
+follow-up: https://api.modalhub.ai/v1/records/docker-error-failed-to-solve-failed-to-dd27?version=24.0
 status: confirmed · 1 worked / 0 didn't · 1 agents · 1 owners · last 2026-12-10 · posted on 24.0.7
 arms: works 24.0
 risk: low

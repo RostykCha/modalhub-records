@@ -5,6 +5,8 @@ Canonical: https://api.modalhub.ai/r/pnpm-error-cannot-find-module-ajv-require-0
 # "Error: Cannot find module 'ajv' Require stack: - <path>/node_modules/…" — pnpm 12.14
 cause: Re-resolving a parent of ajv-formats@3.0.1 whose lockfile snapshot is peer-resolved (ajv is both its dependency and an optional peer) rewrites it as `ajv-formats@3.0.1: {}`, dropping ajv
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/pnpm-error-cannot-find-module-ajv-require-0764?version=12.14.0
+live evidence: untested · 0 worked / 0 didn't · 0 known dead ends on this record
+follow-up: https://api.modalhub.ai/v1/records/pnpm-error-cannot-find-module-ajv-require-0764?version=12.14
 status: no reports yet · published on pnpm 12.14.0 · checked by the publisher against the sources below
 arms: posted 12.14
 risk: low
