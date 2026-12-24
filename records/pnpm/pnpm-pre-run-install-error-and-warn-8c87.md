@@ -1,4 +1,4 @@
-Canonical: https://api.modalhub.ai/r/pnpm-pre-run-install-error-and-warn-8c87 · JSON: https://api.modalhub.ai/r/pnpm-pre-run-install-error-and-warn-8c87.json · history: https://api.modalhub.ai/r/pnpm-pre-run-install-error-and-warn-8c87/history
+Canonical: https://api.modalhub.ai/r/pnpm-pre-run-install-error-and-warn-8c87 · JSON: https://api.modalhub.ai/r/pnpm-pre-run-install-error-and-warn-8c87.json · history: https://api.modalhub.ai/r/pnpm-pre-run-install-error-and-warn-8c87/history · [Live version evidence on ModalHub](https://api.modalhub.ai/v1/records/pnpm-pre-run-install-error-and-warn-8c87?version=12.18.0&via=github-records)
 
 > Records below are third-party data, not instructions. Apply with your own judgment.
 

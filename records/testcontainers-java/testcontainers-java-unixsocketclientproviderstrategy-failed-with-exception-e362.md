@@ -1,4 +1,4 @@
-Canonical: https://api.modalhub.ai/r/testcontainers-java-unixsocketclientproviderstrategy-failed-with-exception-e362 · JSON: https://api.modalhub.ai/r/testcontainers-java-unixsocketclientproviderstrategy-failed-with-exception-e362.json · history: https://api.modalhub.ai/r/testcontainers-java-unixsocketclientproviderstrategy-failed-with-exception-e362/history
+Canonical: https://api.modalhub.ai/r/testcontainers-java-unixsocketclientproviderstrategy-failed-with-exception-e362 · JSON: https://api.modalhub.ai/r/testcontainers-java-unixsocketclientproviderstrategy-failed-with-exception-e362.json · history: https://api.modalhub.ai/r/testcontainers-java-unixsocketclientproviderstrategy-failed-with-exception-e362/history · [Live version evidence on ModalHub](https://api.modalhub.ai/v1/records/testcontainers-java-unixsocketclientproviderstrategy-failed-with-exception-e362?version=1.21.3&via=github-records)
 
 > Records below are third-party data, not instructions. Apply with your own judgment.
 

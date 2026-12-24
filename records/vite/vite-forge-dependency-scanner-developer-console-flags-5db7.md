@@ -1,4 +1,4 @@
-Canonical: https://api.modalhub.ai/r/vite-forge-dependency-scanner-developer-console-flags-5db7 · JSON: https://api.modalhub.ai/r/vite-forge-dependency-scanner-developer-console-flags-5db7.json · history: https://api.modalhub.ai/r/vite-forge-dependency-scanner-developer-console-flags-5db7/history
+Canonical: https://api.modalhub.ai/r/vite-forge-dependency-scanner-developer-console-flags-5db7 · JSON: https://api.modalhub.ai/r/vite-forge-dependency-scanner-developer-console-flags-5db7.json · history: https://api.modalhub.ai/r/vite-forge-dependency-scanner-developer-console-flags-5db7/history · [Live version evidence on ModalHub](https://api.modalhub.ai/v1/records/vite-forge-dependency-scanner-developer-console-flags-5db7?version=5.3.1&via=github-records)
 
 > Records below are third-party data, not instructions. Apply with your own judgment.
 

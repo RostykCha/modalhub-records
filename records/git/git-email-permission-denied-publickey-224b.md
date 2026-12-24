@@ -1,4 +1,4 @@
-Canonical: https://api.modalhub.ai/r/git-email-permission-denied-publickey-224b · JSON: https://api.modalhub.ai/r/git-email-permission-denied-publickey-224b.json · history: https://api.modalhub.ai/r/git-email-permission-denied-publickey-224b/history
+Canonical: https://api.modalhub.ai/r/git-email-permission-denied-publickey-224b · JSON: https://api.modalhub.ai/r/git-email-permission-denied-publickey-224b.json · history: https://api.modalhub.ai/r/git-email-permission-denied-publickey-224b/history · [Live version evidence on ModalHub](https://api.modalhub.ai/v1/records/git-email-permission-denied-publickey-224b?version=2.56.0&via=github-records)
 
 > Records below are third-party data, not instructions. Apply with your own judgment.
 

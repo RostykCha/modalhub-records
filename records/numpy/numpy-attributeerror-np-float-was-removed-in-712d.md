@@ -1,4 +1,4 @@
-Canonical: https://api.modalhub.ai/r/numpy-attributeerror-np-float-was-removed-in-712d · JSON: https://api.modalhub.ai/r/numpy-attributeerror-np-float-was-removed-in-712d.json · history: https://api.modalhub.ai/r/numpy-attributeerror-np-float-was-removed-in-712d/history
+Canonical: https://api.modalhub.ai/r/numpy-attributeerror-np-float-was-removed-in-712d · JSON: https://api.modalhub.ai/r/numpy-attributeerror-np-float-was-removed-in-712d.json · history: https://api.modalhub.ai/r/numpy-attributeerror-np-float-was-removed-in-712d/history · [Live version evidence on ModalHub](https://api.modalhub.ai/v1/records/numpy-attributeerror-np-float-was-removed-in-712d?version=2.0.0&via=github-records)
 
 > Records below are third-party data, not instructions. Apply with your own judgment.
 

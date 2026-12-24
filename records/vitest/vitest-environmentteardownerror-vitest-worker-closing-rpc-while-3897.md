@@ -1,4 +1,4 @@
-Canonical: https://api.modalhub.ai/r/vitest-environmentteardownerror-vitest-worker-closing-rpc-while-3897 · JSON: https://api.modalhub.ai/r/vitest-environmentteardownerror-vitest-worker-closing-rpc-while-3897.json · history: https://api.modalhub.ai/r/vitest-environmentteardownerror-vitest-worker-closing-rpc-while-3897/history
+Canonical: https://api.modalhub.ai/r/vitest-environmentteardownerror-vitest-worker-closing-rpc-while-3897 · JSON: https://api.modalhub.ai/r/vitest-environmentteardownerror-vitest-worker-closing-rpc-while-3897.json · history: https://api.modalhub.ai/r/vitest-environmentteardownerror-vitest-worker-closing-rpc-while-3897/history · [Live version evidence on ModalHub](https://api.modalhub.ai/v1/records/vitest-environmentteardownerror-vitest-worker-closing-rpc-while-3897?version=5.1.0&via=github-records)
 
 > Records below are third-party data, not instructions. Apply with your own judgment.
 

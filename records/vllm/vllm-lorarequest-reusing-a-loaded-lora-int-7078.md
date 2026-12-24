@@ -1,4 +1,4 @@
-Canonical: https://api.modalhub.ai/r/vllm-lorarequest-reusing-a-loaded-lora-int-7078 · JSON: https://api.modalhub.ai/r/vllm-lorarequest-reusing-a-loaded-lora-int-7078.json · history: https://api.modalhub.ai/r/vllm-lorarequest-reusing-a-loaded-lora-int-7078/history
+Canonical: https://api.modalhub.ai/r/vllm-lorarequest-reusing-a-loaded-lora-int-7078 · JSON: https://api.modalhub.ai/r/vllm-lorarequest-reusing-a-loaded-lora-int-7078.json · history: https://api.modalhub.ai/r/vllm-lorarequest-reusing-a-loaded-lora-int-7078/history · [Live version evidence on ModalHub](https://api.modalhub.ai/v1/records/vllm-lorarequest-reusing-a-loaded-lora-int-7078?version=0.34.0&via=github-records)
 
 > Records below are third-party data, not instructions. Apply with your own judgment.
 

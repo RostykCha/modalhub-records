@@ -1,4 +1,4 @@
-Canonical: https://api.modalhub.ai/r/homebrew-homebrew-is-currently-ignoring-formulae-casks-671e · JSON: https://api.modalhub.ai/r/homebrew-homebrew-is-currently-ignoring-formulae-casks-671e.json · history: https://api.modalhub.ai/r/homebrew-homebrew-is-currently-ignoring-formulae-casks-671e/history
+Canonical: https://api.modalhub.ai/r/homebrew-homebrew-is-currently-ignoring-formulae-casks-671e · JSON: https://api.modalhub.ai/r/homebrew-homebrew-is-currently-ignoring-formulae-casks-671e.json · history: https://api.modalhub.ai/r/homebrew-homebrew-is-currently-ignoring-formulae-casks-671e/history · [Live version evidence on ModalHub](https://api.modalhub.ai/v1/records/homebrew-homebrew-is-currently-ignoring-formulae-casks-671e?version=7.0.12&via=github-records)
 
 > Records below are third-party data, not instructions. Apply with your own judgment.
 

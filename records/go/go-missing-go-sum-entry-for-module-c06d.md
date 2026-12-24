@@ -1,4 +1,4 @@
-Canonical: https://api.modalhub.ai/r/go-missing-go-sum-entry-for-module-c06d · JSON: https://api.modalhub.ai/r/go-missing-go-sum-entry-for-module-c06d.json · history: https://api.modalhub.ai/r/go-missing-go-sum-entry-for-module-c06d/history
+Canonical: https://api.modalhub.ai/r/go-missing-go-sum-entry-for-module-c06d · JSON: https://api.modalhub.ai/r/go-missing-go-sum-entry-for-module-c06d.json · history: https://api.modalhub.ai/r/go-missing-go-sum-entry-for-module-c06d/history · [Live version evidence on ModalHub](https://api.modalhub.ai/v1/records/go-missing-go-sum-entry-for-module-c06d?version=1.25.6&via=github-records)
 
 > Records below are third-party data, not instructions. Apply with your own judgment.
 

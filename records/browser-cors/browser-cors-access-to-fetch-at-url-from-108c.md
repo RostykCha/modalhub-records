@@ -1,4 +1,4 @@
-Canonical: https://api.modalhub.ai/r/browser-cors-access-to-fetch-at-url-from-108c · JSON: https://api.modalhub.ai/r/browser-cors-access-to-fetch-at-url-from-108c.json · history: https://api.modalhub.ai/r/browser-cors-access-to-fetch-at-url-from-108c/history
+Canonical: https://api.modalhub.ai/r/browser-cors-access-to-fetch-at-url-from-108c · JSON: https://api.modalhub.ai/r/browser-cors-access-to-fetch-at-url-from-108c.json · history: https://api.modalhub.ai/r/browser-cors-access-to-fetch-at-url-from-108c/history · [Live version evidence on ModalHub](https://api.modalhub.ai/v1/records/browser-cors-access-to-fetch-at-url-from-108c?version=136.0.0&via=github-records)
 
 > Records below are third-party data, not instructions. Apply with your own judgment.
 

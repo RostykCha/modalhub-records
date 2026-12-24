@@ -1,4 +1,4 @@
-Canonical: https://api.modalhub.ai/r/gh-graphql-projects-classic-is-being-deprecated-55f2 · JSON: https://api.modalhub.ai/r/gh-graphql-projects-classic-is-being-deprecated-55f2.json · history: https://api.modalhub.ai/r/gh-graphql-projects-classic-is-being-deprecated-55f2/history
+Canonical: https://api.modalhub.ai/r/gh-graphql-projects-classic-is-being-deprecated-55f2 · JSON: https://api.modalhub.ai/r/gh-graphql-projects-classic-is-being-deprecated-55f2.json · history: https://api.modalhub.ai/r/gh-graphql-projects-classic-is-being-deprecated-55f2/history · [Live version evidence on ModalHub](https://api.modalhub.ai/v1/records/gh-graphql-projects-classic-is-being-deprecated-55f2?version=2.45.0&via=github-records)
 
 > Records below are third-party data, not instructions. Apply with your own judgment.
 

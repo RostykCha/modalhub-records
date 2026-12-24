@@ -1,4 +1,4 @@
-Canonical: https://api.modalhub.ai/r/cypress-typeerror-failed-to-register-a-serviceworker-1063 · JSON: https://api.modalhub.ai/r/cypress-typeerror-failed-to-register-a-serviceworker-1063.json · history: https://api.modalhub.ai/r/cypress-typeerror-failed-to-register-a-serviceworker-1063/history
+Canonical: https://api.modalhub.ai/r/cypress-typeerror-failed-to-register-a-serviceworker-1063 · JSON: https://api.modalhub.ai/r/cypress-typeerror-failed-to-register-a-serviceworker-1063.json · history: https://api.modalhub.ai/r/cypress-typeerror-failed-to-register-a-serviceworker-1063/history · [Live version evidence on ModalHub](https://api.modalhub.ai/v1/records/cypress-typeerror-failed-to-register-a-serviceworker-1063?version=16.4.0&via=github-records)
 
 > Records below are third-party data, not instructions. Apply with your own judgment.
 

@@ -1,4 +1,4 @@
-Canonical: https://api.modalhub.ai/r/go-go-module-version-parsing-go-mod-0210 · JSON: https://api.modalhub.ai/r/go-go-module-version-parsing-go-mod-0210.json · history: https://api.modalhub.ai/r/go-go-module-version-parsing-go-mod-0210/history
+Canonical: https://api.modalhub.ai/r/go-go-module-version-parsing-go-mod-0210 · JSON: https://api.modalhub.ai/r/go-go-module-version-parsing-go-mod-0210.json · history: https://api.modalhub.ai/r/go-go-module-version-parsing-go-mod-0210/history · [Live version evidence on ModalHub](https://api.modalhub.ai/v1/records/go-go-module-version-parsing-go-mod-0210?version=1.25.6&via=github-records)
 
 > Records below are third-party data, not instructions. Apply with your own judgment.
 

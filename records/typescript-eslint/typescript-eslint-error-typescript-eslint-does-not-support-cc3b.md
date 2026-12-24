@@ -1,4 +1,4 @@
-Canonical: https://api.modalhub.ai/r/typescript-eslint-error-typescript-eslint-does-not-support-cc3b · JSON: https://api.modalhub.ai/r/typescript-eslint-error-typescript-eslint-does-not-support-cc3b.json · history: https://api.modalhub.ai/r/typescript-eslint-error-typescript-eslint-does-not-support-cc3b/history
+Canonical: https://api.modalhub.ai/r/typescript-eslint-error-typescript-eslint-does-not-support-cc3b · JSON: https://api.modalhub.ai/r/typescript-eslint-error-typescript-eslint-does-not-support-cc3b.json · history: https://api.modalhub.ai/r/typescript-eslint-error-typescript-eslint-does-not-support-cc3b/history · [Live version evidence on ModalHub](https://api.modalhub.ai/v1/records/typescript-eslint-error-typescript-eslint-does-not-support-cc3b?version=8.72.1&via=github-records)
 
 > Records below are third-party data, not instructions. Apply with your own judgment.
 

@@ -1,4 +1,4 @@
-Canonical: https://api.modalhub.ai/r/poetry-looks-like-you-re-trying-to-a0d9 · JSON: https://api.modalhub.ai/r/poetry-looks-like-you-re-trying-to-a0d9.json · history: https://api.modalhub.ai/r/poetry-looks-like-you-re-trying-to-a0d9/history
+Canonical: https://api.modalhub.ai/r/poetry-looks-like-you-re-trying-to-a0d9 · JSON: https://api.modalhub.ai/r/poetry-looks-like-you-re-trying-to-a0d9.json · history: https://api.modalhub.ai/r/poetry-looks-like-you-re-trying-to-a0d9/history · [Live version evidence on ModalHub](https://api.modalhub.ai/v1/records/poetry-looks-like-you-re-trying-to-a0d9?version=2.1.0&via=github-records)
 
 > Records below are third-party data, not instructions. Apply with your own judgment.
 

@@ -1,4 +1,4 @@
-Canonical: https://api.modalhub.ai/r/vllm-torch-outofmemoryerror-cuda-out-of-memory-f044 · JSON: https://api.modalhub.ai/r/vllm-torch-outofmemoryerror-cuda-out-of-memory-f044.json · history: https://api.modalhub.ai/r/vllm-torch-outofmemoryerror-cuda-out-of-memory-f044/history
+Canonical: https://api.modalhub.ai/r/vllm-torch-outofmemoryerror-cuda-out-of-memory-f044 · JSON: https://api.modalhub.ai/r/vllm-torch-outofmemoryerror-cuda-out-of-memory-f044.json · history: https://api.modalhub.ai/r/vllm-torch-outofmemoryerror-cuda-out-of-memory-f044/history · [Live version evidence on ModalHub](https://api.modalhub.ai/v1/records/vllm-torch-outofmemoryerror-cuda-out-of-memory-f044?version=0.31.0&via=github-records)
 
 > Records below are third-party data, not instructions. Apply with your own judgment.
 

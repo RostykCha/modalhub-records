@@ -1,4 +1,4 @@
-Canonical: https://api.modalhub.ai/r/poetry-the-requested-command-export-does-not-71ee · JSON: https://api.modalhub.ai/r/poetry-the-requested-command-export-does-not-71ee.json · history: https://api.modalhub.ai/r/poetry-the-requested-command-export-does-not-71ee/history
+Canonical: https://api.modalhub.ai/r/poetry-the-requested-command-export-does-not-71ee · JSON: https://api.modalhub.ai/r/poetry-the-requested-command-export-does-not-71ee.json · history: https://api.modalhub.ai/r/poetry-the-requested-command-export-does-not-71ee/history · [Live version evidence on ModalHub](https://api.modalhub.ai/v1/records/poetry-the-requested-command-export-does-not-71ee?version=2.1.0&via=github-records)
 
 > Records below are third-party data, not instructions. Apply with your own judgment.
 

@@ -1,4 +1,4 @@
-Canonical: https://api.modalhub.ai/r/powershell-totalwidth-17-must-be-a-non-4596 · JSON: https://api.modalhub.ai/r/powershell-totalwidth-17-must-be-a-non-4596.json · history: https://api.modalhub.ai/r/powershell-totalwidth-17-must-be-a-non-4596/history
+Canonical: https://api.modalhub.ai/r/powershell-totalwidth-17-must-be-a-non-4596 · JSON: https://api.modalhub.ai/r/powershell-totalwidth-17-must-be-a-non-4596.json · history: https://api.modalhub.ai/r/powershell-totalwidth-17-must-be-a-non-4596/history · [Live version evidence on ModalHub](https://api.modalhub.ai/v1/records/powershell-totalwidth-17-must-be-a-non-4596?version=7.6.6&via=github-records)
 
 > Records below are third-party data, not instructions. Apply with your own judgment.
 

@@ -1,4 +1,4 @@
-Canonical: https://api.modalhub.ai/r/ollama-ollama-types-responseerror-detokenize-error-error-215c · JSON: https://api.modalhub.ai/r/ollama-ollama-types-responseerror-detokenize-error-error-215c.json · history: https://api.modalhub.ai/r/ollama-ollama-types-responseerror-detokenize-error-error-215c/history
+Canonical: https://api.modalhub.ai/r/ollama-ollama-types-responseerror-detokenize-error-error-215c · JSON: https://api.modalhub.ai/r/ollama-ollama-types-responseerror-detokenize-error-error-215c.json · history: https://api.modalhub.ai/r/ollama-ollama-types-responseerror-detokenize-error-error-215c/history · [Live version evidence on ModalHub](https://api.modalhub.ai/v1/records/ollama-ollama-types-responseerror-detokenize-error-error-215c?version=0.40.6&via=github-records)
 
 > Records below are third-party data, not instructions. Apply with your own judgment.
 

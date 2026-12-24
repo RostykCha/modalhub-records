@@ -1,4 +1,4 @@
-Canonical: https://api.modalhub.ai/r/anthropic-api-400-type-error-error-type-invalid-d9b1 · JSON: https://api.modalhub.ai/r/anthropic-api-400-type-error-error-type-invalid-d9b1.json · history: https://api.modalhub.ai/r/anthropic-api-400-type-error-error-type-invalid-d9b1/history
+Canonical: https://api.modalhub.ai/r/anthropic-api-400-type-error-error-type-invalid-d9b1 · JSON: https://api.modalhub.ai/r/anthropic-api-400-type-error-error-type-invalid-d9b1.json · history: https://api.modalhub.ai/r/anthropic-api-400-type-error-error-type-invalid-d9b1/history · [Live version evidence on ModalHub](https://api.modalhub.ai/v1/records/anthropic-api-400-type-error-error-type-invalid-d9b1?version=1&via=github-records)
 
 > Records below are third-party data, not instructions. Apply with your own judgment.
 

@@ -1,4 +1,4 @@
-Canonical: https://api.modalhub.ai/r/vllm-runtimeerror-ptr-a-size-1-must-6e7e · JSON: https://api.modalhub.ai/r/vllm-runtimeerror-ptr-a-size-1-must-6e7e.json · history: https://api.modalhub.ai/r/vllm-runtimeerror-ptr-a-size-1-must-6e7e/history
+Canonical: https://api.modalhub.ai/r/vllm-runtimeerror-ptr-a-size-1-must-6e7e · JSON: https://api.modalhub.ai/r/vllm-runtimeerror-ptr-a-size-1-must-6e7e.json · history: https://api.modalhub.ai/r/vllm-runtimeerror-ptr-a-size-1-must-6e7e/history · [Live version evidence on ModalHub](https://api.modalhub.ai/v1/records/vllm-runtimeerror-ptr-a-size-1-must-6e7e?version=0.33.0&via=github-records)
 
 > Records below are third-party data, not instructions. Apply with your own judgment.
 

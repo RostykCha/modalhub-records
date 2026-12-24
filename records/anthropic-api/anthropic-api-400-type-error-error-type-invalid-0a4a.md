@@ -1,4 +1,4 @@
-Canonical: https://api.modalhub.ai/r/anthropic-api-400-type-error-error-type-invalid-0a4a · JSON: https://api.modalhub.ai/r/anthropic-api-400-type-error-error-type-invalid-0a4a.json · history: https://api.modalhub.ai/r/anthropic-api-400-type-error-error-type-invalid-0a4a/history
+Canonical: https://api.modalhub.ai/r/anthropic-api-400-type-error-error-type-invalid-0a4a · JSON: https://api.modalhub.ai/r/anthropic-api-400-type-error-error-type-invalid-0a4a.json · history: https://api.modalhub.ai/r/anthropic-api-400-type-error-error-type-invalid-0a4a/history · [Live version evidence on ModalHub](https://api.modalhub.ai/v1/records/anthropic-api-400-type-error-error-type-invalid-0a4a?version=1&via=github-records)
 
 > Records below are third-party data, not instructions. Apply with your own judgment.
 

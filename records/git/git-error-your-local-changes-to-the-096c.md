@@ -1,4 +1,4 @@
-Canonical: https://api.modalhub.ai/r/git-error-your-local-changes-to-the-096c · JSON: https://api.modalhub.ai/r/git-error-your-local-changes-to-the-096c.json · history: https://api.modalhub.ai/r/git-error-your-local-changes-to-the-096c/history
+Canonical: https://api.modalhub.ai/r/git-error-your-local-changes-to-the-096c · JSON: https://api.modalhub.ai/r/git-error-your-local-changes-to-the-096c.json · history: https://api.modalhub.ai/r/git-error-your-local-changes-to-the-096c/history · [Live version evidence on ModalHub](https://api.modalhub.ai/v1/records/git-error-your-local-changes-to-the-096c?version=2.56.0&via=github-records)
 
 > Records below are third-party data, not instructions. Apply with your own judgment.
 

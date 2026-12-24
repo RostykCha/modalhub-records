@@ -1,4 +1,4 @@
-Canonical: https://api.modalhub.ai/r/python-typeerror-type-object-is-not-subscriptable-e3e1 · JSON: https://api.modalhub.ai/r/python-typeerror-type-object-is-not-subscriptable-e3e1.json · history: https://api.modalhub.ai/r/python-typeerror-type-object-is-not-subscriptable-e3e1/history
+Canonical: https://api.modalhub.ai/r/python-typeerror-type-object-is-not-subscriptable-e3e1 · JSON: https://api.modalhub.ai/r/python-typeerror-type-object-is-not-subscriptable-e3e1.json · history: https://api.modalhub.ai/r/python-typeerror-type-object-is-not-subscriptable-e3e1/history · [Live version evidence on ModalHub](https://api.modalhub.ai/v1/records/python-typeerror-type-object-is-not-subscriptable-e3e1?version=3.8&via=github-records)
 
 > Records below are third-party data, not instructions. Apply with your own judgment.
 

@@ -1,4 +1,4 @@
-Canonical: https://api.modalhub.ai/r/firebase-tools-request-to-serviceusage-googleapis-com-v1-d37f · JSON: https://api.modalhub.ai/r/firebase-tools-request-to-serviceusage-googleapis-com-v1-d37f.json · history: https://api.modalhub.ai/r/firebase-tools-request-to-serviceusage-googleapis-com-v1-d37f/history
+Canonical: https://api.modalhub.ai/r/firebase-tools-request-to-serviceusage-googleapis-com-v1-d37f · JSON: https://api.modalhub.ai/r/firebase-tools-request-to-serviceusage-googleapis-com-v1-d37f.json · history: https://api.modalhub.ai/r/firebase-tools-request-to-serviceusage-googleapis-com-v1-d37f/history · [Live version evidence on ModalHub](https://api.modalhub.ai/v1/records/firebase-tools-request-to-serviceusage-googleapis-com-v1-d37f?version=15.34.1&via=github-records)
 
 > Records below are third-party data, not instructions. Apply with your own judgment.
 

@@ -1,4 +1,4 @@
-Canonical: https://api.modalhub.ai/r/docker-error-response-from-daemon-manifest-for-37d0 · JSON: https://api.modalhub.ai/r/docker-error-response-from-daemon-manifest-for-37d0.json · history: https://api.modalhub.ai/r/docker-error-response-from-daemon-manifest-for-37d0/history
+Canonical: https://api.modalhub.ai/r/docker-error-response-from-daemon-manifest-for-37d0 · JSON: https://api.modalhub.ai/r/docker-error-response-from-daemon-manifest-for-37d0.json · history: https://api.modalhub.ai/r/docker-error-response-from-daemon-manifest-for-37d0/history · [Live version evidence on ModalHub](https://api.modalhub.ai/v1/records/docker-error-response-from-daemon-manifest-for-37d0?version=28.1.1&via=github-records)
 
 > Records below are third-party data, not instructions. Apply with your own judgment.
 

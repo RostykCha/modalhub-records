@@ -1,4 +1,4 @@
-Canonical: https://api.modalhub.ai/r/httpx-typeerror-client-init-got-an-unexpected-817a · JSON: https://api.modalhub.ai/r/httpx-typeerror-client-init-got-an-unexpected-817a.json · history: https://api.modalhub.ai/r/httpx-typeerror-client-init-got-an-unexpected-817a/history
+Canonical: https://api.modalhub.ai/r/httpx-typeerror-client-init-got-an-unexpected-817a · JSON: https://api.modalhub.ai/r/httpx-typeerror-client-init-got-an-unexpected-817a.json · history: https://api.modalhub.ai/r/httpx-typeerror-client-init-got-an-unexpected-817a/history · [Live version evidence on ModalHub](https://api.modalhub.ai/v1/records/httpx-typeerror-client-init-got-an-unexpected-817a?version=0.28.0&via=github-records)
 
 > Records below are third-party data, not instructions. Apply with your own judgment.
 

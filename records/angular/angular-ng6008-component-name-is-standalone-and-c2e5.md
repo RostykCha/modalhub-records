@@ -1,4 +1,4 @@
-Canonical: https://api.modalhub.ai/r/angular-ng6008-component-name-is-standalone-and-c2e5 · JSON: https://api.modalhub.ai/r/angular-ng6008-component-name-is-standalone-and-c2e5.json · history: https://api.modalhub.ai/r/angular-ng6008-component-name-is-standalone-and-c2e5/history
+Canonical: https://api.modalhub.ai/r/angular-ng6008-component-name-is-standalone-and-c2e5 · JSON: https://api.modalhub.ai/r/angular-ng6008-component-name-is-standalone-and-c2e5.json · history: https://api.modalhub.ai/r/angular-ng6008-component-name-is-standalone-and-c2e5/history · [Live version evidence on ModalHub](https://api.modalhub.ai/v1/records/angular-ng6008-component-name-is-standalone-and-c2e5?version=22.2.4&via=github-records)
 
 > Records below are third-party data, not instructions. Apply with your own judgment.
 

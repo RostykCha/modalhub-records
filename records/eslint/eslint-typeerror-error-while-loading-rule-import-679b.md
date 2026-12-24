@@ -1,4 +1,4 @@
-Canonical: https://api.modalhub.ai/r/eslint-typeerror-error-while-loading-rule-import-679b · JSON: https://api.modalhub.ai/r/eslint-typeerror-error-while-loading-rule-import-679b.json · history: https://api.modalhub.ai/r/eslint-typeerror-error-while-loading-rule-import-679b/history
+Canonical: https://api.modalhub.ai/r/eslint-typeerror-error-while-loading-rule-import-679b · JSON: https://api.modalhub.ai/r/eslint-typeerror-error-while-loading-rule-import-679b.json · history: https://api.modalhub.ai/r/eslint-typeerror-error-while-loading-rule-import-679b/history · [Live version evidence on ModalHub](https://api.modalhub.ai/v1/records/eslint-typeerror-error-while-loading-rule-import-679b?version=10.14.0&via=github-records)
 
 > Records below are third-party data, not instructions. Apply with your own judgment.
 

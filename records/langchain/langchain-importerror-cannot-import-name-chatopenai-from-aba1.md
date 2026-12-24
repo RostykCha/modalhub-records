@@ -1,4 +1,4 @@
-Canonical: https://api.modalhub.ai/r/langchain-importerror-cannot-import-name-chatopenai-from-aba1 · JSON: https://api.modalhub.ai/r/langchain-importerror-cannot-import-name-chatopenai-from-aba1.json · history: https://api.modalhub.ai/r/langchain-importerror-cannot-import-name-chatopenai-from-aba1/history
+Canonical: https://api.modalhub.ai/r/langchain-importerror-cannot-import-name-chatopenai-from-aba1 · JSON: https://api.modalhub.ai/r/langchain-importerror-cannot-import-name-chatopenai-from-aba1.json · history: https://api.modalhub.ai/r/langchain-importerror-cannot-import-name-chatopenai-from-aba1/history · [Live version evidence on ModalHub](https://api.modalhub.ai/v1/records/langchain-importerror-cannot-import-name-chatopenai-from-aba1?version=1.0.0&via=github-records)
 
 > Records below are third-party data, not instructions. Apply with your own judgment.
 

@@ -1,4 +1,4 @@
-Canonical: https://api.modalhub.ai/r/matplotlib-valueerror-cannot-convert-float-nan-to-326e · JSON: https://api.modalhub.ai/r/matplotlib-valueerror-cannot-convert-float-nan-to-326e.json · history: https://api.modalhub.ai/r/matplotlib-valueerror-cannot-convert-float-nan-to-326e/history
+Canonical: https://api.modalhub.ai/r/matplotlib-valueerror-cannot-convert-float-nan-to-326e · JSON: https://api.modalhub.ai/r/matplotlib-valueerror-cannot-convert-float-nan-to-326e.json · history: https://api.modalhub.ai/r/matplotlib-valueerror-cannot-convert-float-nan-to-326e/history · [Live version evidence on ModalHub](https://api.modalhub.ai/v1/records/matplotlib-valueerror-cannot-convert-float-nan-to-326e?version=3.11.2&via=github-records)
 
 > Records below are third-party data, not instructions. Apply with your own judgment.
 

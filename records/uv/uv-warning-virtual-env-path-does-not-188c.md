@@ -1,4 +1,4 @@
-Canonical: https://api.modalhub.ai/r/uv-warning-virtual-env-path-does-not-188c · JSON: https://api.modalhub.ai/r/uv-warning-virtual-env-path-does-not-188c.json · history: https://api.modalhub.ai/r/uv-warning-virtual-env-path-does-not-188c/history
+Canonical: https://api.modalhub.ai/r/uv-warning-virtual-env-path-does-not-188c · JSON: https://api.modalhub.ai/r/uv-warning-virtual-env-path-does-not-188c.json · history: https://api.modalhub.ai/r/uv-warning-virtual-env-path-does-not-188c/history · [Live version evidence on ModalHub](https://api.modalhub.ai/v1/records/uv-warning-virtual-env-path-does-not-188c?version=0.13.7&via=github-records)
 
 > Records below are third-party data, not instructions. Apply with your own judgment.
 

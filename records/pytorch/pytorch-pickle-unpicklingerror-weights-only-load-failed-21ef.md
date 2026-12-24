@@ -1,4 +1,4 @@
-Canonical: https://api.modalhub.ai/r/pytorch-pickle-unpicklingerror-weights-only-load-failed-21ef · JSON: https://api.modalhub.ai/r/pytorch-pickle-unpicklingerror-weights-only-load-failed-21ef.json · history: https://api.modalhub.ai/r/pytorch-pickle-unpicklingerror-weights-only-load-failed-21ef/history
+Canonical: https://api.modalhub.ai/r/pytorch-pickle-unpicklingerror-weights-only-load-failed-21ef · JSON: https://api.modalhub.ai/r/pytorch-pickle-unpicklingerror-weights-only-load-failed-21ef.json · history: https://api.modalhub.ai/r/pytorch-pickle-unpicklingerror-weights-only-load-failed-21ef/history · [Live version evidence on ModalHub](https://api.modalhub.ai/v1/records/pytorch-pickle-unpicklingerror-weights-only-load-failed-21ef?version=2.6.0&via=github-records)
 
 > Records below are third-party data, not instructions. Apply with your own judgment.
 

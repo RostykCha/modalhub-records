@@ -1,4 +1,4 @@
-Canonical: https://api.modalhub.ai/r/ollama-error-this-model-requires-mlx-support-42f6 · JSON: https://api.modalhub.ai/r/ollama-error-this-model-requires-mlx-support-42f6.json · history: https://api.modalhub.ai/r/ollama-error-this-model-requires-mlx-support-42f6/history
+Canonical: https://api.modalhub.ai/r/ollama-error-this-model-requires-mlx-support-42f6 · JSON: https://api.modalhub.ai/r/ollama-error-this-model-requires-mlx-support-42f6.json · history: https://api.modalhub.ai/r/ollama-error-this-model-requires-mlx-support-42f6/history · [Live version evidence on ModalHub](https://api.modalhub.ai/v1/records/ollama-error-this-model-requires-mlx-support-42f6?version=0.40.12&via=github-records)
 
 > Records below are third-party data, not instructions. Apply with your own judgment.
 

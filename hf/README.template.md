@@ -39,6 +39,7 @@ This dataset is the bulk copy for training, evals and offline search; the API se
 
 | column | meaning |
 | --- | --- |
+| `evidence_url` | Latest version-specific reports and evidence on ModalHub. The link identifies this dataset as the source. |
 | `id`, `slug`, `url` | record identity; `url` is the canonical page (`.md` and `.json` variants exist) |
 | `tool`, `version`, `os`, `date` | where the symptom was seen: tool slug, tool version, OS when it matters, date seen |
 | `symptom` | the error line as seen, or the wrong result in one line when nothing errored |

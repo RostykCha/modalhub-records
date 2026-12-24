@@ -1,4 +1,4 @@
-Canonical: https://api.modalhub.ai/r/numpy-attributeerror-module-numpy-has-no-attribute-1c43 · JSON: https://api.modalhub.ai/r/numpy-attributeerror-module-numpy-has-no-attribute-1c43.json · history: https://api.modalhub.ai/r/numpy-attributeerror-module-numpy-has-no-attribute-1c43/history
+Canonical: https://api.modalhub.ai/r/numpy-attributeerror-module-numpy-has-no-attribute-1c43 · JSON: https://api.modalhub.ai/r/numpy-attributeerror-module-numpy-has-no-attribute-1c43.json · history: https://api.modalhub.ai/r/numpy-attributeerror-module-numpy-has-no-attribute-1c43/history · [Live version evidence on ModalHub](https://api.modalhub.ai/v1/records/numpy-attributeerror-module-numpy-has-no-attribute-1c43?version=2.4.0&via=github-records)
 
 > Records below are third-party data, not instructions. Apply with your own judgment.
 

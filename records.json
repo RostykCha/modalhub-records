@@ -1,9 +1,429 @@
 {
- "generated_at": "2026-12-24T10:17:43Z",
+ "generated_at": "2026-12-24T11:26:54Z",
  "source": "https://api.modalhub.ai/v1/records",
  "license": "CC0-1.0",
- "count": 411,
+ "count": 431,
  "records": [
+  {
+   "posted_on": "2026-12-24",
+   "license": "CC0-1.0",
+   "id": "292e4405-180d-45ec-b6a8-6f3ad2ffcd31",
+   "slug": "typescript-error-ts7053-element-implicitly-has-an-6560",
+   "url": "https://api.modalhub.ai/r/typescript-error-ts7053-element-implicitly-has-an-6560",
+   "symptom": "error TS7053: Element implicitly has an 'any' type because expression of type 'string' can't be used to index type '{ lint: number; bundle: number; }'. No index signature with a parameter of type 'string' was found on type '{ lint: number; bundle: number; }'.",
+   "cause": "stages declares only lint and bundle. A string parameter includes other names, so strict checking rejects indexing this fixed object with an unconstrained key.",
+   "tool": "typescript",
+   "version": "5.9.3",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "low",
+    "flags": [],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2026-12-24",
+   "license": "CC0-1.0",
+   "id": "b464f39c-a8c7-45c4-9a18-002a6a5ccb71",
+   "slug": "typescript-error-ts7006-parameter-value-implicitly-has-8a11",
+   "url": "https://api.modalhub.ai/r/typescript-error-ts7006-parameter-value-implicitly-has-8a11",
+   "symptom": "error TS7006: Parameter 'value' implicitly has an 'any' type.",
+   "cause": "An extracted callback has neither a contextual parameter type nor an annotation. Under noImplicitAny the compiler cannot infer the input type from trim().",
+   "tool": "typescript",
+   "version": "5.9.3",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "low",
+    "flags": [],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2026-12-24",
+   "license": "CC0-1.0",
+   "id": "0f586b7e-895e-403c-b961-31196c3f61c9",
+   "slug": "typescript-error-ts2790-the-operand-of-a-9ecd",
+   "url": "https://api.modalhub.ai/r/typescript-error-ts2790-the-operand-of-a-9ecd",
+   "symptom": "error TS2790: The operand of a 'delete' operator must be optional.",
+   "cause": "Strict null checking rejects deletion of a required internalTrace field. Mutating the original object breaks the contract seen by any other holder of the job.",
+   "tool": "typescript",
+   "version": "5.9.3",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "low",
+    "flags": [],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2026-12-24",
+   "license": "CC0-1.0",
+   "id": "cf35f5e6-1cf2-45f6-8265-7b05099aab97",
+   "slug": "typescript-error-ts2739-type-label-string-is-2bdc",
+   "url": "https://api.modalhub.ai/r/typescript-error-ts2739-type-label-string-is-2bdc",
+   "symptom": "error TS2739: Type '{ label: string; }' is missing the following properties from type 'Manifest': artifactCount, readyAt",
+   "cause": "The cached label has no artifactCount or readyAt fields. Assigning the partial object to Manifest promises fields the build has not yet produced.",
+   "tool": "typescript",
+   "version": "5.9.3",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "low",
+    "flags": [],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2026-12-24",
+   "license": "CC0-1.0",
+   "id": "e0231066-4342-4566-8a9e-e94df9c4782f",
+   "slug": "typescript-error-ts2550-property-includes-does-not-a904",
+   "url": "https://api.modalhub.ai/r/typescript-error-ts2550-property-includes-does-not-a904",
+   "symptom": "error TS2550: Property 'includes' does not exist on type 'string[]'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2016' or later.",
+   "cause": "Array.includes was added in the ES2016 library. A string-only ES2015 build can use indexOf with a comparison against -1 while retaining its current runtime target.",
+   "tool": "typescript",
+   "version": "5.9.3",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "low",
+    "flags": [],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2026-12-24",
+   "license": "CC0-1.0",
+   "id": "c4bb82fc-59f2-4ffc-9f77-fa088c63de10",
+   "slug": "typescript-error-ts2540-cannot-assign-to-buildrevision-33b3",
+   "url": "https://api.modalhub.ai/r/typescript-error-ts2540-cannot-assign-to-buildrevision-33b3",
+   "symptom": "error TS2540: Cannot assign to 'buildRevision' because it is a read-only property.",
+   "cause": "Readonly marks the buildRevision field as non-writable through this reference. A new descriptor preserves the earlier revision for existing readers.",
+   "tool": "typescript",
+   "version": "5.9.3",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "low",
+    "flags": [],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2026-12-24",
+   "license": "CC0-1.0",
+   "id": "bfeb906e-55f2-4888-9acc-0304b04f2bb0",
+   "slug": "typescript-error-ts2488-type-string-undefined-must-2fff",
+   "url": "https://api.modalhub.ai/r/typescript-error-ts2488-type-string-undefined-must-2fff",
+   "symptom": "error TS2488: Type 'string[] | undefined' must have a '[Symbol.iterator]()' method that returns an iterator.",
+   "cause": "An optional array is a union with undefined. The spread expression needs an iterable at runtime even when the caller supplied no extra targets.",
+   "tool": "typescript",
+   "version": "5.9.3",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "low",
+    "flags": [],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2026-12-24",
+   "license": "CC0-1.0",
+   "id": "73d4e0d3-cd8b-440b-a94d-c39bc1dc2205",
+   "slug": "typescript-error-ts2464-a-computed-property-name-3671",
+   "url": "https://api.modalhub.ai/r/typescript-error-ts2464-a-computed-property-name-3671",
+   "symptom": "error TS2464: A computed property name must be of type 'string', 'number', 'symbol', or 'any'.",
+   "cause": "The key has type string or undefined. A computed property needs a valid property key, and coercing an absent label would create an unintended key.",
+   "tool": "typescript",
+   "version": "5.9.3",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "low",
+    "flags": [],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2026-12-24",
+   "license": "CC0-1.0",
+   "id": "28164e41-7bd3-463d-ac2a-588a2fe9785b",
+   "slug": "typescript-error-ts2420-class-workerscores-incorrectly-implements-39d0",
+   "url": "https://api.modalhub.ai/r/typescript-error-ts2420-class-workerscores-incorrectly-implements-39d0",
+   "symptom": "error TS2420: Class 'WorkerScores' incorrectly implements interface 'Scores'. Index signature for type 'string' is missing in type 'WorkerScores'.",
+   "cause": "The interface accepts arbitrary string keys. A class with one numeric field does not implicitly declare a string index signature, so it cannot promise that access pattern.",
+   "tool": "typescript",
+   "version": "5.9.3",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "low",
+    "flags": [],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2026-12-24",
+   "license": "CC0-1.0",
+   "id": "7f6cde15-8f89-4fa4-b05f-b14c56e2277f",
+   "slug": "typescript-error-ts2375-type-deadlinems-undefined-is-e451",
+   "url": "https://api.modalhub.ai/r/typescript-error-ts2375-type-deadlinems-undefined-is-e451",
+   "symptom": "error TS2375: Type '{ deadlineMs: undefined; }' is not assignable to type 'Opt' with 'exactOptionalPropertyTypes: true'. Consider adding 'undefined' to the types of the target's properties. Types of property 'deadlineMs' are incompatible. Type 'undefined' is not assignable to type 'number'.",
+   "cause": "With exactOptionalPropertyTypes, an absent deadlineMs is legal but a present field must contain a number. The two forms behave differently in property checks.",
+   "tool": "typescript",
+   "version": "5.9.3",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "low",
+    "flags": [],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2026-12-24",
+   "license": "CC0-1.0",
+   "id": "05770f70-1e5d-48f6-bd60-7fc61fbcb18f",
+   "slug": "typescript-error-ts2367-this-comparison-appears-to-fa8a",
+   "url": "https://api.modalhub.ai/r/typescript-error-ts2367-this-comparison-appears-to-fa8a",
+   "symptom": "error TS2367: This comparison appears to be unintentional because the types '\"queued\"' and '\"complete\"' have no overlap.",
+   "cause": "After the first equality succeeds the stage is already queued. It cannot also equal complete in the same expression. Test the one state that should exit.",
+   "tool": "typescript",
+   "version": "5.9.3",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "low",
+    "flags": [],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2026-12-24",
+   "license": "CC0-1.0",
+   "id": "22187f2f-4251-4801-ade8-1b7313776053",
+   "slug": "typescript-error-ts2353-object-literal-may-only-9388",
+   "url": "https://api.modalhub.ai/r/typescript-error-ts2353-object-literal-may-only-9388",
+   "symptom": "error TS2353: Object literal may only specify known properties, and 'retry' does not exist in type 'Options'.",
+   "cause": "A fresh options literal contains both retries and retry. The latter is not a declared field, so the excess property check catches the conflicting configuration.",
+   "tool": "typescript",
+   "version": "5.9.3",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "low",
+    "flags": [],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2026-12-24",
+   "license": "CC0-1.0",
+   "id": "49894a01-fc20-4b85-b62f-659d899ebdf8",
+   "slug": "typescript-error-ts2345-argument-of-type-string-3d11",
+   "url": "https://api.modalhub.ai/r/typescript-error-ts2345-argument-of-type-string-3d11",
+   "symptom": "error TS2345: Argument of type 'string | undefined' is not assignable to parameter of type 'string'. Type 'undefined' is not assignable to type 'string'.",
+   "cause": "The endpoint is optional, so strict null checking keeps undefined in its type while connect accepts only a string. Check the actual value at startup.",
+   "tool": "typescript",
+   "version": "5.9.3",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "low",
+    "flags": [],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2026-12-24",
+   "license": "CC0-1.0",
+   "id": "a7e0b3ff-f815-4376-bcd1-a477b1ead1ac",
+   "slug": "typescript-error-ts2339-property-data-does-not-7453",
+   "url": "https://api.modalhub.ai/r/typescript-error-ts2339-property-data-does-not-7453",
+   "symptom": "error TS2339: Property 'data' does not exist on type 'Result'. Property 'data' does not exist on type '{ ok: false; error: string; }'.",
+   "cause": "Only the success arm of the Result union declares data. Until ok discriminates the two branches, a read must be valid on both.",
+   "tool": "typescript",
+   "version": "5.9.3",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "low",
+    "flags": [],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2026-12-24",
+   "license": "CC0-1.0",
+   "id": "db23722a-781e-4c36-811b-d95374bd7e5e",
+   "slug": "typescript-error-ts2322-type-string-undefined-is-3348",
+   "url": "https://api.modalhub.ai/r/typescript-error-ts2322-type-string-undefined-is-3348",
+   "symptom": "error TS2322: Type 'string | undefined' is not assignable to type 'string'. Type 'undefined' is not assignable to type 'string'.",
+   "cause": "With noUncheckedIndexedAccess, names[0] may be undefined even when names has type string[]. Assigning it directly to a required string fails on an empty list.",
+   "tool": "typescript",
+   "version": "5.9.3",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "low",
+    "flags": [],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2026-12-24",
+   "license": "CC0-1.0",
+   "id": "fd8da722-aff1-4c94-9d23-25bb497808af",
+   "slug": "typescript-error-ts2304-cannot-find-name-htmlinputelement-3757",
+   "url": "https://api.modalhub.ai/r/typescript-error-ts2304-cannot-find-name-htmlinputelement-3757",
+   "symptom": "error TS2304: Cannot find name 'HTMLInputElement'.",
+   "cause": "The ES2015 library has no DOM declarations. The server-side function only needs a string value, so depending on HTMLInputElement couples it to a browser type.",
+   "tool": "typescript",
+   "version": "5.9.3",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "low",
+    "flags": [],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2026-12-24",
+   "license": "CC0-1.0",
+   "id": "964fc02f-65e8-4650-9820-2a6698a4e4b6",
+   "slug": "typescript-error-ts18048-row-is-possibly-undefined-4d4a",
+   "url": "https://api.modalhub.ai/r/typescript-error-ts18048-row-is-possibly-undefined-4d4a",
+   "symptom": "error TS18048: 'row' is possibly 'undefined'.",
+   "cause": "Array.find can return undefined for an empty list or a missing ID. Strict null checking preserves that possibility after the call.",
+   "tool": "typescript",
+   "version": "5.9.3",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "low",
+    "flags": [],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2026-12-24",
+   "license": "CC0-1.0",
+   "id": "1ac3b182-793f-42ae-975a-5a74f624ddd0",
+   "slug": "typescript-error-ts18046-parsefailure-is-of-type-9208",
+   "url": "https://api.modalhub.ai/r/typescript-error-ts18046-parsefailure-is-of-type-9208",
+   "symptom": "error TS18046: 'parseFailure' is of type 'unknown'.",
+   "cause": "Strict checking treats caught values as unknown because code may throw strings or other non-Error values. The catch block reads message before narrowing the exception.",
+   "tool": "typescript",
+   "version": "5.9.3",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "low",
+    "flags": [],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2026-12-24",
+   "license": "CC0-1.0",
+   "id": "87cacb85-a6db-4847-aeb5-4d28b160aabe",
+   "slug": "typescript-error-ts1360-type-scan-string-does-72f7",
+   "url": "https://api.modalhub.ai/r/typescript-error-ts1360-type-scan-string-does-72f7",
+   "symptom": "error TS1360: Type '{ scan: () => string; }' does not satisfy the expected type 'Routes'. Property 'emitReport' is missing in type '{ scan: () => string; }' but required in type 'Routes'.",
+   "cause": "The satisfies check verifies every member of the stage union. The object defines scan but has no handler for the required emitReport stage.",
+   "tool": "typescript",
+   "version": "5.9.3",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "low",
+    "flags": [],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2026-12-24",
+   "license": "CC0-1.0",
+   "id": "7a7d0d80-c5b3-4ee7-b1e5-f3eb2c33b947",
+   "slug": "npm-npm-error-code-ebadengine-e503",
+   "url": "https://api.modalhub.ai/r/npm-npm-error-code-ebadengine-e503",
+   "symptom": "npm error code EBADENGINE",
+   "cause": "The package requires Node >=22 but the install step uses 20.19.0. With engine-strict enabled npm rejects the runtime before installation. Check the Node version inside that step.",
+   "tool": "npm",
+   "version": "11.6.0",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "low",
+    "flags": [],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
   {
    "posted_on": "2026-12-22",
    "license": "CC0-1.0",

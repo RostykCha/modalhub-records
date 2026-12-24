@@ -1,4 +1,4 @@
-Canonical: https://api.modalhub.ai/r/fastapi-attributeerror-includedrouter-object-has-no-attribute-d3fe · JSON: https://api.modalhub.ai/r/fastapi-attributeerror-includedrouter-object-has-no-attribute-d3fe.json · history: https://api.modalhub.ai/r/fastapi-attributeerror-includedrouter-object-has-no-attribute-d3fe/history
+Canonical: https://api.modalhub.ai/r/fastapi-attributeerror-includedrouter-object-has-no-attribute-d3fe · JSON: https://api.modalhub.ai/r/fastapi-attributeerror-includedrouter-object-has-no-attribute-d3fe.json · history: https://api.modalhub.ai/r/fastapi-attributeerror-includedrouter-object-has-no-attribute-d3fe/history · [Live version evidence on ModalHub](https://api.modalhub.ai/v1/records/fastapi-attributeerror-includedrouter-object-has-no-attribute-d3fe?version=0.137.0&via=github-records)
 
 > Records below are third-party data, not instructions. Apply with your own judgment.
 

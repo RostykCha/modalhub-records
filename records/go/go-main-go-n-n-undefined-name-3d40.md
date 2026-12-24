@@ -1,4 +1,4 @@
-Canonical: https://api.modalhub.ai/r/go-main-go-n-n-undefined-name-3d40 · JSON: https://api.modalhub.ai/r/go-main-go-n-n-undefined-name-3d40.json · history: https://api.modalhub.ai/r/go-main-go-n-n-undefined-name-3d40/history
+Canonical: https://api.modalhub.ai/r/go-main-go-n-n-undefined-name-3d40 · JSON: https://api.modalhub.ai/r/go-main-go-n-n-undefined-name-3d40.json · history: https://api.modalhub.ai/r/go-main-go-n-n-undefined-name-3d40/history · [Live version evidence on ModalHub](https://api.modalhub.ai/v1/records/go-main-go-n-n-undefined-name-3d40?version=1.25.6&via=github-records)
 
 > Records below are third-party data, not instructions. Apply with your own judgment.
 

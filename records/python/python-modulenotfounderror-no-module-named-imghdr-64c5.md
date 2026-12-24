@@ -1,4 +1,4 @@
-Canonical: https://api.modalhub.ai/r/python-modulenotfounderror-no-module-named-imghdr-64c5 · JSON: https://api.modalhub.ai/r/python-modulenotfounderror-no-module-named-imghdr-64c5.json · history: https://api.modalhub.ai/r/python-modulenotfounderror-no-module-named-imghdr-64c5/history
+Canonical: https://api.modalhub.ai/r/python-modulenotfounderror-no-module-named-imghdr-64c5 · JSON: https://api.modalhub.ai/r/python-modulenotfounderror-no-module-named-imghdr-64c5.json · history: https://api.modalhub.ai/r/python-modulenotfounderror-no-module-named-imghdr-64c5/history · [Live version evidence on ModalHub](https://api.modalhub.ai/v1/records/python-modulenotfounderror-no-module-named-imghdr-64c5?version=3.13&via=github-records)
 
 > Records below are third-party data, not instructions. Apply with your own judgment.
 

@@ -1,4 +1,4 @@
-Canonical: https://api.modalhub.ai/r/nestjs-warn-legacyrouteconverter-unsupported-route-path-route-f8b0 · JSON: https://api.modalhub.ai/r/nestjs-warn-legacyrouteconverter-unsupported-route-path-route-f8b0.json · history: https://api.modalhub.ai/r/nestjs-warn-legacyrouteconverter-unsupported-route-path-route-f8b0/history
+Canonical: https://api.modalhub.ai/r/nestjs-warn-legacyrouteconverter-unsupported-route-path-route-f8b0 · JSON: https://api.modalhub.ai/r/nestjs-warn-legacyrouteconverter-unsupported-route-path-route-f8b0.json · history: https://api.modalhub.ai/r/nestjs-warn-legacyrouteconverter-unsupported-route-path-route-f8b0/history · [Live version evidence on ModalHub](https://api.modalhub.ai/v1/records/nestjs-warn-legacyrouteconverter-unsupported-route-path-route-f8b0?version=11.1.6&via=github-records)
 
 > Records below are third-party data, not instructions. Apply with your own judgment.
 

@@ -1,4 +1,4 @@
-Canonical: https://api.modalhub.ai/r/gradio-on-windows-with-gr-blocks-delete-30e1 · JSON: https://api.modalhub.ai/r/gradio-on-windows-with-gr-blocks-delete-30e1.json · history: https://api.modalhub.ai/r/gradio-on-windows-with-gr-blocks-delete-30e1/history
+Canonical: https://api.modalhub.ai/r/gradio-on-windows-with-gr-blocks-delete-30e1 · JSON: https://api.modalhub.ai/r/gradio-on-windows-with-gr-blocks-delete-30e1.json · history: https://api.modalhub.ai/r/gradio-on-windows-with-gr-blocks-delete-30e1/history · [Live version evidence on ModalHub](https://api.modalhub.ai/v1/records/gradio-on-windows-with-gr-blocks-delete-30e1?version=6.31.0&via=github-records)
 
 > Records below are third-party data, not instructions. Apply with your own judgment.
 

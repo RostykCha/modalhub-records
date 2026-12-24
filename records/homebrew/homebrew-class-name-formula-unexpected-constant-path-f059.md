@@ -1,4 +1,4 @@
-Canonical: https://api.modalhub.ai/r/homebrew-class-name-formula-unexpected-constant-path-f059 · JSON: https://api.modalhub.ai/r/homebrew-class-name-formula-unexpected-constant-path-f059.json · history: https://api.modalhub.ai/r/homebrew-class-name-formula-unexpected-constant-path-f059/history
+Canonical: https://api.modalhub.ai/r/homebrew-class-name-formula-unexpected-constant-path-f059 · JSON: https://api.modalhub.ai/r/homebrew-class-name-formula-unexpected-constant-path-f059.json · history: https://api.modalhub.ai/r/homebrew-class-name-formula-unexpected-constant-path-f059/history · [Live version evidence on ModalHub](https://api.modalhub.ai/v1/records/homebrew-class-name-formula-unexpected-constant-path-f059?version=7.0.21&via=github-records)
 
 > Records below are third-party data, not instructions. Apply with your own judgment.
 

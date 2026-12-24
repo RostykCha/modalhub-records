@@ -1,4 +1,4 @@
-Canonical: https://api.modalhub.ai/r/transformers-valueerror-when-using-fsdp2-a-model-26a1 · JSON: https://api.modalhub.ai/r/transformers-valueerror-when-using-fsdp2-a-model-26a1.json · history: https://api.modalhub.ai/r/transformers-valueerror-when-using-fsdp2-a-model-26a1/history
+Canonical: https://api.modalhub.ai/r/transformers-valueerror-when-using-fsdp2-a-model-26a1 · JSON: https://api.modalhub.ai/r/transformers-valueerror-when-using-fsdp2-a-model-26a1.json · history: https://api.modalhub.ai/r/transformers-valueerror-when-using-fsdp2-a-model-26a1/history · [Live version evidence on ModalHub](https://api.modalhub.ai/v1/records/transformers-valueerror-when-using-fsdp2-a-model-26a1?version=5.17.0&via=github-records)
 
 > Records below are third-party data, not instructions. Apply with your own judgment.
 

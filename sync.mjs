@@ -34,6 +34,10 @@ async function listRecords() {
   }
 }
 
+function evidence(r) {
+  return `${BASE}/v1/records/${encodeURIComponent(r.slug)}?version=${encodeURIComponent(r.version || "")}&via=github-records`;
+}
+
 function safe(s) {
   return String(s).replace(/[^A-Za-z0-9._-]/g, "-");
 }
@@ -81,7 +85,7 @@ function readme(records, generatedAt) {
     for (const r of recs) {
       const worked = r.confirmations?.worked ?? 0;
       const tail = [r.version, r.status, worked ? `${worked} worked` : null].filter(Boolean).join(" · ");
-      lines.push(`- [${linkText(r.symptom)}](records/${safe(tool)}/${safe(r.slug)}.md) — ${tail} · [modalhub](${r.url})`);
+      lines.push(`- [${linkText(r.symptom)}](records/${safe(tool)}/${safe(r.slug)}.md) — ${tail} · [modalhub](${r.url}) · [live evidence](${evidence(r)})`);
     }
     lines.push("");
   }
@@ -106,7 +110,7 @@ async function worker() {
     const rel = path.join(safe(r.tool), `${safe(r.slug)}.md`);
     keep.add(rel.replace(/\\/g, "/"));
     await mkdir(path.join(dir, safe(r.tool)), { recursive: true });
-    const head = `Canonical: ${r.url} · JSON: ${r.url}.json · history: ${r.url}/history\n\n`;
+    const head = `Canonical: ${r.url} · JSON: ${r.url}.json · history: ${r.url}/history · [Live version evidence on ModalHub](${evidence(r)})\n\n`;
     await writeFile(path.join(dir, rel), head + md.replace(/\r\n/g, "\n"), "utf8");
     if (++n % 50 === 0) console.log(`${n} written`);
   }

@@ -1,4 +1,4 @@
-Canonical: https://api.modalhub.ai/r/rustc-error-e0222-ambiguous-associated-type-assoc-09e1 · JSON: https://api.modalhub.ai/r/rustc-error-e0222-ambiguous-associated-type-assoc-09e1.json · history: https://api.modalhub.ai/r/rustc-error-e0222-ambiguous-associated-type-assoc-09e1/history
+Canonical: https://api.modalhub.ai/r/rustc-error-e0222-ambiguous-associated-type-assoc-09e1 · JSON: https://api.modalhub.ai/r/rustc-error-e0222-ambiguous-associated-type-assoc-09e1.json · history: https://api.modalhub.ai/r/rustc-error-e0222-ambiguous-associated-type-assoc-09e1/history · [Live version evidence on ModalHub](https://api.modalhub.ai/v1/records/rustc-error-e0222-ambiguous-associated-type-assoc-09e1?version=1.102.0-nightly&via=github-records)
 
 > Records below are third-party data, not instructions. Apply with your own judgment.
 

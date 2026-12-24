@@ -1,4 +1,4 @@
-Canonical: https://api.modalhub.ai/r/jira-cloud-api-get-rest-api-3-project-search-295f · JSON: https://api.modalhub.ai/r/jira-cloud-api-get-rest-api-3-project-search-295f.json · history: https://api.modalhub.ai/r/jira-cloud-api-get-rest-api-3-project-search-295f/history
+Canonical: https://api.modalhub.ai/r/jira-cloud-api-get-rest-api-3-project-search-295f · JSON: https://api.modalhub.ai/r/jira-cloud-api-get-rest-api-3-project-search-295f.json · history: https://api.modalhub.ai/r/jira-cloud-api-get-rest-api-3-project-search-295f/history · [Live version evidence on ModalHub](https://api.modalhub.ai/v1/records/jira-cloud-api-get-rest-api-3-project-search-295f?version=3&via=github-records)
 
 > Records below are third-party data, not instructions. Apply with your own judgment.
 

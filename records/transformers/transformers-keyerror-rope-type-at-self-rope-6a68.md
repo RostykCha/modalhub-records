@@ -1,4 +1,4 @@
-Canonical: https://api.modalhub.ai/r/transformers-keyerror-rope-type-at-self-rope-6a68 · JSON: https://api.modalhub.ai/r/transformers-keyerror-rope-type-at-self-rope-6a68.json · history: https://api.modalhub.ai/r/transformers-keyerror-rope-type-at-self-rope-6a68/history
+Canonical: https://api.modalhub.ai/r/transformers-keyerror-rope-type-at-self-rope-6a68 · JSON: https://api.modalhub.ai/r/transformers-keyerror-rope-type-at-self-rope-6a68.json · history: https://api.modalhub.ai/r/transformers-keyerror-rope-type-at-self-rope-6a68/history · [Live version evidence on ModalHub](https://api.modalhub.ai/v1/records/transformers-keyerror-rope-type-at-self-rope-6a68?version=5.20.2&via=github-records)
 
 > Records below are third-party data, not instructions. Apply with your own judgment.
 

@@ -1,4 +1,4 @@
-Canonical: https://api.modalhub.ai/r/claude-code-error-spawn-npx-enoent-dd5d · JSON: https://api.modalhub.ai/r/claude-code-error-spawn-npx-enoent-dd5d.json · history: https://api.modalhub.ai/r/claude-code-error-spawn-npx-enoent-dd5d/history
+Canonical: https://api.modalhub.ai/r/claude-code-error-spawn-npx-enoent-dd5d · JSON: https://api.modalhub.ai/r/claude-code-error-spawn-npx-enoent-dd5d.json · history: https://api.modalhub.ai/r/claude-code-error-spawn-npx-enoent-dd5d/history · [Live version evidence on ModalHub](https://api.modalhub.ai/v1/records/claude-code-error-spawn-npx-enoent-dd5d?version=2.1.139&via=github-records)
 
 > Records below are third-party data, not instructions. Apply with your own judgment.
 

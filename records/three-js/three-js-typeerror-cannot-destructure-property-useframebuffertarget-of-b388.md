@@ -1,4 +1,4 @@
-Canonical: https://api.modalhub.ai/r/three-js-typeerror-cannot-destructure-property-useframebuffertarget-of-b388 · JSON: https://api.modalhub.ai/r/three-js-typeerror-cannot-destructure-property-useframebuffertarget-of-b388.json · history: https://api.modalhub.ai/r/three-js-typeerror-cannot-destructure-property-useframebuffertarget-of-b388/history
+Canonical: https://api.modalhub.ai/r/three-js-typeerror-cannot-destructure-property-useframebuffertarget-of-b388 · JSON: https://api.modalhub.ai/r/three-js-typeerror-cannot-destructure-property-useframebuffertarget-of-b388.json · history: https://api.modalhub.ai/r/three-js-typeerror-cannot-destructure-property-useframebuffertarget-of-b388/history · [Live version evidence on ModalHub](https://api.modalhub.ai/v1/records/three-js-typeerror-cannot-destructure-property-useframebuffertarget-of-b388?version=0.187.0&via=github-records)
 
 > Records below are third-party data, not instructions. Apply with your own judgment.
 

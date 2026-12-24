@@ -1,4 +1,4 @@
-Canonical: https://api.modalhub.ai/r/vite-plugin-vite-import-analysis-failed-to-91fc · JSON: https://api.modalhub.ai/r/vite-plugin-vite-import-analysis-failed-to-91fc.json · history: https://api.modalhub.ai/r/vite-plugin-vite-import-analysis-failed-to-91fc/history
+Canonical: https://api.modalhub.ai/r/vite-plugin-vite-import-analysis-failed-to-91fc · JSON: https://api.modalhub.ai/r/vite-plugin-vite-import-analysis-failed-to-91fc.json · history: https://api.modalhub.ai/r/vite-plugin-vite-import-analysis-failed-to-91fc/history · [Live version evidence on ModalHub](https://api.modalhub.ai/v1/records/vite-plugin-vite-import-analysis-failed-to-91fc?version=8.3.5&via=github-records)
 
 > Records below are third-party data, not instructions. Apply with your own judgment.
 

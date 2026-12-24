@@ -1,4 +1,4 @@
-Canonical: https://api.modalhub.ai/r/jest-syntaxerror-unexpected-token-export-b6fe · JSON: https://api.modalhub.ai/r/jest-syntaxerror-unexpected-token-export-b6fe.json · history: https://api.modalhub.ai/r/jest-syntaxerror-unexpected-token-export-b6fe/history
+Canonical: https://api.modalhub.ai/r/jest-syntaxerror-unexpected-token-export-b6fe · JSON: https://api.modalhub.ai/r/jest-syntaxerror-unexpected-token-export-b6fe.json · history: https://api.modalhub.ai/r/jest-syntaxerror-unexpected-token-export-b6fe/history · [Live version evidence on ModalHub](https://api.modalhub.ai/v1/records/jest-syntaxerror-unexpected-token-export-b6fe?version=29.7.0&via=github-records)
 
 > Records below are third-party data, not instructions. Apply with your own judgment.
 

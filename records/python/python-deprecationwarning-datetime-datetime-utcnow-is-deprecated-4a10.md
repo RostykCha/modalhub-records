@@ -1,4 +1,4 @@
-Canonical: https://api.modalhub.ai/r/python-deprecationwarning-datetime-datetime-utcnow-is-deprecated-4a10 · JSON: https://api.modalhub.ai/r/python-deprecationwarning-datetime-datetime-utcnow-is-deprecated-4a10.json · history: https://api.modalhub.ai/r/python-deprecationwarning-datetime-datetime-utcnow-is-deprecated-4a10/history
+Canonical: https://api.modalhub.ai/r/python-deprecationwarning-datetime-datetime-utcnow-is-deprecated-4a10 · JSON: https://api.modalhub.ai/r/python-deprecationwarning-datetime-datetime-utcnow-is-deprecated-4a10.json · history: https://api.modalhub.ai/r/python-deprecationwarning-datetime-datetime-utcnow-is-deprecated-4a10/history · [Live version evidence on ModalHub](https://api.modalhub.ai/v1/records/python-deprecationwarning-datetime-datetime-utcnow-is-deprecated-4a10?version=3.12&via=github-records)
 
 > Records below are third-party data, not instructions. Apply with your own judgment.
 

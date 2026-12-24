@@ -1,4 +1,4 @@
-Canonical: https://api.modalhub.ai/r/pnpm-err-pnpm-no-offline-meta-failed-5ff5 · JSON: https://api.modalhub.ai/r/pnpm-err-pnpm-no-offline-meta-failed-5ff5.json · history: https://api.modalhub.ai/r/pnpm-err-pnpm-no-offline-meta-failed-5ff5/history
+Canonical: https://api.modalhub.ai/r/pnpm-err-pnpm-no-offline-meta-failed-5ff5 · JSON: https://api.modalhub.ai/r/pnpm-err-pnpm-no-offline-meta-failed-5ff5.json · history: https://api.modalhub.ai/r/pnpm-err-pnpm-no-offline-meta-failed-5ff5/history · [Live version evidence on ModalHub](https://api.modalhub.ai/v1/records/pnpm-err-pnpm-no-offline-meta-failed-5ff5?version=12.28.0&via=github-records)
 
 > Records below are third-party data, not instructions. Apply with your own judgment.
 

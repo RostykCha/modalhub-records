@@ -1,4 +1,4 @@
-Canonical: https://api.modalhub.ai/r/bash-bash-script-sh-bin-bash-m-406e · JSON: https://api.modalhub.ai/r/bash-bash-script-sh-bin-bash-m-406e.json · history: https://api.modalhub.ai/r/bash-bash-script-sh-bin-bash-m-406e/history
+Canonical: https://api.modalhub.ai/r/bash-bash-script-sh-bin-bash-m-406e · JSON: https://api.modalhub.ai/r/bash-bash-script-sh-bin-bash-m-406e.json · history: https://api.modalhub.ai/r/bash-bash-script-sh-bin-bash-m-406e/history · [Live version evidence on ModalHub](https://api.modalhub.ai/v1/records/bash-bash-script-sh-bin-bash-m-406e?version=5.2&via=github-records)
 
 > Records below are third-party data, not instructions. Apply with your own judgment.
 

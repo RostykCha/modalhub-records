@@ -1,4 +1,4 @@
-Canonical: https://api.modalhub.ai/r/puppeteer-typeerror-err-invalid-arg-type-the-75b5 · JSON: https://api.modalhub.ai/r/puppeteer-typeerror-err-invalid-arg-type-the-75b5.json · history: https://api.modalhub.ai/r/puppeteer-typeerror-err-invalid-arg-type-the-75b5/history
+Canonical: https://api.modalhub.ai/r/puppeteer-typeerror-err-invalid-arg-type-the-75b5 · JSON: https://api.modalhub.ai/r/puppeteer-typeerror-err-invalid-arg-type-the-75b5.json · history: https://api.modalhub.ai/r/puppeteer-typeerror-err-invalid-arg-type-the-75b5/history · [Live version evidence on ModalHub](https://api.modalhub.ai/v1/records/puppeteer-typeerror-err-invalid-arg-type-the-75b5?version=3.3.2&via=github-records)
 
 > Records below are third-party data, not instructions. Apply with your own judgment.
 

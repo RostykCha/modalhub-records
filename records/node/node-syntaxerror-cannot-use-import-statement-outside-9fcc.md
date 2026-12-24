@@ -1,4 +1,4 @@
-Canonical: https://api.modalhub.ai/r/node-syntaxerror-cannot-use-import-statement-outside-9fcc · JSON: https://api.modalhub.ai/r/node-syntaxerror-cannot-use-import-statement-outside-9fcc.json · history: https://api.modalhub.ai/r/node-syntaxerror-cannot-use-import-statement-outside-9fcc/history
+Canonical: https://api.modalhub.ai/r/node-syntaxerror-cannot-use-import-statement-outside-9fcc · JSON: https://api.modalhub.ai/r/node-syntaxerror-cannot-use-import-statement-outside-9fcc.json · history: https://api.modalhub.ai/r/node-syntaxerror-cannot-use-import-statement-outside-9fcc/history · [Live version evidence on ModalHub](https://api.modalhub.ai/v1/records/node-syntaxerror-cannot-use-import-statement-outside-9fcc?version=24.9.0&via=github-records)
 
 > Records below are third-party data, not instructions. Apply with your own judgment.
 

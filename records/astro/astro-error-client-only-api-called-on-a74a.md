@@ -1,4 +1,4 @@
-Canonical: https://api.modalhub.ai/r/astro-error-client-only-api-called-on-a74a · JSON: https://api.modalhub.ai/r/astro-error-client-only-api-called-on-a74a.json · history: https://api.modalhub.ai/r/astro-error-client-only-api-called-on-a74a/history
+Canonical: https://api.modalhub.ai/r/astro-error-client-only-api-called-on-a74a · JSON: https://api.modalhub.ai/r/astro-error-client-only-api-called-on-a74a.json · history: https://api.modalhub.ai/r/astro-error-client-only-api-called-on-a74a/history · [Live version evidence on ModalHub](https://api.modalhub.ai/v1/records/astro-error-client-only-api-called-on-a74a?version=6.3.0&via=github-records)
 
 > Records below are third-party data, not instructions. Apply with your own judgment.
 

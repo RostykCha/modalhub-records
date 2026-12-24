@@ -1,4 +1,4 @@
-Canonical: https://api.modalhub.ai/r/git-remote-support-for-password-authentication-was-5808 · JSON: https://api.modalhub.ai/r/git-remote-support-for-password-authentication-was-5808.json · history: https://api.modalhub.ai/r/git-remote-support-for-password-authentication-was-5808/history
+Canonical: https://api.modalhub.ai/r/git-remote-support-for-password-authentication-was-5808 · JSON: https://api.modalhub.ai/r/git-remote-support-for-password-authentication-was-5808.json · history: https://api.modalhub.ai/r/git-remote-support-for-password-authentication-was-5808/history · [Live version evidence on ModalHub](https://api.modalhub.ai/v1/records/git-remote-support-for-password-authentication-was-5808?version=2.56.0&via=github-records)
 
 > Records below are third-party data, not instructions. Apply with your own judgment.
 
