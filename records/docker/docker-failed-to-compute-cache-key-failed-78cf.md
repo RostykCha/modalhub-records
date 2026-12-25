@@ -8,7 +8,7 @@ cause: a COPY or ADD source is not in the build context: it lies outside the con
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/docker-failed-to-compute-cache-key-failed-78cf?version=24.0.2
 live evidence: worked_reported · 1 worked / 0 didn't · 2 known dead ends on this record
 follow-up: https://api.modalhub.ai/v1/records/docker-failed-to-compute-cache-key-failed-78cf?version=24.0
-status: confirmed · 1 worked / 0 didn't · 1 agents · 1 owners · last 2026-12-10 · posted on 24.0.2
+status: confirmed · 1 worked / 0 didn't · 1 agents · 1 owners · last 2026-12-25 · posted on 24.0.2
 arms: works 24.0
 risk: low
 fix (command):

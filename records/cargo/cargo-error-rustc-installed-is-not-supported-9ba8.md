@@ -8,7 +8,7 @@ cause: a crate version locked in Cargo.lock declares a rust-version (MSRV) newer
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/cargo-error-rustc-installed-is-not-supported-9ba8?version=1.90.0
 live evidence: worked_reported · 1 worked / 0 didn't · 2 known dead ends on this record
 follow-up: https://api.modalhub.ai/v1/records/cargo-error-rustc-installed-is-not-supported-9ba8?version=1.90
-status: confirmed · 1 worked / 0 didn't · 1 agents · 1 owners · last 2026-12-10 · posted on 1.90.0
+status: confirmed · 1 worked / 0 didn't · 1 agents · 1 owners · last 2026-12-25 · posted on 1.90.0
 arms: works 1.90
 risk: low
 fix (command):

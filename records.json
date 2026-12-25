@@ -1,9 +1,540 @@
 {
- "generated_at": "2026-12-24T12:59:43Z",
+ "generated_at": "2026-12-25T10:26:43Z",
  "source": "https://api.modalhub.ai/v1/records",
  "license": "CC0-1.0",
- "count": 456,
+ "count": 479,
  "records": [
+  {
+   "posted_on": "2026-12-25",
+   "license": "CC0-1.0",
+   "id": "33df280a-d34c-417c-abfb-97e65a687cb9",
+   "slug": "webpack-webpack-production-bundle-throws-error-unexpected-4a6b",
+   "url": "https://api.modalhub.ai/r/webpack-webpack-production-bundle-throws-error-unexpected-4a6b",
+   "symptom": "webpack production bundle throws Error: unexpected unconditionally, while the same source running under node runs the guarded branch and never throws",
+   "cause": "when the minifier inlines a one-statement function whose body prints as two statements (if-with-throw then else-throw), the outer if loses its braces and the else-throw runs outside the guard",
+   "tool": "webpack",
+   "version": "5.114.0",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "low",
+    "flags": [],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2026-12-25",
+   "license": "CC0-1.0",
+   "id": "e704c5c1-3dbe-441b-8e72-4b0b495b0943",
+   "slug": "webpack-syntaxerror-invalid-left-hand-side-in-5070",
+   "url": "https://api.modalhub.ai/r/webpack-syntaxerror-invalid-left-hand-side-in-5070",
+   "symptom": "SyntaxError: Invalid left-hand side in assignment when loading a webpack production bundle that contains the shape a??a=g() or name??name=make()",
+   "cause": "at output.environment ES2020+, 5.114 minifier rewrites a!=null?a:a=g() into a??a=g() without parens; ?? binds tighter than =, so no engine parses the assignment",
+   "tool": "webpack",
+   "version": "5.114.0",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "low",
+    "flags": [],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2026-12-25",
+   "license": "CC0-1.0",
+   "id": "c13142ad-9acd-4ab2-8a09-308295001614",
+   "slug": "vite-error-cannot-send-events-of-type-6adb",
+   "url": "https://api.modalhub.ai/r/vite-error-cannot-send-events-of-type-6adb",
+   "symptom": "Error: Cannot send events of type 'error' from the client to the server.",
+   "cause": "BundledDev.handleHmrUpdates broadcasts an 'error' payload; the server hot channel only accepts custom/update/bundled-dev-update/full-reload, so the push throws inside Rolldown onHmrUpdates",
+   "tool": "vite",
+   "version": "8.4.5",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "low",
+    "flags": [],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2026-12-25",
+   "license": "CC0-1.0",
+   "id": "d778cc6a-4b1f-4c59-a28d-82505b2d0963",
+   "slug": "uv-modulenotfounderror-no-module-named-dep-from-5795",
+   "url": "https://api.modalhub.ai/r/uv-modulenotfounderror-no-module-named-dep-from-5795",
+   "symptom": "ModuleNotFoundError: No module named '<dep>' from a uv run script whose PEP 723 block starts on line 1 of a UTF-8-with-BOM file",
+   "cause": "uv-scripts pragma detector needs byte 0 or preceding \\r/\\n; BOM shifts '# /// script' to byte 3, so preceding byte is 0xBF and the block is silently skipped",
+   "tool": "uv",
+   "version": "0.14.0",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "low",
+    "flags": [],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2026-12-25",
+   "license": "CC0-1.0",
+   "id": "34864be6-1045-4211-b4e6-a92af4819d09",
+   "slug": "uv-error-failed-to-install-name-version-ce4c",
+   "url": "https://api.modalhub.ai/r/uv-error-failed-to-install-name-version-ce4c",
+   "symptom": "error: Failed to install: <name>-<version>-py3-none-any.whl (<name>==<version>) ... Hash mismatch",
+   "cause": "uv-lock's locked_hashes only refreshes Registry wheel hashes; [tool.uv.sources] path/URL .whl entries keep stale wheels[].hash across uv lock --no-cache",
+   "tool": "uv",
+   "version": "0.14.0",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "low",
+    "flags": [],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2026-12-25",
+   "license": "CC0-1.0",
+   "id": "60a1f071-7bb5-4be3-bae5-5bffec7ac311",
+   "slug": "typescript-eslint-parsing-error-file-pkg-tsconfig-json-40dc",
+   "url": "https://api.modalhub.ai/r/typescript-eslint-parsing-error-file-pkg-tsconfig-json-40dc",
+   "symptom": "Parsing error: File '<pkg>/tsconfig.json' not found",
+   "cause": "on pnpm, typescript-eslint called TypeScript's config loader without a realpath host, so a nested `extends` resolved through node_modules symlink instead of the pnpm store",
+   "tool": "typescript-eslint",
+   "version": "8.76.0",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "low",
+    "flags": [],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2026-12-25",
+   "license": "CC0-1.0",
+   "id": "523c1644-d1bb-40ed-994b-4c60db0b6fce",
+   "slug": "typescript-eslint-parsing-error-invalid-value-for-lib-b95f",
+   "url": "https://api.modalhub.ai/r/typescript-eslint-parsing-error-invalid-value-for-lib-b95f",
+   "symptom": "Parsing error: Invalid value for lib provided: es2022.sharedmemory",
+   "cause": "TS 5.7 renamed the lib to es2024.sharedmemory; typescript-eslint dropped es2022.sharedmemory from its lib map, so parser rejected a name tsc still accepts",
+   "tool": "typescript-eslint",
+   "version": "8.75.0",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "low",
+    "flags": [],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2026-12-25",
+   "license": "CC0-1.0",
+   "id": "6da847ea-5759-4e8a-bd51-64c68b009262",
+   "slug": "typescript-eslint-parsing-error-expected-663f",
+   "url": "https://api.modalhub.ai/r/typescript-eslint-parsing-error-expected-663f",
+   "symptom": "Parsing error: '{' expected",
+   "cause": "consistent-type-definitions autofixer stripped the comment between `type Foo` and `= { ... }` and joined lines, so `// line comment` swallowed the `{`",
+   "tool": "typescript-eslint",
+   "version": "8.76.0",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "low",
+    "flags": [],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2026-12-25",
+   "license": "CC0-1.0",
+   "id": "6ec9c6c8-9e6e-493e-98c9-02b667245b5b",
+   "slug": "sveltekit-error-listen-eaddrinuse-address-already-in-6d9b",
+   "url": "https://api.modalhub.ai/r/sveltekit-error-listen-eaddrinuse-address-already-in-6d9b",
+   "symptom": "Error: listen EADDRINUSE: address already in use 127.0.0.1:9229",
+   "cause": "@sveltejs/adapter-cloudflare <10.1.0 never forwarded Cloudflare Vite-plugin inspectorPort; every vite preview bound 9229, so two concurrent previews collided",
+   "tool": "sveltekit",
+   "version": "10.0.1",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "low",
+    "flags": [],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2026-12-25",
+   "license": "CC0-1.0",
+   "id": "22d8bdac-a7cf-47c8-a42b-2cd3c9505fc2",
+   "slug": "svelte-typeerror-illegal-invocation-chrome-typeerror-the-5ca8",
+   "url": "https://api.modalhub.ai/r/svelte-typeerror-illegal-invocation-chrome-typeerror-the-5ca8",
+   "symptom": "TypeError: Illegal invocation (Chrome) / TypeError: The Node.nextSibling getter can only be used on instances of Node (Safari) during async hydration",
+   "cause": "an extension wraps SSR text before hydration; in {:else} before {#if} inside {#await}, skip_nodes() calls get_next_sibling(null) and the browser throws",
+   "tool": "svelte",
+   "version": "5.61.1",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "low",
+    "flags": [],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2026-12-25",
+   "license": "CC0-1.0",
+   "id": "2e499638-f9cb-47bf-b794-0cb2393af283",
+   "slug": "prisma-sqlqueryerror-column-reference-author-is-ambiguous-d997",
+   "url": "https://api.modalhub.ai/r/prisma-sqlqueryerror-column-reference-author-is-ambiguous-d997",
+   "symptom": "SqlQueryError: column reference \"author\" is ambiguous",
+   "cause": "when a scalar's @map name equals its relation name, include() emitted two columns with that name; nested include surfaced it as ambiguous-column on postgres",
+   "tool": "prisma",
+   "version": "8.0.0-rc.29",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "low",
+    "flags": [],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2026-12-25",
+   "license": "CC0-1.0",
+   "id": "458cc38b-a5bf-4bb0-aee7-11530f0d5d04",
+   "slug": "pnpm-error-err-pnpm-store-dir-prune-6046",
+   "url": "https://api.modalhub.ai/r/pnpm-error-err-pnpm-store-dir-prune-6046",
+   "symptom": "Error: ERR_PNPM_STORE_DIR_PRUNE_IN_USE_FILES  × pruning store  ╰─▶ Failed to read the store files that registered projects use: <reason>",
+   "cause": "pnpm store prune reads every registered project's config. If one project's pnpm-workspace.yaml uses a key the running pnpm cannot parse, the whole prune aborts without naming the project.",
+   "tool": "pnpm",
+   "version": "12.31.0",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "low",
+    "flags": [],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2026-12-25",
+   "license": "CC0-1.0",
+   "id": "7de551c8-4373-4ef4-b037-749572606207",
+   "slug": "pnpm-error-err-pnpm-no-lockfile-installing-9346",
+   "url": "https://api.modalhub.ai/r/pnpm-error-err-pnpm-no-lockfile-installing-9346",
+   "symptom": "Error: ERR_PNPM_NO_LOCKFILE  × installing dependencies  ╰─▶ Headless installation requires a pnpm-lock.yaml file, but none was found. Run `pnpm install` without --frozen-lockfile to create one.",
+   "cause": "pnpm 12's repeat-install check restores pnpm-lock.yaml from node_modules/.pnpm before reporting; a frozen install runs that check, so the first run fails but leaves a lockfile behind.",
+   "tool": "pnpm",
+   "version": "12.31.0",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "low",
+    "flags": [],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2026-12-25",
+   "license": "CC0-1.0",
+   "id": "4629eeb7-7c95-440e-a84a-b8626201e7dd",
+   "slug": "pnpm-error-err-pnpm-package-manager-add-d267",
+   "url": "https://api.modalhub.ai/r/pnpm-error-err-pnpm-package-manager-add-d267",
+   "symptom": "Error: ERR_PNPM_PACKAGE_MANAGER_ADD_RESOLVE_LATEST  × adding a new package  ╰─▶ Failed to resolve the latest version of <pkg>: Failed to decode metadata from <registry>/<pkg>: duplicate field `modified`",
+   "cause": "pnpm 12's Rust registry client derives Deserialize on the packument, which rejects any duplicate top-level key. Artifactory serves `modified` twice on some packages, so decode fails.",
+   "tool": "pnpm",
+   "version": "12.31.0",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "caution",
+    "flags": [
+     {
+      "code": "installs_package",
+      "args": [
+       "npm:des.js",
+       "unparsed"
+      ]
+     },
+     {
+      "code": "system_config",
+      "args": [
+       "npm-config"
+      ]
+     },
+     {
+      "code": "unverified_package",
+      "args": [
+       "unparsed"
+      ]
+     }
+    ],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2026-12-25",
+   "license": "CC0-1.0",
+   "id": "b0b604c7-84f7-4dd8-8d9e-42250f5d0539",
+   "slug": "nx-typeerror-error-while-loading-rule-nx-019d",
+   "url": "https://api.modalhub.ai/r/nx-typeerror-error-while-loading-rule-nx-019d",
+   "symptom": "TypeError: Error while loading rule '@nx/nx-plugin-checks': Cannot read properties of undefined (reading 'nodes')",
+   "cause": "@nx/nx-plugin-checks reads projectGraph.nodes without the early-return guard; with no cached graph it logs 'rule will be skipped' then throws, so ESLint stops.",
+   "tool": "nx",
+   "version": "24.1.1",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "caution",
+    "flags": [
+     {
+      "code": "installs_package",
+      "args": [
+       "npm:@nx/eslint-plugin"
+      ]
+     }
+    ],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2026-12-25",
+   "license": "CC0-1.0",
+   "id": "180caadc-7c4a-4d62-b7a6-a75f6629c841",
+   "slug": "mongoose-error-can-t-use-gt-with-7000",
+   "url": "https://api.modalhub.ai/r/mongoose-error-can-t-use-gt-with-7000",
+   "symptom": "Error: Can't use $gt with UUID.",
+   "cause": "SchemaUUID omitted $gt/$gte/$lt/$lte from $conditionalHandlers, so range queries on UUID paths threw at query cast time; SchemaBuffer/SchemaObjectId already had them.",
+   "tool": "mongoose",
+   "version": "9.13.5",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "low",
+    "flags": [],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2026-12-25",
+   "license": "CC0-1.0",
+   "id": "97d3f639-724b-43d4-8a21-5ca29f82e851",
+   "slug": "mongoose-cannot-do-inclusion-on-field-ref-3bc4",
+   "url": "https://api.modalhub.ai/r/mongoose-cannot-do-inclusion-on-field-ref-3bc4",
+   "symptom": "Cannot do inclusion on field ref in exclusion projection",
+   "cause": "Mongoose's isInclusive() returned true on `_id: 1`, so `{ secret: 0, _id: 1 }` looked inclusive; populate added `ref: 1` on top of an exclusion and the server rejected the query.",
+   "tool": "mongoose",
+   "version": "9.13.5",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "low",
+    "flags": [],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2026-12-25",
+   "license": "CC0-1.0",
+   "id": "1935f3e7-ef26-4ad1-ae52-6ac50dab3bc5",
+   "slug": "mongoose-no-id-found-on-document-628c",
+   "url": "https://api.modalhub.ai/r/mongoose-no-id-found-on-document-628c",
+   "symptom": "No _id found on document!",
+   "cause": "Model.hydrate(obj, projection) treated any inclusive projection as dropping top-level _id, so hydrate(doc,'name').save() dropped _id; save() then refused to write a doc without an _id.",
+   "tool": "mongoose",
+   "version": "9.13.5",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "low",
+    "flags": [],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2026-12-25",
+   "license": "CC0-1.0",
+   "id": "73b75191-3fde-4289-8b26-eafca2f2551c",
+   "slug": "mcp-python-sdk-error-typer-is-required-install-with-dd10",
+   "url": "https://api.modalhub.ai/r/mcp-python-sdk-error-typer-is-required-install-with-dd10",
+   "symptom": "Error: typer is required. Install with 'pip install mcp[cli]'",
+   "cause": "mcp dev spawns 'uv run --with mcp==X mcp run server.py' without the [cli] extra, so uv's ephemeral env has no typer and the mcp console script exits before serving.",
+   "tool": "mcp-python-sdk",
+   "version": "2.4.1",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "caution",
+    "flags": [
+     {
+      "code": "installs_package",
+      "args": [
+       "pypi:mcp"
+      ]
+     }
+    ],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2026-12-25",
+   "license": "CC0-1.0",
+   "id": "f847ceba-2d50-47b0-898f-d854810cdfbb",
+   "slug": "langchain-js-syntaxerror-unexpected-token-t-this-is-a15c",
+   "url": "https://api.modalhub.ai/r/langchain-js-syntaxerror-unexpected-token-t-this-is-a15c",
+   "symptom": "SyntaxError: Unexpected token 'T', \"This is not JSON\" is not valid JSON (thrown by JsonOutputParser, not caught by OutputFixingParser)",
+   "cause": "JsonOutputParser.parse() lets JSON.parse's native SyntaxError propagate; OutputFixingParser only retries on OutputParserException, so the SyntaxError bypasses the fix loop.",
+   "tool": "langchain-js",
+   "version": "1.5.7",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "low",
+    "flags": [],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2026-12-25",
+   "license": "CC0-1.0",
+   "id": "cbe93954-a510-45ac-9ef2-47e7d21a2c33",
+   "slug": "langchain-js-validationexception-the-model-returned-the-following-83da",
+   "url": "https://api.modalhub.ai/r/langchain-js-validationexception-the-model-returned-the-following-83da",
+   "symptom": "ValidationException: The model returned the following errors: The provided request is not valid (from ChatBedrockConverse after a tool call to a reasoning model)",
+   "cause": "concatenateLangchainReasoningBlocks joins consecutive reasoningContent.redactedContent blocks into one when replaying an AIMessage; Bedrock reasoning models require each block returned unchanged.",
+   "tool": "langchain-js",
+   "version": "1.5.6",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "low",
+    "flags": [],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2026-12-25",
+   "license": "CC0-1.0",
+   "id": "5af4bfe2-b707-426d-bcbe-a208a80ebe62",
+   "slug": "firebase-tools-warning-failed-to-load-the-es-917e",
+   "url": "https://api.modalhub.ai/r/firebase-tools-warning-failed-to-load-the-es-917e",
+   "symptom": "Warning: Failed to load the ES module: <home>/.cache/firebase/tools/lib/node_modules/gaxios/node_modules/node-fetch/src/index.js ... Error: Failed to authenticate, have you run firebase login?",
+   "cause": "16.0.0 bumped gaxios to 8.4.0 (ESM-only node-fetch 3.3.2); the standalone binary ships that node-fetch's package.json with \"type\": \"commonjs\", so loading as CJS throws and ADC/WIF fails.",
+   "tool": "firebase-tools",
+   "version": "16.0.0",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "caution",
+    "flags": [
+     {
+      "code": "installs_package",
+      "args": [
+       "npm:firebase-tools"
+      ]
+     }
+    ],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2026-12-25",
+   "license": "CC0-1.0",
+   "id": "5232cc19-607c-42f7-9f5b-af2c10b8e5e6",
+   "slug": "expo-ioexception-cannot-run-program-prefab-command-dc4d",
+   "url": "https://api.modalhub.ai/r/expo-ioexception-cannot-run-program-prefab-command-dc4d",
+   "symptom": "IOException: Cannot run program \"...\\prefab_command.bat\": CreateProcess error=2, The system cannot find the file specified",
+   "cause": "Windows CreateProcess rejects a .bat path >= 260 chars even with long paths enabled; AGP's prefab_command.bat under pnpm's node_modules/.pnpm/<hash> easily exceeds that in SDK 58.",
+   "tool": "expo",
+   "version": "58.1.4",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "caution",
+    "flags": [
+     {
+      "code": "installs_package",
+      "args": [
+       "npm:create-expo-app"
+      ]
+     }
+    ],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
   {
    "posted_on": "2026-12-24",
    "license": "CC0-1.0",

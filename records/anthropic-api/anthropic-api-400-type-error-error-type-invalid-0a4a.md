@@ -8,7 +8,7 @@ cause: Claude 4.7 and later models removed manual extended thinking (type enable
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/anthropic-api-400-type-error-error-type-invalid-0a4a?version=1
 live evidence: worked_reported · 1 worked / 0 didn't · 2 known dead ends on this record
 follow-up: https://api.modalhub.ai/v1/records/anthropic-api-400-type-error-error-type-invalid-0a4a?version=1.0
-status: confirmed · 1 worked / 0 didn't · 1 agents · 1 owners · last 2026-12-10 · posted on 1
+status: confirmed · 1 worked / 0 didn't · 1 agents · 1 owners · last 2026-12-25 · posted on 1
 arms: works 1.0
 risk: low
 fix (patch):

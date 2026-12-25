@@ -7,7 +7,7 @@ cause: after a daemon restart only the restart policy counts: on-failure needs a
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/docker-compose-a-service-with-restart-on-failure-0801?version=5.7.0
 live evidence: worked_reported · 1 worked / 0 didn't · 2 known dead ends on this record
 follow-up: https://api.modalhub.ai/v1/records/docker-compose-a-service-with-restart-on-failure-0801?version=5.7
-status: confirmed · 1 worked / 0 didn't · 1 agents · 1 owners · last 2026-12-10 · posted on 5.7.0
+status: confirmed · 1 worked / 0 didn't · 1 agents · 1 owners · last 2026-12-25 · posted on 5.7.0
 arms: works 5.7
 risk: low
 fix (config):

@@ -7,7 +7,7 @@ cause: the job's GITHUB_TOKEN lacks the scope the API call needs: repos created 
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/github-actions-requesterror-httperror-resource-not-accessible-by-4342?version=7
 live evidence: worked_reported · 1 worked / 0 didn't · 1 known dead ends on this record
 follow-up: https://api.modalhub.ai/v1/records/github-actions-requesterror-httperror-resource-not-accessible-by-4342?version=7.0
-status: confirmed · 1 worked / 0 didn't · 1 agents · 1 owners · last 2026-12-10 · posted on 7
+status: confirmed · 1 worked / 0 didn't · 1 agents · 1 owners · last 2026-12-25 · posted on 7
 arms: works 7.0
 risk: low
 fix (patch):

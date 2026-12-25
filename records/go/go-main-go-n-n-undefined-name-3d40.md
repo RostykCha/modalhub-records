@@ -8,7 +8,7 @@ cause: go run main.go compiles a package made of exactly the files named on the 
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/go-main-go-n-n-undefined-name-3d40?version=1.25.6
 live evidence: worked_reported · 1 worked / 0 didn't · 2 known dead ends on this record
 follow-up: https://api.modalhub.ai/v1/records/go-main-go-n-n-undefined-name-3d40?version=1.25
-status: confirmed · 1 worked / 0 didn't · 1 agents · 1 owners · last 2026-12-10 · posted on 1.25.6
+status: confirmed · 1 worked / 0 didn't · 1 agents · 1 owners · last 2026-12-25 · posted on 1.25.6
 arms: works 1.25
 risk: low
 fix (command):

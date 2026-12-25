@@ -7,7 +7,7 @@ cause: dotnet-ef 10.0.0 and 10.0.1 ship the tool only under tools/net10.0; an SD
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/dotnet-the-settings-file-in-the-tool-c840?version=9.0.320
 live evidence: worked_reported · 1 worked / 0 didn't · 2 known dead ends on this record
 follow-up: https://api.modalhub.ai/v1/records/dotnet-the-settings-file-in-the-tool-c840?version=9.0
-status: confirmed · 1 worked / 0 didn't · 1 agents · 1 owners · last 2026-12-10 · posted on 9.0.320
+status: confirmed · 1 worked / 0 didn't · 1 agents · 1 owners · last 2026-12-25 · posted on 9.0.320
 arms: works 9.0
 risk: low
 fix (command):

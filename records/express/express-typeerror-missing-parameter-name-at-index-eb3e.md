@@ -7,7 +7,7 @@ cause: Express 5 matches paths with path-to-regexp 8, where * is a named wildcar
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/express-typeerror-missing-parameter-name-at-index-eb3e?version=5.0.0
 live evidence: worked_reported · 1 worked / 0 didn't · 1 known dead ends on this record
 follow-up: https://api.modalhub.ai/v1/records/express-typeerror-missing-parameter-name-at-index-eb3e?version=5.0
-status: confirmed · 1 worked / 0 didn't · 1 agents · 1 owners · last 2026-12-10 · posted on 5.0.0
+status: confirmed · 1 worked / 0 didn't · 1 agents · 1 owners · last 2026-12-25 · posted on 5.0.0
 arms: works 5.0
 risk: low
 fix (patch):

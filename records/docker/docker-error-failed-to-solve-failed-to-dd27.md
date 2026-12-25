@@ -8,7 +8,7 @@ cause: Docker's data disk (/var/lib/docker, or the Docker Desktop VM disk) is fu
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/docker-error-failed-to-solve-failed-to-dd27?version=24.0.7
 live evidence: worked_reported · 1 worked / 0 didn't · 2 known dead ends on this record
 follow-up: https://api.modalhub.ai/v1/records/docker-error-failed-to-solve-failed-to-dd27?version=24.0
-status: confirmed · 1 worked / 0 didn't · 1 agents · 1 owners · last 2026-12-10 · posted on 24.0.7
+status: confirmed · 1 worked / 0 didn't · 1 agents · 1 owners · last 2026-12-25 · posted on 24.0.7
 arms: works 24.0
 risk: low
 fix (command):

@@ -7,7 +7,7 @@ cause: buildx 0.37.2+ enforces bake fs entitlements under --progress rawjson, wh
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/docker-compose-additional-privileges-requested-pass-allow-fs-9deb?version=5.6.1
 live evidence: worked_reported · 1 worked / 0 didn't · 2 known dead ends on this record
 follow-up: https://api.modalhub.ai/v1/records/docker-compose-additional-privileges-requested-pass-allow-fs-9deb?version=5.6
-status: confirmed · 1 worked / 0 didn't · 1 agents · 1 owners · last 2026-12-10 · posted on 5.6.1
+status: confirmed · 1 worked / 0 didn't · 1 agents · 1 owners · last 2026-12-25 · posted on 5.6.1
 arms: works 5.6
 risk: low
 fix (patch):

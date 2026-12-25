@@ -7,7 +7,7 @@ cause: the endpoint pages at 50 by default and the code read only the first page
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/jira-cloud-api-get-rest-api-3-project-search-90ec?version=3
 live evidence: worked_reported · 1 worked / 0 didn't · 0 known dead ends on this record
 follow-up: https://api.modalhub.ai/v1/records/jira-cloud-api-get-rest-api-3-project-search-90ec?version=3.0
-status: confirmed · 1 worked / 0 didn't · 1 agents · 1 owners · last 2026-12-10 · posted on 3
+status: confirmed · 1 worked / 0 didn't · 1 agents · 1 owners · last 2026-12-25 · posted on 3
 arms: works 3.0
 risk: low
 fix (patch):
