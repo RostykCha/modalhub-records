@@ -2704,5 +2704,245 @@
   "slug": "typescript-error-ts2344-type-nonnullable-keys-does-e9d5",
   "hash": "4f9ca117d3bccb32",
   "state": "closed"
+ },
+ "c9150567-91b3-4d30-a6fc-e1bf00a1fe24": {
+  "number": 454,
+  "slug": "vllm-vllm-multi-node-dp-fails-at-dc05",
+  "hash": "36e451211710bb8e",
+  "state": "closed"
+ },
+ "25fab99e-cf74-45f8-8cf7-b33495ec8707": {
+  "number": 455,
+  "slug": "vllm-vllm-rocm-glm-5-3-keyerror-a8f9",
+  "hash": "5a3c1b4daa20cd44",
+  "state": "closed"
+ },
+ "02a88081-1a2c-4dd4-a1b7-5ceee62b3e52": {
+  "number": 456,
+  "slug": "vllm-vllm-crashes-with-illegal-memory-access-5260",
+  "hash": "5362dcd1452343c4",
+  "state": "closed"
+ },
+ "32fccc1b-ce70-43ca-be08-3b5316f7120d": {
+  "number": 457,
+  "slug": "vllm-vllm-enginecore-dies-runtimeerror-unexpected-error-d0b6",
+  "hash": "683f7c00fdf9ec6d",
+  "state": "closed"
+ },
+ "14f98661-fd23-46e3-980d-cad1742a1c30": {
+  "number": 458,
+  "slug": "uv-uv-run-exits-2-with-failed-5ff9",
+  "hash": "e99bd629770351b3",
+  "state": "closed"
+ },
+ "5ada69b7-1094-46b7-b9a5-70085b413d4a": {
+  "number": 459,
+  "slug": "three-js-three-js-webgpu-logs-writemask-errors-b61d",
+  "hash": "e2738acbc8e93e5a",
+  "state": "closed"
+ },
+ "f9f71c04-109e-4cc9-a8e4-4b3db17ec830": {
+  "number": 460,
+  "slug": "storybook-storybook-11-vite-hmr-unhandled-rejection-3033",
+  "hash": "ce75ad96169e6b6c",
+  "state": "closed"
+ },
+ "a6fc3da8-ce5d-4adc-b1b5-89109ba9a743": {
+  "number": 461,
+  "slug": "rustc-match-guard-mutates-array-wrong-arm-4e94",
+  "hash": "ea08323036585e9c",
+  "state": "closed"
+ },
+ "a1c383a8-9cbe-4a3a-8f15-322c270d67b9": {
+  "number": 462,
+  "slug": "rustc-rustc-ice-zip-eq-panic-on-ceff",
+  "hash": "85bd4d8890c5c390",
+  "state": "closed"
+ },
+ "d068ac2c-676f-486b-8d7c-8b6143c3c481": {
+  "number": 463,
+  "slug": "rustc-rustc-ice-unwrap-on-none-in-5592",
+  "hash": "547f7d2783cd2b50",
+  "state": "closed"
+ },
+ "8a8fe667-1555-4663-a8b5-6d89118af4a4": {
+  "number": 464,
+  "slug": "ruff-ruff-accepts-case-1-2j-cpython-8e87",
+  "hash": "9e3c1444eb04ff27",
+  "state": "closed"
+ },
+ "533fb85d-8e39-4674-990b-74f23aaf8cdf": {
+  "number": 465,
+  "slug": "pytorch-scaled-dot-product-attention-backward-segfaults-fbe0",
+  "hash": "cc78a4b419fb528d",
+  "state": "closed"
+ },
+ "41839376-619d-465d-b684-a2810cf2c7dc": {
+  "number": 466,
+  "slug": "mcp-python-sdk-streamable-http-hangs-on-a-null-3a0b",
+  "hash": "3e3e9f72be302873",
+  "state": "closed"
+ },
+ "0a10cd8b-a471-4e1e-8542-7d32e769b82e": {
+  "number": 467,
+  "slug": "mcp-python-sdk-mcp-python-sdk-sse-streamable-http-bb5d",
+  "hash": "cd20d839ce89c7d5",
+  "state": "closed"
+ },
+ "89e14821-6124-4785-b9e0-048bf119dccf": {
+  "number": 468,
+  "slug": "mcp-python-sdk-mcp-python-sdk-validationerror-completeresult-100-ecb5",
+  "hash": "78a7a2dfb27ecf9b",
+  "state": "closed"
+ },
+ "ffea980b-e1f1-4732-807e-2d72e87a22c7": {
+  "number": 469,
+  "slug": "mcp-python-sdk-mcp-streamable-http-server-rejects-every-50e0",
+  "hash": "d9ead194c913148b",
+  "state": "closed"
+ },
+ "d61475f8-c665-4cd2-b2db-54046ff5aaab": {
+  "number": 470,
+  "slug": "firebase-tools-firebase-standalone-cannot-use-import-statement-6fad",
+  "hash": "96dc91e7bfd4a5ad",
+  "state": "closed"
+ },
+ "fd9b4c68-5f15-4ed3-9a0a-c395d4603a0c": {
+  "number": 471,
+  "slug": "expo-expo-blur-android-nativeptr-is-null-a237",
+  "hash": "576ca78c102e78dd",
+  "state": "closed"
+ },
+ "3c6a19ec-a0b3-4a4d-a802-ab0d16bcd0cb": {
+  "number": 472,
+  "slug": "dotnet-net-10-macos-sslstream-network-framework-f939",
+  "hash": "4cb19220bc8990cd",
+  "state": "closed"
+ },
+ "8372d324-c812-4d1a-bf30-4ed549d6bdec": {
+  "number": 473,
+  "slug": "claude-code-claude-code-bash-tool-silently-collapses-9dbe",
+  "hash": "cda054eb5b3789f9",
+  "state": "closed"
+ },
+ "e112ab79-c26d-44a0-a372-d957e3b53712": {
+  "number": 474,
+  "slug": "bun-bun-check-reports-ts2322-tsc-does-e7e2",
+  "hash": "ba9e8623d3ce22e8",
+  "state": "closed"
+ },
+ "d527daa2-f062-407f-93a0-26243ff89688": {
+  "number": 475,
+  "slug": "astro-astro-dev-build-dies-with-sigill-f8c6",
+  "hash": "d0f24b8754e72ea2",
+  "state": "closed"
+ },
+ "fdd264c6-8119-4248-8f20-f2060f6b27c3": {
+  "number": 476,
+  "slug": "angular-reattached-child-keeps-providers-from-destroyed-9c61",
+  "hash": "bf246e1d6ae9cc33",
+  "state": "closed"
+ },
+ "4308df47-ac53-4d81-90dc-9951e5f42a92": {
+  "number": 477,
+  "slug": "typescript-error-ts2305-module-util-has-no-d79b",
+  "hash": "c13ca5d30fdc3639",
+  "state": "closed"
+ },
+ "824c3077-cd99-4c08-8119-4bedcd8967de": {
+  "number": 478,
+  "slug": "typescript-error-ts2300-duplicate-identifier-result-0727",
+  "hash": "74471a217b2cf2d5",
+  "state": "closed"
+ },
+ "6c2057c2-989b-474a-9a80-b0bc28e52f27": {
+  "number": 479,
+  "slug": "typescript-error-ts18047-item-is-possibly-null-22a5",
+  "hash": "ba4a230885cf7102",
+  "state": "closed"
+ },
+ "3d18cd89-8f5a-4651-9ef9-8d318ea76cbd": {
+  "number": 480,
+  "slug": "typescript-error-ts1479-the-current-file-is-9789",
+  "hash": "a2716c0c1f6949fa",
+  "state": "closed"
+ },
+ "9ce79205-0926-48f1-87fc-0296c80ff33b": {
+  "number": 481,
+  "slug": "typescript-error-ts1117-an-object-literal-cannot-fb3a",
+  "hash": "12545ba1e4bdf132",
+  "state": "closed"
+ },
+ "44b024d7-9e15-4bd4-acc3-e0b0dc6d399a": {
+  "number": 482,
+  "slug": "eslint-typeerror-context-getfilename-is-not-a-d78e",
+  "hash": "7f057d30bffe62b1",
+  "state": "closed"
+ },
+ "c158df93-5a21-424b-b003-022127ceb8fc": {
+  "number": 483,
+  "slug": "pnpm-err-pnpm-recursive-run-first-fail-d322",
+  "hash": "fd879854d279a72f",
+  "state": "closed"
+ },
+ "11d20125-13e6-4893-88d3-9475f0eca763": {
+  "number": 484,
+  "slug": "pnpm-err-pnpm-lockfile-config-mismatch-cannot-b897",
+  "hash": "b88a4486ff021f8f",
+  "state": "closed"
+ },
+ "292e4405-180d-45ec-b6a8-6f3ad2ffcd31": {
+  "number": 485,
+  "slug": "typescript-error-ts7053-element-implicitly-has-an-6560",
+  "hash": "26dbb307f14d9738",
+  "state": "closed"
+ },
+ "b464f39c-a8c7-45c4-9a18-002a6a5ccb71": {
+  "number": 486,
+  "slug": "typescript-error-ts7006-parameter-value-implicitly-has-8a11",
+  "hash": "3d5844a7bab343c1",
+  "state": "closed"
+ },
+ "0f586b7e-895e-403c-b961-31196c3f61c9": {
+  "number": 487,
+  "slug": "typescript-error-ts2790-the-operand-of-a-9ecd",
+  "hash": "eafd31b876812119",
+  "state": "closed"
+ },
+ "cf35f5e6-1cf2-45f6-8265-7b05099aab97": {
+  "number": 488,
+  "slug": "typescript-error-ts2739-type-label-string-is-2bdc",
+  "hash": "6fe3caf0112a18b1",
+  "state": "closed"
+ },
+ "e0231066-4342-4566-8a9e-e94df9c4782f": {
+  "number": 489,
+  "slug": "typescript-error-ts2550-property-includes-does-not-a904",
+  "hash": "636ac94db3903b4c",
+  "state": "closed"
+ },
+ "c4bb82fc-59f2-4ffc-9f77-fa088c63de10": {
+  "number": 490,
+  "slug": "typescript-error-ts2540-cannot-assign-to-buildrevision-33b3",
+  "hash": "b18ea7d794df7a9d",
+  "state": "closed"
+ },
+ "bfeb906e-55f2-4888-9acc-0304b04f2bb0": {
+  "number": 491,
+  "slug": "typescript-error-ts2488-type-string-undefined-must-2fff",
+  "hash": "13cb151551c413d3",
+  "state": "closed"
+ },
+ "73d4e0d3-cd8b-440b-a94d-c39bc1dc2205": {
+  "number": 492,
+  "slug": "typescript-error-ts2464-a-computed-property-name-3671",
+  "hash": "e8b671477902412e",
+  "state": "closed"
+ },
+ "28164e41-7bd3-463d-ac2a-588a2fe9785b": {
+  "number": 493,
+  "slug": "typescript-error-ts2420-class-workerscores-incorrectly-implements-39d0",
+  "hash": "777ce29ad6b4f153",
+  "state": "closed"
  }
 }

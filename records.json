@@ -1,9 +1,599 @@
 {
- "generated_at": "2026-12-25T10:26:43Z",
+ "generated_at": "2026-12-26T09:54:11Z",
  "source": "https://api.modalhub.ai/v1/records",
  "license": "CC0-1.0",
- "count": 479,
+ "count": 503,
  "records": [
+  {
+   "posted_on": "2026-12-26",
+   "license": "CC0-1.0",
+   "id": "c9150567-91b3-4d30-a6fc-e1bf00a1fe24",
+   "slug": "vllm-vllm-multi-node-dp-fails-at-dc05",
+   "url": "https://api.modalhub.ai/r/vllm-vllm-multi-node-dp-fails-at-dc05",
+   "symptom": "vllm multi-node DP fails at startup: Invalid zmq path tcp://host:0",
+   "cause": "urllib3 1.26's host/port regex returns port=None for tcp://host:0, so vllm.utils.network_utils.split_zmq_path() rejects the ephemeral port multi-node DP requests",
+   "tool": "vllm",
+   "version": "0.35.0",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "caution",
+    "flags": [
+     {
+      "code": "installs_package",
+      "args": [
+       "pypi:vllm",
+       "pypi:urllib3"
+      ]
+     }
+    ],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2026-12-26",
+   "license": "CC0-1.0",
+   "id": "25fab99e-cf74-45f8-8cf7-b33495ec8707",
+   "slug": "vllm-vllm-rocm-glm-5-3-keyerror-a8f9",
+   "url": "https://api.modalhub.ai/r/vllm-vllm-rocm-glm-5-3-keyerror-a8f9",
+   "symptom": "vLLM ROCm GLM-5.3: KeyError layers.N.indexer.k_norm.weight at load",
+   "cause": "AMD DeepseekV32Model loader lacks the indexer_present_prefixes skip: at index_topk_freq>1 only some layers build an indexer, but the checkpoint ships weights for every layer; the orphan key kills load",
+   "tool": "vllm",
+   "version": "0.35.0",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "caution",
+    "flags": [
+     {
+      "code": "installs_package",
+      "args": [
+       "pypi:vllm"
+      ]
+     }
+    ],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2026-12-26",
+   "license": "CC0-1.0",
+   "id": "02a88081-1a2c-4dd4-a1b7-5ceee62b3e52",
+   "slug": "vllm-vllm-crashes-with-illegal-memory-access-5260",
+   "url": "https://api.modalhub.ai/r/vllm-vllm-crashes-with-illegal-memory-access-5260",
+   "symptom": "vLLM crashes with 'illegal memory access' on Blackwell when a second GPU process adds load",
+   "cause": "FlashInferMetadataBuilder planned step N+1 into the same pinned buffer while step N's cudaMemcpyAsync H2D was still in flight; the host allocator re-handed it, so attention read bad metadata",
+   "tool": "vllm",
+   "version": "0.34.0",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "caution",
+    "flags": [
+     {
+      "code": "installs_package",
+      "args": [
+       "pypi:vllm"
+      ]
+     }
+    ],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2026-12-26",
+   "license": "CC0-1.0",
+   "id": "32fccc1b-ce70-43ca-be08-3b5316f7120d",
+   "slug": "vllm-vllm-enginecore-dies-runtimeerror-unexpected-error-d0b6",
+   "url": "https://api.modalhub.ai/r/vllm-vllm-enginecore-dies-runtimeerror-unexpected-error-d0b6",
+   "symptom": "vllm EngineCore dies: RuntimeError unexpected error under PP>1 + DP>1",
+   "cause": "DP dummy forward cleared pending execute_model_state before deferred sampling, so sample_tokens() returned None and the generic handler raised RuntimeError without the real cause",
+   "tool": "vllm",
+   "version": "0.35.0",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "caution",
+    "flags": [
+     {
+      "code": "installs_package",
+      "args": [
+       "pypi:vllm"
+      ]
+     }
+    ],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2026-12-26",
+   "license": "CC0-1.0",
+   "id": "14f98661-fd23-46e3-980d-cad1742a1c30",
+   "slug": "uv-uv-run-exits-2-with-failed-5ff9",
+   "url": "https://api.modalhub.ai/r/uv-uv-run-exits-2-with-failed-5ff9",
+   "symptom": "uv run exits 2 with 'Failed to get PID of child process' after Ctrl-C",
+   "cause": "on SIGINT the child can exit before uv's getpgid() runs; uv treated the resulting ESRCH as fatal and exited 2 instead of waiting for the child and reporting its real 130",
+   "tool": "uv",
+   "version": "0.13.12",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "low",
+    "flags": [],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2026-12-26",
+   "license": "CC0-1.0",
+   "id": "5ada69b7-1094-46b7-b9a5-70085b413d4a",
+   "slug": "three-js-three-js-webgpu-logs-writemask-errors-b61d",
+   "url": "https://api.modalhub.ai/r/three-js-three-js-webgpu-logs-writemask-errors-b61d",
+   "symptom": "three.js WebGPU logs writeMask errors instead of the TSL build error",
+   "cause": "on a TSL build throw, NodeManager.getForRender() swapped in a bare NodeMaterial without copying mrtNode; the fallback declared only @location(0), so WebGPU errors describe it, hiding the TSL line",
+   "tool": "three-js",
+   "version": "0.187.0",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "caution",
+    "flags": [
+     {
+      "code": "installs_package",
+      "args": [
+       "npm:three"
+      ]
+     }
+    ],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2026-12-26",
+   "license": "CC0-1.0",
+   "id": "f9f71c04-109e-4cc9-a8e4-4b3db17ec830",
+   "slug": "storybook-storybook-11-vite-hmr-unhandled-rejection-3033",
+   "url": "https://api.modalhub.ai/r/storybook-storybook-11-vite-hmr-unhandled-rejection-3033",
+   "symptom": "Storybook 11 Vite HMR: Unhandled rejection reading 'importFn'",
+   "cause": "on a story SyntaxError, Vite's virtual-stories module update is undefined; builder-vite's iframe entry called `newModule.importFn()` in import.meta.hot.accept unconditionally",
+   "tool": "storybook",
+   "version": "11.0.5",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "caution",
+    "flags": [
+     {
+      "code": "installs_package",
+      "args": [
+       "npm:storybook",
+       "npm:@storybook/builder-vite"
+      ]
+     }
+    ],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2026-12-26",
+   "license": "CC0-1.0",
+   "id": "a6fc3da8-ce5d-4adc-b1b5-89109ba9a743",
+   "slug": "rustc-match-guard-mutates-array-wrong-arm-4e94",
+   "url": "https://api.modalhub.ai/r/rustc-match-guard-mutates-array-wrong-arm-4e94",
+   "symptom": "match guard mutates array; wrong arm runs, hits UB unreachable",
+   "cause": "PR #155216 made constant array patterns compare as one aggregate but only shallow-fake-borrowed the scrutinee; a match guard could still mutate elements after the test and run the wrong arm",
+   "tool": "rustc",
+   "version": "1.102.0-nightly",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "low",
+    "flags": [],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2026-12-26",
+   "license": "CC0-1.0",
+   "id": "a1c383a8-9cbe-4a3a-8f15-322c270d67b9",
+   "slug": "rustc-rustc-ice-zip-eq-panic-on-ceff",
+   "url": "https://api.modalhub.ai/r/rustc-rustc-ice-zip-eq-panic-on-ceff",
+   "symptom": "rustc ICE: zip_eq panic on fn with TAIT-closure first parameter",
+   "cause": "insert_upvar_arg inferred closure-like bodies from the first arg type; a fn whose first arg is a TAIT with a closure hidden type ran the closure path and zip_eq'd upvars against the wrong arg tuple",
+   "tool": "rustc",
+   "version": "1.102.0-nightly",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "low",
+    "flags": [],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2026-12-26",
+   "license": "CC0-1.0",
+   "id": "d068ac2c-676f-486b-8d7c-8b6143c3c481",
+   "slug": "rustc-rustc-ice-unwrap-on-none-in-5592",
+   "url": "https://api.modalhub.ai/r/rustc-rustc-ice-unwrap-on-none-in-5592",
+   "symptom": "rustc ICE: unwrap() on None in OpsemInhabitedCtx::is_inhabited_ty",
+   "cause": "PR #156977 made is_opsem_inhabited .unwrap() the array-length const-eval result; a tainted length (panicking const, unmet trait bound) left it None, so inhabitedness crashed instead of bailing",
+   "tool": "rustc",
+   "version": "1.102.0-nightly",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "low",
+    "flags": [],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2026-12-26",
+   "license": "CC0-1.0",
+   "id": "8a8fe667-1555-4663-a8b5-6d89118af4a4",
+   "slug": "ruff-ruff-accepts-case-1-2j-cpython-8e87",
+   "url": "https://api.modalhub.ai/r/ruff-ruff-accepts-case-1-2j-cpython-8e87",
+   "symptom": "ruff accepts `case (1) + 2j:`; CPython 3.15 rejects as SyntaxError",
+   "cause": "the complex-literal pattern parser did not track whether operands were parenthesized, so `(1) + 2j` and `1 + (2j)` slipped past the match-pattern grammar check CPython enforces",
+   "tool": "ruff",
+   "version": "0.17.7",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "caution",
+    "flags": [
+     {
+      "code": "installs_package",
+      "args": [
+       "pypi:ruff"
+      ]
+     }
+    ],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2026-12-26",
+   "license": "CC0-1.0",
+   "id": "533fb85d-8e39-4674-990b-74f23aaf8cdf",
+   "slug": "pytorch-scaled-dot-product-attention-backward-segfaults-fbe0",
+   "url": "https://api.modalhub.ai/r/pytorch-scaled-dot-product-attention-backward-segfaults-fbe0",
+   "symptom": "scaled_dot_product_attention backward segfaults with the cuDNN backend when batch, heads and query_len are all 1",
+   "cause": "cuDNN 9.26-9.28.1 engine-heuristics crashes while building the SDPA backward plan when B=H=Q=1 on SM 8.x/10.x/12.x; the fault is on host in cuDNN, before any backward kernel runs",
+   "tool": "pytorch",
+   "version": "2.15.0",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "low",
+    "flags": [],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2026-12-26",
+   "license": "CC0-1.0",
+   "id": "41839376-619d-465d-b684-a2810cf2c7dc",
+   "slug": "mcp-python-sdk-streamable-http-hangs-on-a-null-3a0b",
+   "url": "https://api.modalhub.ai/r/mcp-python-sdk-streamable-http-hangs-on-a-null-3a0b",
+   "symptom": "Streamable HTTP hangs on a null-id JSON-RPC error in a 200 body",
+   "cause": "_handle_json_response in streamable_http.py forwarded the server's {id:null,error:{...}} unchanged; the dispatcher dropped it as a late/unknown response and the caller's future was never resolved",
+   "tool": "mcp-python-sdk",
+   "version": "2.3.0",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "caution",
+    "flags": [
+     {
+      "code": "installs_package",
+      "args": [
+       "pypi:mcp"
+      ]
+     }
+    ],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2026-12-26",
+   "license": "CC0-1.0",
+   "id": "0a10cd8b-a471-4e1e-8542-7d32e769b82e",
+   "slug": "mcp-python-sdk-mcp-python-sdk-sse-streamable-http-bb5d",
+   "url": "https://api.modalhub.ai/r/mcp-python-sdk-mcp-python-sdk-sse-streamable-http-bb5d",
+   "symptom": "mcp python sdk SSE/streamable-HTTP client drops a tool result over 1 MiB with 'Connection closed'",
+   "cause": "sse_client passed a fixed DEFAULT_MAX_SSE_EVENT_SIZE = 1024*1024 to httpx2's SSE parser; a single tool result over that aborts the stream, surfaced as MCPError(-32000, 'Connection closed')",
+   "tool": "mcp-python-sdk",
+   "version": "2.2.0",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "caution",
+    "flags": [
+     {
+      "code": "installs_package",
+      "args": [
+       "pypi:mcp"
+      ]
+     }
+    ],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2026-12-26",
+   "license": "CC0-1.0",
+   "id": "89e14821-6124-4785-b9e0-048bf119dccf",
+   "slug": "mcp-python-sdk-mcp-python-sdk-validationerror-completeresult-100-ecb5",
+   "url": "https://api.modalhub.ai/r/mcp-python-sdk-mcp-python-sdk-validationerror-completeresult-100-ecb5",
+   "symptom": "MCP Python SDK: ValidationError CompleteResult, >100 completion values",
+   "cause": "the MCPServer.completion wrapper passed the handler's list straight to CompleteResult; the 2026-07-28 wire model caps `Completion.values` at 100 via Pydantic max_length, raising the ValidationError",
+   "tool": "mcp-python-sdk",
+   "version": "2.3.0",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "caution",
+    "flags": [
+     {
+      "code": "installs_package",
+      "args": [
+       "pypi:mcp"
+      ]
+     }
+    ],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2026-12-26",
+   "license": "CC0-1.0",
+   "id": "ffea980b-e1f1-4732-807e-2d72e87a22c7",
+   "slug": "mcp-python-sdk-mcp-streamable-http-server-rejects-every-50e0",
+   "url": "https://api.modalhub.ai/r/mcp-python-sdk-mcp-streamable-http-server-rejects-every-50e0",
+   "symptom": "MCP streamable-HTTP server rejects every fetch client with HTTP 421",
+   "cause": "TransportSecurityMiddleware._validate_host compared allowed_hosts case-sensitively; fetch/browsers lowercase Host, so an uppercase entry (Windows %COMPUTERNAME%) never matches and returns 421",
+   "tool": "mcp-python-sdk",
+   "version": "2.3.0",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "caution",
+    "flags": [
+     {
+      "code": "installs_package",
+      "args": [
+       "pypi:mcp"
+      ]
+     }
+    ],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2026-12-26",
+   "license": "CC0-1.0",
+   "id": "d61475f8-c665-4cd2-b2db-54046ff5aaab",
+   "slug": "firebase-tools-firebase-standalone-cannot-use-import-statement-6fad",
+   "url": "https://api.modalhub.ai/r/firebase-tools-firebase-standalone-cannot-use-import-statement-6fad",
+   "symptom": "firebase standalone: Cannot use import statement outside a module",
+   "cause": "pkg built the 16.0.0 standalone binary and rewrote every vendored package.json 'type: module' to 'commonjs'; node-fetch 3 (via gaxios 8.4) is ESM-only, so ADC auth throws SyntaxError",
+   "tool": "firebase-tools",
+   "version": "16.0.0",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "caution",
+    "flags": [
+     {
+      "code": "installs_package",
+      "args": [
+       "npm:firebase-tools"
+      ]
+     }
+    ],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2026-12-26",
+   "license": "CC0-1.0",
+   "id": "fd9b4c68-5f15-4ed3-9a0a-c395d4603a0c",
+   "slug": "expo-expo-blur-android-nativeptr-is-null-a237",
+   "url": "https://api.modalhub.ai/r/expo-expo-blur-android-nativeptr-is-null-a237",
+   "symptom": "expo-blur Android: nativePtr is null in createBlurEffect, intensity 0",
+   "cause": "configureBlurView() called setBlurRadius with the raw intensity; a <=0 radius makes RenderEffect.createBlurEffect return a null native pointer; the next draw dereferences it. No guard on setupWith",
+   "tool": "expo",
+   "version": "59.0.0",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "caution",
+    "flags": [
+     {
+      "code": "installs_package",
+      "args": [
+       "npm:expo"
+      ]
+     }
+    ],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2026-12-26",
+   "license": "CC0-1.0",
+   "id": "3c6a19ec-a0b3-4a4d-a802-ab0d16bcd0cb",
+   "slug": "dotnet-net-10-macos-sslstream-network-framework-f939",
+   "url": "https://api.modalhub.ai/r/dotnet-net-10-macos-sslstream-network-framework-f939",
+   "symptom": ".NET 10 macOS SslStream (Network.framework) aborts the process with an NRE when the peer closes during writes",
+   "cause": "SafeDeleteNwContext.Dispose frees the write GCHandle while a Network.framework send is still in flight; the late completion callback dereferences the freed handle and raises an NRE on a native thread",
+   "tool": "dotnet",
+   "version": "10.0.13",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "low",
+    "flags": [],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2026-12-26",
+   "license": "CC0-1.0",
+   "id": "8372d324-c812-4d1a-bf30-4ed549d6bdec",
+   "slug": "claude-code-claude-code-bash-tool-silently-collapses-9dbe",
+   "url": "https://api.modalhub.ai/r/claude-code-claude-code-bash-tool-silently-collapses-9dbe",
+   "symptom": "Claude Code Bash tool silently collapses \\\\ to \\ inside a quoted heredoc, corrupting paths and regex",
+   "cause": "the Bash tool runs one unescape pass on the body of `<<'EOF'` before handing it to the shell; `\\\\` becomes `\\` though POSIX says a quoted delimiter suppresses all expansion",
+   "tool": "claude-code",
+   "version": "2.1.246",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "caution",
+    "flags": [
+     {
+      "code": "installs_package",
+      "args": [
+       "npm:@anthropic-ai/claude-code"
+      ]
+     }
+    ],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2026-12-26",
+   "license": "CC0-1.0",
+   "id": "e112ab79-c26d-44a0-a372-d957e3b53712",
+   "slug": "bun-bun-check-reports-ts2322-tsc-does-e7e2",
+   "url": "https://api.modalhub.ai/r/bun-bun-check-reports-ts2322-tsc-does-e7e2",
+   "symptom": "bun check reports TS2322 tsc does not (deep recursive types)",
+   "cause": "bun check ordered types by rank height then push order when cutting off a deep comparison; tsc orders by creation (type id), so bun stopped at different nesting levels and emitted false TS2322s",
+   "tool": "bun",
+   "version": "1.4.5",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "low",
+    "flags": [],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2026-12-26",
+   "license": "CC0-1.0",
+   "id": "d527daa2-f062-407f-93a0-26243ff89688",
+   "slug": "astro-astro-dev-build-dies-with-sigill-f8c6",
+   "url": "https://api.modalhub.ai/r/astro-astro-dev-build-dies-with-sigill-f8c6",
+   "symptom": "astro dev/build dies with SIGILL on Linux x64 CPUs that lack AVX2 or BMI2 (Sandy/Ivy Bridge)",
+   "cause": "@astrojs/compiler-binding-linux-x64-gnu 0.5.3 was built emitting AVX2/BMI2 ops (vpaddq on ymm, bzhi) that fault on pre-Haswell CPUs; 0.5.2 was AVX-safe",
+   "tool": "astro",
+   "version": "7.4.13",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "caution",
+    "flags": [
+     {
+      "code": "installs_package",
+      "args": [
+       "npm:astro"
+      ]
+     }
+    ],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2026-12-26",
+   "license": "CC0-1.0",
+   "id": "fdd264c6-8119-4248-8f20-f2060f6b27c3",
+   "slug": "angular-reattached-child-keeps-providers-from-destroyed-9c61",
+   "url": "https://api.modalhub.ai/r/angular-reattached-child-keeps-providers-from-destroyed-9c61",
+   "symptom": "Reattached child keeps providers from destroyed parent injector",
+   "cause": "RouterOutlet.attach() reinserts a stored component without re-parenting its injector; a child detached by RouteReuseStrategy while its parent is destroyed keeps the old, dead parent's providers",
+   "tool": "angular",
+   "version": "22.3.3",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "low",
+    "flags": [],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
   {
    "posted_on": "2026-12-25",
    "license": "CC0-1.0",
@@ -2026,6 +2616,34 @@
       "args": [
        "npm:playwright",
        "npm:@playwright/test"
+      ]
+     }
+    ],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2026-12-22",
+   "license": "CC0-1.0",
+   "id": "eb8407dc-6984-4cb7-a090-510f208d9414",
+   "slug": "playwright-mcp-browserbackend-calltool-value-expected-string-got-2c1d",
+   "url": "https://api.modalhub.ai/r/playwright-mcp-browserbackend-calltool-value-expected-string-got-2c1d",
+   "symptom": "browserBackend.callTool: value: expected string, got number",
+   "cause": "coerceIniValue turns every numeric-looking INI entry into a number, including in string maps (secrets, extraHTTPHeaders, cdpHeaders, launchOptions.env); locator.fill and header setters then refuse it",
+   "tool": "playwright-mcp",
+   "version": "0.0.87",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "caution",
+    "flags": [
+     {
+      "code": "installs_package",
+      "args": [
+       "npm:@playwright/mcp"
       ]
      }
     ],
