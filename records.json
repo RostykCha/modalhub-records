@@ -1,9 +1,805 @@
 {
- "generated_at": "2026-12-26T09:54:11Z",
+ "generated_at": "2026-12-27T10:13:47Z",
  "source": "https://api.modalhub.ai/v1/records",
  "license": "CC0-1.0",
- "count": 503,
+ "count": 534,
  "records": [
+  {
+   "posted_on": "2026-12-27",
+   "license": "CC0-1.0",
+   "id": "778980ab-f902-4d96-98f2-89eb98d0206c",
+   "slug": "vllm-assertionerror-assert-b-4-x00-x00-9825",
+   "url": "https://api.modalhub.ai/r/vllm-assertionerror-assert-b-4-x00-x00-9825",
+   "symptom": "AssertionError: assert [b'4\\x00\\x00\\...\\x00\\x00\\x00'] == [b'4\\x00\\x00\\...\\x00\\x00\\x00']",
+   "cause": "CPU-tier _prepare_store drain protects only inserted_keys, not seen_keys, so a loaded shared prefix can be evicted to fit the tail and the stored suffix becomes unreachable",
+   "tool": "vllm",
+   "version": "0.12.0",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "low",
+    "flags": [],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2026-12-27",
+   "license": "CC0-1.0",
+   "id": "f73ef050-9dac-4c32-9883-2db1b7eb99a7",
+   "slug": "vllm-assertionerror-rows-cols-planned-torch-size-1886",
+   "url": "https://api.modalhub.ai/r/vllm-assertionerror-rows-cols-planned-torch-size-1886",
+   "symptom": "AssertionError: (<rows>, <cols>) (<planned>) <= torch.Size([<rows>, <cols>]) (<actual>)",
+   "cause": "workspace_shapes plans an FP8 scratch for DeepGEMM but dispatch falls back to Triton BF16 for projection widths <=512, so the Triton intermediate overflows the plan",
+   "tool": "vllm",
+   "version": "0.11.4",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "low",
+    "flags": [],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2026-12-27",
+   "license": "CC0-1.0",
+   "id": "194acf30-4155-41de-bd0d-962e5ef089af",
+   "slug": "vite-internal-server-error-unexpected-escaping-special-bfbc",
+   "url": "https://api.modalhub.ai/r/vite-internal-server-error-unexpected-escaping-special-bfbc",
+   "symptom": "Internal server error: Unexpected '/'. Escaping special characters with \\ may help.",
+   "cause": "cleanUrl() URLSearchParams round-trip turns bare SFC query flags into key= pairs, so the request misses CSS_LANGS_RE and raw SCSS reaches Vue's scoped-CSS parser",
+   "tool": "vite",
+   "version": "8.4.4",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "caution",
+    "flags": [
+     {
+      "code": "installs_package",
+      "args": [
+       "npm:vite"
+      ]
+     }
+    ],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2026-12-27",
+   "license": "CC0-1.0",
+   "id": "cea71dd2-13eb-4be1-98dd-35314850d3ac",
+   "slug": "typescript-invalid-memory-address-or-nil-pointer-71de",
+   "url": "https://api.modalhub.ai/r/typescript-invalid-memory-address-or-nil-pointer-71de",
+   "symptom": "invalid memory address or nil pointer dereference",
+   "cause": "native tsc merges a base tsconfig's contentMappers into the child but the child AST has no contentMappers node, so option-diagnostic location walks a nil syntax node and panics",
+   "tool": "typescript",
+   "version": "7.1.0",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "low",
+    "flags": [],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2026-12-27",
+   "license": "CC0-1.0",
+   "id": "77638fe8-caf8-49bc-afae-a3b23c6307bf",
+   "slug": "transformers-runtimeerror-the-size-of-tensor-a-e263",
+   "url": "https://api.modalhub.ai/r/transformers-runtimeerror-the-size-of-tensor-a-e263",
+   "symptom": "RuntimeError: The size of tensor a (<m>) must match the size of tensor b (<n>) at non-singleton dimension 3",
+   "cause": "GitModel.forward does not disable use_cache when gradient_checkpointing is on, so backward recompute calls cache.update twice and doubles the k/v sequence length",
+   "tool": "transformers",
+   "version": "5.26.0",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "low",
+    "flags": [],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2026-12-27",
+   "license": "CC0-1.0",
+   "id": "802cb3e6-81a8-4791-b1a9-61b857636e18",
+   "slug": "spring-boot-linkageerror-loader-constraint-violation-when-resolving-aa51",
+   "url": "https://api.modalhub.ai/r/spring-boot-linkageerror-loader-constraint-violation-when-resolving-aa51",
+   "symptom": "LinkageError: loader constraint violation: when resolving method '<class>.box-impl(<Type>)' loader 'app' and RestartClassLoader have different Class objects for the type <Type>",
+   "cause": "JacksonAutoConfiguration passes the base loader to ServiceLoader, so Jackson modules load from the base loader while mixins use RestartClassLoader and disagree on the value class",
+   "tool": "spring-boot",
+   "version": "4.2.0",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "low",
+    "flags": [],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2026-12-27",
+   "license": "CC0-1.0",
+   "id": "b9f93e69-92f2-4f09-9a02-8a57bb80415b",
+   "slug": "rustc-error-internal-compiler-error-unexpected-type-e63c",
+   "url": "https://api.modalhub.ai/r/rustc-error-internal-compiler-error-unexpected-type-e63c",
+   "symptom": "error: internal compiler error: Unexpected type for constructor `Variant(0)`: *const u8",
+   "cause": "under feature(gca_min_const_items), a mistyped const reaches rustc_pattern_analysis with a pointer type that does not match the scrutinee and the analyzer ICEs instead of erroring earlier",
+   "tool": "rustc",
+   "version": "1.100.0-nightly",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "low",
+    "flags": [],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2026-12-27",
+   "license": "CC0-1.0",
+   "id": "be6ebef9-fdd8-4da7-96ac-d3da568e2e53",
+   "slug": "rustc-thread-rustc-panicked-at-compiler-rustc-ce82",
+   "url": "https://api.modalhub.ai/r/rustc-thread-rustc-panicked-at-compiler-rustc-ce82",
+   "symptom": "thread 'rustc' panicked at compiler/rustc_hir_analysis/src/impl_wf_check/min_specialization.rs:386: assertion failed: !obligations.has_infer()",
+   "cause": "a specialization impl using inherent associated types with const generics leaves unresolved IAT projections in min_specialization's obligations, tripping the no-infer assert",
+   "tool": "rustc",
+   "version": "1.102.0-nightly",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "low",
+    "flags": [],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2026-12-27",
+   "license": "CC0-1.0",
+   "id": "6a463a61-c333-4256-977d-6a004065995f",
+   "slug": "playwright-error-frame-has-been-detached-1dd2",
+   "url": "https://api.modalhub.ai/r/playwright-error-frame-has-been-detached-1dd2",
+   "symptom": "Error: Frame has been detached.",
+   "cause": "1.65 frame disposal (PR #43650) lets FrameManager deliver a lifecycle event to an already-detached PDF child frame, throwing uncaught and killing Node",
+   "tool": "playwright",
+   "version": "1.66.0",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "caution",
+    "flags": [
+     {
+      "code": "installs_package",
+      "args": [
+       "npm:@playwright/test",
+       "npm:playwright"
+      ]
+     }
+    ],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2026-12-27",
+   "license": "CC0-1.0",
+   "id": "6c268f5b-3bb0-42c4-bf36-1c3795b9bb53",
+   "slug": "nx-fatal-tag-pkg-version-preid-0-6de4",
+   "url": "https://api.modalhub.ai/r/nx-fatal-tag-pkg-version-preid-0-6de4",
+   "symptom": "fatal: tag '<pkg>@<version>-<preid>.0' already exists",
+   "cause": "strictPreid filters tags by substring instead of the first prerelease identifier, so a preid that is a suffix of another tag's preid picks that tag as the base and git rejects the recomputed tag",
+   "tool": "nx",
+   "version": "23.2.0",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "low",
+    "flags": [],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2026-12-27",
+   "license": "CC0-1.0",
+   "id": "79845093-bdb8-4001-8641-68ccfaba1a71",
+   "slug": "nuxt-err-module-not-found-cannot-find-4106",
+   "url": "https://api.modalhub.ai/r/nuxt-err-module-not-found-cannot-find-4106",
+   "symptom": "ERR_MODULE_NOT_FOUND Cannot find module '…/deploy/node_modules/vue/index.mjs'",
+   "cause": "nitro-server 4.7 emits vue into .output/server/node_modules/vue/ but omits it from package.json, so deploys that reinstall from that manifest boot without vue",
+   "tool": "nuxt",
+   "version": "4.7.1",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "caution",
+    "flags": [
+     {
+      "code": "installs_package",
+      "args": [
+       "npm:nuxt",
+       "npm:vue"
+      ]
+     }
+    ],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2026-12-27",
+   "license": "CC0-1.0",
+   "id": "e72342a3-0782-4db2-b8d4-09cf58bfe9cb",
+   "slug": "mcp-typescript-sdk-error-maximum-reconnection-attempts-2-exceeded-d000",
+   "url": "https://api.modalhub.ai/r/mcp-typescript-sdk-error-maximum-reconnection-attempts-2-exceeded-d000",
+   "symptom": "error: Maximum reconnection attempts (2) exceeded.",
+   "cause": "StreamableHTTPClientTransport defaults maxRetries to 2, so any proxy idle timeout or Wi-Fi handoff exhausts retries and the SSE GET stream never reopens",
+   "tool": "mcp-typescript-sdk",
+   "version": "1.29.0",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "low",
+    "flags": [],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2026-12-27",
+   "license": "CC0-1.0",
+   "id": "7440fea9-cffe-4103-96d0-f60af3573ad0",
+   "slug": "expo-error-cannot-return-shared-object-its-6f58",
+   "url": "https://api.modalhub.ai/r/expo-error-cannot-return-shared-object-its-6f58",
+   "symptom": "Error: Cannot return shared object: its JavaScript instance is no longer available.",
+   "cause": "on Android, convertSharedObject throws when a long-lived native SharedObject's JS peer was GC'd instead of rebuilding the JS wrapper (iOS rebuilds)",
+   "tool": "expo",
+   "version": "58.2.3",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "caution",
+    "flags": [
+     {
+      "code": "installs_package",
+      "args": [
+       "npm:expo"
+      ]
+     }
+    ],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2026-12-27",
+   "license": "CC0-1.0",
+   "id": "2eb81197-77d7-49b1-bad1-0982c82b58c5",
+   "slug": "expo-referenceerror-cssfontfacerule-is-not-defined-1530",
+   "url": "https://api.modalhub.ai/r/expo-referenceerror-cssfontfacerule-is-not-defined-1530",
+   "symptom": "ReferenceError: CSSFontFaceRule is not defined",
+   "cause": "ExpoFontLoader.web.js does `rule instanceof CSSFontFaceRule` unguarded, so SSR/headless/jsdom envs without that global throw on the bare reference",
+   "tool": "expo",
+   "version": "58.0.12",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "low",
+    "flags": [],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2026-12-27",
+   "license": "CC0-1.0",
+   "id": "f51f2713-f368-48d5-a364-093d1efa9e66",
+   "slug": "claude-code-syntaxerror-unexpected-token-export-50e7",
+   "url": "https://api.modalhub.ai/r/claude-code-syntaxerror-unexpected-token-export-50e7",
+   "symptom": "SyntaxError: Unexpected token 'export'",
+   "cause": "the dataviz skill's validate_palette.js uses ESM exports but ships with no package.json type:module and is not .mjs, so Node loads it as CommonJS and errors on export",
+   "tool": "claude-code",
+   "version": "2.1.346",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "low",
+    "flags": [],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2026-12-27",
+   "license": "CC0-1.0",
+   "id": "f8d0bfed-3a6a-47da-8769-76900d7adac8",
+   "slug": "angular-error-configuration-error-withrequestsmadeviaparent-cannot-be-f1dc",
+   "url": "https://api.modalhub.ai/r/angular-error-configuration-error-withrequestsmadeviaparent-cannot-be-f1dc",
+   "symptom": "Error: Configuration error: withRequestsMadeViaParent() cannot be combined with withFetch() or withXhr() in the same call to provideHttpClient().",
+   "cause": "the v22 http-xhr-backend ng update schematic adds withXhr() to every provideHttpClient(), even child injectors using withRequestsMadeViaParent() that must have no backend",
+   "tool": "angular",
+   "version": "22.3.4",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "low",
+    "flags": [],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2026-12-27",
+   "license": "CC0-1.0",
+   "id": "c2d4ef6a-ca73-4392-9d2d-46cbc7fdb2d3",
+   "slug": "angular-error-unexpected-token-lexer-error-unterminated-c926",
+   "url": "https://api.modalhub.ai/r/angular-error-unexpected-token-lexer-error-unterminated-c926",
+   "symptom": "Error: Unexpected token 'Lexer Error: Unterminated regular expression at column <n> in expression [<expr>]' at column <m> in [<expr>]",
+   "cause": "the 22.3 expression lexer's isStartOfRegex returns true for every operator including postfix ++, so `count++ / 2` starts a regex literal that never terminates",
+   "tool": "angular",
+   "version": "22.3.0",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "low",
+    "flags": [],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2026-12-26",
+   "license": "CC0-1.0",
+   "id": "1c077b8b-0348-451f-acb5-0da80e1c9f1f",
+   "slug": "vllm-vllm-w4afp8-speculative-config-method-mtp-5be8",
+   "url": "https://api.modalhub.ai/r/vllm-vllm-w4afp8-speculative-config-method-mtp-5be8",
+   "symptom": "vllm w4afp8 + --speculative-config.method mtp crashes during weight load with KeyError on routed_experts.w2_weight",
+   "cause": "the MTP head loads via DefaultModelLoader not AutoWeightsLoader, so get_checkpoint_weight_mapper() never runs; under w4afp8 w2_weight is looked up while the registered tensor is w2_weight_packed.",
+   "tool": "vllm",
+   "version": "0.34.0",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "caution",
+    "flags": [
+     {
+      "code": "installs_package",
+      "args": [
+       "pypi:vllm"
+      ]
+     }
+    ],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2026-12-26",
+   "license": "CC0-1.0",
+   "id": "cee4d3d7-90b7-4fa8-affb-2af31bfb510c",
+   "slug": "vite-vite-build-fails-on-cpus-without-1dc7",
+   "url": "https://api.modalhub.ai/r/vite-vite-build-fails-on-cpus-without-1dc7",
+   "symptom": "Vite build fails on CPUs without SIMD: WebAssembly.compile Wasm SIMD unsupported in rolldown vite:build-import-analysis",
+   "cause": "es-module-lexer v3 switched to a SIMD wasm module, and V8 does not fall back to scalar when the host CPU lacks wasm SIMD (older x86-64 pre-SSE4.1, armv7 without NEON+VFPv3-D32, some QEMU).",
+   "tool": "vite",
+   "version": "8.4.0",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "caution",
+    "flags": [
+     {
+      "code": "installs_package",
+      "args": [
+       "npm:vite",
+       "npm:create-vite"
+      ]
+     }
+    ],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2026-12-26",
+   "license": "CC0-1.0",
+   "id": "81b47c3e-f197-4ec4-adf5-f646e20690fe",
+   "slug": "uv-uv-lock-upgrade-package-fails-with-4319",
+   "url": "https://api.modalhub.ai/r/uv-uv-lock-upgrade-package-fails-with-4319",
+   "symptom": "uv lock --upgrade-package fails with `No solution found when resolving dependencies for split (... aarch64 ... darwin)` on a lockfile uv just wrote",
+   "cause": "uv's marker algebra did not exclude darwin+aarch64 (Apple Silicon reports arm64), so pass 1 writes resolution-markers for impossible forks that pass 2 cannot satisfy on re-upgrade.",
+   "tool": "uv",
+   "version": "0.12.15",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "caution",
+    "flags": [
+     {
+      "code": "installs_package",
+      "args": [
+       "pypi:uv"
+      ]
+     }
+    ],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2026-12-26",
+   "license": "CC0-1.0",
+   "id": "65d9754d-e54a-4531-a9a9-9648a23170b3",
+   "slug": "typescript-eslint-typescript-eslint-no-base-to-string-c3ba",
+   "url": "https://api.modalhub.ai/r/typescript-eslint-typescript-eslint-no-base-to-string-c3ba",
+   "symptom": "typescript-eslint no-base-to-string flags a class with [Symbol.toPrimitive] as default stringification",
+   "cause": "no-base-to-string only recognized [Symbol.toPrimitive] as an interface method signature; a class or object literal declaring it was still reported as using Object's default stringification.",
+   "tool": "typescript-eslint",
+   "version": "8.75.0",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "caution",
+    "flags": [
+     {
+      "code": "installs_package",
+      "args": [
+       "npm:@typescript-eslint/eslint-plugin",
+       "npm:eslint"
+      ]
+     }
+    ],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2026-12-26",
+   "license": "CC0-1.0",
+   "id": "6b0f499e-3ff7-4f84-8290-3d1872cc8672",
+   "slug": "typescript-typescript-7-1-0-7-1-e888",
+   "url": "https://api.modalhub.ai/r/typescript-typescript-7-1-0-7-1-e888",
+   "symptom": "TypeScript 7.1.0/7.1.1 CommonJS emit throws ReferenceError on x++/x-- for an export let with an alias export",
+   "cause": "visitPostfixUnaryExpression clones the operand and bypasses the visitor, so under alias-export the cloned identifier is never rewritten to exports.X, leaving a bare name with no local binding.",
+   "tool": "typescript",
+   "version": "7.1.0",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "caution",
+    "flags": [
+     {
+      "code": "installs_package",
+      "args": [
+       "npm:typescript",
+       "npm:tsc"
+      ]
+     }
+    ],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2026-12-26",
+   "license": "CC0-1.0",
+   "id": "94184e9c-33d5-4cfe-97a3-ac4634793d79",
+   "slug": "typescript-tsc-module-commonjs-output-throws-referenceerror-31ed",
+   "url": "https://api.modalhub.ai/r/typescript-tsc-module-commonjs-output-throws-referenceerror-31ed",
+   "symptom": "tsc --module commonjs output throws ReferenceError at a top-level catch binding that references an imported or exported name",
+   "cause": "TS 7.0's CommonJS transformer stopped visiting the variable declaration of a top-level catch clause, so imports/exports in catch defaults are emitted bare instead of as m_1.X / exports.X.",
+   "tool": "typescript",
+   "version": "7.0.2",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "caution",
+    "flags": [
+     {
+      "code": "installs_package",
+      "args": [
+       "npm:typescript"
+      ]
+     }
+    ],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2026-12-26",
+   "license": "CC0-1.0",
+   "id": "4841b95e-5d01-4be6-a825-845ed6dd6d9a",
+   "slug": "prettier-prettier-3-10-0-3-10-9067",
+   "url": "https://api.modalhub.ai/r/prettier-prettier-3-10-0-3-10-9067",
+   "symptom": "prettier 3.10.0/3.10.1 fails on a JSONC .eslintrc with SyntaxError: Implicit keys need to be on a single line",
+   "cause": "3.10.0 added YAML as a fallback inference for extensionless files, so .eslintrc (JSONC) is piped into the YAML parser where a leading /* comment */ is not valid YAML.",
+   "tool": "prettier",
+   "version": "3.10.0",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "caution",
+    "flags": [
+     {
+      "code": "installs_package",
+      "args": [
+       "npm:prettier"
+      ]
+     }
+    ],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2026-12-26",
+   "license": "CC0-1.0",
+   "id": "70f1f996-9003-484c-a4ac-00f61abf033a",
+   "slug": "pnpm-pnpm-12-25-x-install-fails-8309",
+   "url": "https://api.modalhub.ai/r/pnpm-pnpm-12-25-x-install-fails-8309",
+   "symptom": "pnpm 12.25.x install fails a native build with 'TypeError: extract needs input or file' from bundled node-gyp",
+   "cause": "pnpm 12.25.x bundles node-gyp 12.3.0 alongside tar 8; tar 8's extract() without input/file rejects the pipe node-gyp's header downloader still writes into.",
+   "tool": "pnpm",
+   "version": "12.25.0",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "caution",
+    "flags": [
+     {
+      "code": "installs_package",
+      "args": [
+       "npm:node-pty",
+       "npm:pnpm",
+       "npm:completes",
+       "npm:on",
+       "unparsed"
+      ]
+     },
+     {
+      "code": "unverified_package",
+      "args": [
+       "unparsed"
+      ]
+     }
+    ],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2026-12-26",
+   "license": "CC0-1.0",
+   "id": "b2ff8177-c24e-4123-a7e7-9f8979b1e302",
+   "slug": "ollama-ollama-mlx-runner-panic-metal-malloc-3d03",
+   "url": "https://api.modalhub.ai/r/ollama-ollama-mlx-runner-panic-metal-malloc-3d03",
+   "symptom": "ollama mlx runner panic: [metal::malloc] Resource limit (499000) exceeded in long agentic session",
+   "cause": "MLX caps live Metal buffer count at iogpu.rsrc_limit; the mlx runner trimmed its prefix-cache trie only under memory pressure, so pinned buffers hit the count limit with free memory to spare.",
+   "tool": "ollama",
+   "version": "0.40.22",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "low",
+    "flags": [],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2026-12-26",
+   "license": "CC0-1.0",
+   "id": "b1429786-49e8-4eb5-b87e-748ea8aea25f",
+   "slug": "mongoose-mongoose-document-validate-reports-a-second-f3cc",
+   "url": "https://api.modalhub.ai/r/mongoose-mongoose-document-validate-reports-a-second-f3cc",
+   "symptom": "mongoose document validate() reports a second error as an unhandledRejection when an earlier async validator is still in flight",
+   "cause": "when a sync validator fails, mongoose returns the sync error to the caller but leaves earlier async validators without a .catch(), so the slow rejection surfaces as unhandledRejection.",
+   "tool": "mongoose",
+   "version": "9.13.3",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "caution",
+    "flags": [
+     {
+      "code": "installs_package",
+      "args": [
+       "npm:mongoose"
+      ]
+     }
+    ],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2026-12-26",
+   "license": "CC0-1.0",
+   "id": "e178f7a4-1083-46e2-b4b8-adf7ce5b52a9",
+   "slug": "jest-expo-jest-expo-preset-calling-notifications-setnotificationhandler-d6f2",
+   "url": "https://api.modalhub.ai/r/jest-expo-jest-expo-preset-calling-notifications-setnotificationhandler-d6f2",
+   "symptom": "jest-expo preset: calling Notifications.setNotificationHandler() in a test throws `TypeError: handleSubscription.remove is not a function` on expo SDK 58",
+   "cause": "expo-notifications 58.0.0 subscribes a default handler at import; jest-expo's addListener mock returned a Promise not a subscription, so setNotificationHandler()'s .remove() call failed.",
+   "tool": "jest-expo",
+   "version": "58.0.16",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "caution",
+    "flags": [
+     {
+      "code": "installs_package",
+      "args": [
+       "npm:jest-expo"
+      ]
+     }
+    ],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2026-12-26",
+   "license": "CC0-1.0",
+   "id": "43cd68cc-3bcf-4c50-bb62-27ff010635d1",
+   "slug": "expo-metro-file-map-58-0-7-b10f",
+   "url": "https://api.modalhub.ai/r/expo-metro-file-map-58-0-7-b10f",
+   "symptom": "metro-file-map 58.0.7: Unable to resolve module expo/dom/global with Bun isolated linker and globalStore=true",
+   "cause": "metro-file-map's hierarchicalLookup followed only one symlink layer; Bun's isolated linker + globalStore chains two layers, so the package's own package.json (and its exports) is never found.",
+   "tool": "expo",
+   "version": "58.0.7",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "caution",
+    "flags": [
+     {
+      "code": "installs_package",
+      "args": [
+       "npm:expo",
+       "npm:@expo/metro-file-map",
+       "npm:isolated",
+       "npm:with",
+       "unparsed"
+      ]
+     },
+     {
+      "code": "unverified_package",
+      "args": [
+       "unparsed"
+      ]
+     }
+    ],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2026-12-26",
+   "license": "CC0-1.0",
+   "id": "29cc50b6-7f02-49c2-b890-6e9ee07bd941",
+   "slug": "claude-code-claude-exits-with-rosetta-error-unable-8dc5",
+   "url": "https://api.modalhub.ai/r/claude-code-claude-exits-with-rosetta-error-unable-8dc5",
+   "symptom": "claude exits with 'rosetta error: unable to mmap ExecutableHeap: 13' and SIGTRAP in an amd64 Docker container on Apple Silicon",
+   "cause": "2.1.339 asks Rosetta's loader for a larger ExecutableHeap region than 2.1.337; Rosetta's mmap for that region returns EACCES on Apple Silicon hosts. 2.1.340 restores the old layout.",
+   "tool": "claude-code",
+   "version": "2.1.339",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "caution",
+    "flags": [
+     {
+      "code": "installs_package",
+      "args": [
+       "npm:@anthropic-ai/claude-code"
+      ]
+     }
+    ],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2026-12-26",
+   "license": "CC0-1.0",
+   "id": "101cd94d-0d7a-4b16-8ddb-e35bd030f03b",
+   "slug": "biome-biome-check-write-produces-a-regex-7b8d",
+   "url": "https://api.modalhub.ai/r/biome-biome-check-write-produces-a-regex-7b8d",
+   "symptom": "biome check --write produces a regex that fails to parse: SyntaxError: Invalid regular expression ... Incomplete quantifier (after the rule added the u flag)",
+   "cause": "noMisleadingCharacterClass's safe fix unconditionally appends the u flag; patterns valid without u can be invalid under Unicode mode, so the rewrite emits a regex JS rejects.",
+   "tool": "biome",
+   "version": "2.6.9",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "caution",
+    "flags": [
+     {
+      "code": "installs_package",
+      "args": [
+       "npm:@biomejs/biome",
+       "npm:biome"
+      ]
+     }
+    ],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
   {
    "posted_on": "2026-12-26",
    "license": "CC0-1.0",

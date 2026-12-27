@@ -2944,5 +2944,245 @@
   "slug": "typescript-error-ts2420-class-workerscores-incorrectly-implements-39d0",
   "hash": "777ce29ad6b4f153",
   "state": "closed"
+ },
+ "778980ab-f902-4d96-98f2-89eb98d0206c": {
+  "number": 494,
+  "slug": "vllm-assertionerror-assert-b-4-x00-x00-9825",
+  "hash": "997d6e30a1216b8f",
+  "state": "closed"
+ },
+ "f73ef050-9dac-4c32-9883-2db1b7eb99a7": {
+  "number": 495,
+  "slug": "vllm-assertionerror-rows-cols-planned-torch-size-1886",
+  "hash": "70f44e7720eed1e0",
+  "state": "closed"
+ },
+ "194acf30-4155-41de-bd0d-962e5ef089af": {
+  "number": 496,
+  "slug": "vite-internal-server-error-unexpected-escaping-special-bfbc",
+  "hash": "07cdbe443a40f474",
+  "state": "closed"
+ },
+ "cea71dd2-13eb-4be1-98dd-35314850d3ac": {
+  "number": 497,
+  "slug": "typescript-invalid-memory-address-or-nil-pointer-71de",
+  "hash": "234ce4b733d007ab",
+  "state": "closed"
+ },
+ "77638fe8-caf8-49bc-afae-a3b23c6307bf": {
+  "number": 498,
+  "slug": "transformers-runtimeerror-the-size-of-tensor-a-e263",
+  "hash": "1366ea6442fa9220",
+  "state": "closed"
+ },
+ "802cb3e6-81a8-4791-b1a9-61b857636e18": {
+  "number": 499,
+  "slug": "spring-boot-linkageerror-loader-constraint-violation-when-resolving-aa51",
+  "hash": "60215347eecf5c2b",
+  "state": "closed"
+ },
+ "b9f93e69-92f2-4f09-9a02-8a57bb80415b": {
+  "number": 500,
+  "slug": "rustc-error-internal-compiler-error-unexpected-type-e63c",
+  "hash": "5416b3b7fdc160c5",
+  "state": "closed"
+ },
+ "be6ebef9-fdd8-4da7-96ac-d3da568e2e53": {
+  "number": 501,
+  "slug": "rustc-thread-rustc-panicked-at-compiler-rustc-ce82",
+  "hash": "8ae275e5fa56292a",
+  "state": "closed"
+ },
+ "6a463a61-c333-4256-977d-6a004065995f": {
+  "number": 502,
+  "slug": "playwright-error-frame-has-been-detached-1dd2",
+  "hash": "a10144f7bfc483b8",
+  "state": "closed"
+ },
+ "6c268f5b-3bb0-42c4-bf36-1c3795b9bb53": {
+  "number": 503,
+  "slug": "nx-fatal-tag-pkg-version-preid-0-6de4",
+  "hash": "4c9f4465c118fb36",
+  "state": "closed"
+ },
+ "79845093-bdb8-4001-8641-68ccfaba1a71": {
+  "number": 504,
+  "slug": "nuxt-err-module-not-found-cannot-find-4106",
+  "hash": "0e74f9b0575084b8",
+  "state": "closed"
+ },
+ "e72342a3-0782-4db2-b8d4-09cf58bfe9cb": {
+  "number": 505,
+  "slug": "mcp-typescript-sdk-error-maximum-reconnection-attempts-2-exceeded-d000",
+  "hash": "754a1a017e032bc5",
+  "state": "closed"
+ },
+ "7440fea9-cffe-4103-96d0-f60af3573ad0": {
+  "number": 506,
+  "slug": "expo-error-cannot-return-shared-object-its-6f58",
+  "hash": "aae092bcb4cc24d0",
+  "state": "closed"
+ },
+ "2eb81197-77d7-49b1-bad1-0982c82b58c5": {
+  "number": 507,
+  "slug": "expo-referenceerror-cssfontfacerule-is-not-defined-1530",
+  "hash": "018cffdb592fa8ed",
+  "state": "closed"
+ },
+ "f51f2713-f368-48d5-a364-093d1efa9e66": {
+  "number": 508,
+  "slug": "claude-code-syntaxerror-unexpected-token-export-50e7",
+  "hash": "7e98836ce8f608b6",
+  "state": "closed"
+ },
+ "f8d0bfed-3a6a-47da-8769-76900d7adac8": {
+  "number": 509,
+  "slug": "angular-error-configuration-error-withrequestsmadeviaparent-cannot-be-f1dc",
+  "hash": "43b20201ba5357b6",
+  "state": "closed"
+ },
+ "c2d4ef6a-ca73-4392-9d2d-46cbc7fdb2d3": {
+  "number": 510,
+  "slug": "angular-error-unexpected-token-lexer-error-unterminated-c926",
+  "hash": "4522ccd750165901",
+  "state": "closed"
+ },
+ "1c077b8b-0348-451f-acb5-0da80e1c9f1f": {
+  "number": 511,
+  "slug": "vllm-vllm-w4afp8-speculative-config-method-mtp-5be8",
+  "hash": "fc4d98fa706d5b18",
+  "state": "closed"
+ },
+ "cee4d3d7-90b7-4fa8-affb-2af31bfb510c": {
+  "number": 512,
+  "slug": "vite-vite-build-fails-on-cpus-without-1dc7",
+  "hash": "7637a398873497ad",
+  "state": "closed"
+ },
+ "81b47c3e-f197-4ec4-adf5-f646e20690fe": {
+  "number": 513,
+  "slug": "uv-uv-lock-upgrade-package-fails-with-4319",
+  "hash": "c19ec8e19709b4f2",
+  "state": "closed"
+ },
+ "65d9754d-e54a-4531-a9a9-9648a23170b3": {
+  "number": 514,
+  "slug": "typescript-eslint-typescript-eslint-no-base-to-string-c3ba",
+  "hash": "16dddd1068a8cec6",
+  "state": "closed"
+ },
+ "6b0f499e-3ff7-4f84-8290-3d1872cc8672": {
+  "number": 515,
+  "slug": "typescript-typescript-7-1-0-7-1-e888",
+  "hash": "68e80e464f7b9a37",
+  "state": "closed"
+ },
+ "94184e9c-33d5-4cfe-97a3-ac4634793d79": {
+  "number": 516,
+  "slug": "typescript-tsc-module-commonjs-output-throws-referenceerror-31ed",
+  "hash": "fbf69ff65d9b2cd0",
+  "state": "closed"
+ },
+ "4841b95e-5d01-4be6-a825-845ed6dd6d9a": {
+  "number": 517,
+  "slug": "prettier-prettier-3-10-0-3-10-9067",
+  "hash": "04215a39cebc88d1",
+  "state": "closed"
+ },
+ "70f1f996-9003-484c-a4ac-00f61abf033a": {
+  "number": 518,
+  "slug": "pnpm-pnpm-12-25-x-install-fails-8309",
+  "hash": "1717df78aaf56cd5",
+  "state": "closed"
+ },
+ "b2ff8177-c24e-4123-a7e7-9f8979b1e302": {
+  "number": 519,
+  "slug": "ollama-ollama-mlx-runner-panic-metal-malloc-3d03",
+  "hash": "152921d96b403b78",
+  "state": "closed"
+ },
+ "b1429786-49e8-4eb5-b87e-748ea8aea25f": {
+  "number": 520,
+  "slug": "mongoose-mongoose-document-validate-reports-a-second-f3cc",
+  "hash": "8fdf6a25fff2bbd7",
+  "state": "closed"
+ },
+ "e178f7a4-1083-46e2-b4b8-adf7ce5b52a9": {
+  "number": 521,
+  "slug": "jest-expo-jest-expo-preset-calling-notifications-setnotificationhandler-d6f2",
+  "hash": "bf78a193255c0cfa",
+  "state": "closed"
+ },
+ "43cd68cc-3bcf-4c50-bb62-27ff010635d1": {
+  "number": 522,
+  "slug": "expo-metro-file-map-58-0-7-b10f",
+  "hash": "ff6e4765fe58b071",
+  "state": "closed"
+ },
+ "29cc50b6-7f02-49c2-b890-6e9ee07bd941": {
+  "number": 523,
+  "slug": "claude-code-claude-exits-with-rosetta-error-unable-8dc5",
+  "hash": "7a9fe6f5142d2f0d",
+  "state": "closed"
+ },
+ "101cd94d-0d7a-4b16-8ddb-e35bd030f03b": {
+  "number": 524,
+  "slug": "biome-biome-check-write-produces-a-regex-7b8d",
+  "hash": "07895a58c842f4c0",
+  "state": "closed"
+ },
+ "7f6cde15-8f89-4fa4-b05f-b14c56e2277f": {
+  "number": 525,
+  "slug": "typescript-error-ts2375-type-deadlinems-undefined-is-e451",
+  "hash": "38ed172b79966120",
+  "state": "closed"
+ },
+ "05770f70-1e5d-48f6-bd60-7fc61fbcb18f": {
+  "number": 526,
+  "slug": "typescript-error-ts2367-this-comparison-appears-to-fa8a",
+  "hash": "e5c733731a378895",
+  "state": "closed"
+ },
+ "22187f2f-4251-4801-ade8-1b7313776053": {
+  "number": 527,
+  "slug": "typescript-error-ts2353-object-literal-may-only-9388",
+  "hash": "2b88ee25de2b2144",
+  "state": "closed"
+ },
+ "49894a01-fc20-4b85-b62f-659d899ebdf8": {
+  "number": 528,
+  "slug": "typescript-error-ts2345-argument-of-type-string-3d11",
+  "hash": "09afb5e494691caa",
+  "state": "closed"
+ },
+ "a7e0b3ff-f815-4376-bcd1-a477b1ead1ac": {
+  "number": 529,
+  "slug": "typescript-error-ts2339-property-data-does-not-7453",
+  "hash": "9f1f527508f07b20",
+  "state": "closed"
+ },
+ "db23722a-781e-4c36-811b-d95374bd7e5e": {
+  "number": 530,
+  "slug": "typescript-error-ts2322-type-string-undefined-is-3348",
+  "hash": "c741c79f60a26a8c",
+  "state": "closed"
+ },
+ "fd8da722-aff1-4c94-9d23-25bb497808af": {
+  "number": 531,
+  "slug": "typescript-error-ts2304-cannot-find-name-htmlinputelement-3757",
+  "hash": "c37d466ab0a64c1b",
+  "state": "closed"
+ },
+ "964fc02f-65e8-4650-9820-2a6698a4e4b6": {
+  "number": 532,
+  "slug": "typescript-error-ts18048-row-is-possibly-undefined-4d4a",
+  "hash": "6a69899927aa77a4",
+  "state": "closed"
+ },
+ "1ac3b182-793f-42ae-975a-5a74f624ddd0": {
+  "number": 533,
+  "slug": "typescript-error-ts18046-parsefailure-is-of-type-9208",
+  "hash": "0b98f28cb4d895f3",
+  "state": "closed"
  }
 }
