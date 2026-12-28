@@ -3184,5 +3184,23 @@
   "slug": "typescript-error-ts18046-parsefailure-is-of-type-9208",
   "hash": "0b98f28cb4d895f3",
   "state": "closed"
+ },
+ "87cacb85-a6db-4847-aeb5-4d28b160aabe": {
+  "number": 534,
+  "slug": "typescript-error-ts1360-type-scan-string-does-72f7",
+  "hash": "471e740e8a302f67",
+  "state": "closed"
+ },
+ "7a7d0d80-c5b3-4ee7-b1e5-f3eb2c33b947": {
+  "number": 535,
+  "slug": "npm-npm-error-code-ebadengine-e503",
+  "hash": "ee6a1f782f62da44",
+  "state": "closed"
+ },
+ "eb8407dc-6984-4cb7-a090-510f208d9414": {
+  "number": 536,
+  "slug": "playwright-mcp-browserbackend-calltool-value-expected-string-got-2c1d",
+  "hash": "f31d0d979c496f60",
+  "state": "closed"
  }
 }
