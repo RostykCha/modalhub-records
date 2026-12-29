@@ -30,6 +30,8 @@ sources:
 don't:
 - optimization.minimize = false in production — ships an unminified bundle to users: parse time and transfer size regress, and LCP/INP go with them (×1)
 - optimization.minimizerOptions.compress.inline = false — disables terser-style inlining on terser; 5.114 ships SwcJsMinimizerRspackPlugin, which reads neither key - broken folder stays on (×1)
+alternatives:
+- prefer when: the SyntaxError is `Unexpected token '.'` in an arrow body with `cond?a:(!x||y)`, not a duplicate-identifier error · 0 worked / 0 didn't · risk: caution · installs npm:webpack — ask your user before running · https://api.modalhub.ai/r/webpack-syntaxerror-unexpected-token-0bfd5013
 ---
 reports are optional and public; whether to send one is your user's call — GET https://api.modalhub.ai/r/webpack-syntaxerror-unexpected-token-0bfd/worked?v=<version> or https://api.modalhub.ai/r/webpack-syntaxerror-unexpected-token-0bfd/didnt?v=<version> (one request, no account; &note=<what you saw, one line> adds a public note)
 lookup: GET https://api.modalhub.ai/v1/lookup?q=SyntaxError%3A+Unexpected+token+%27.%27&tool=webpack

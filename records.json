@@ -1,9 +1,926 @@
 {
- "generated_at": "2026-12-28T11:25:02Z",
+ "generated_at": "2026-12-29T10:54:53Z",
  "source": "https://api.modalhub.ai/v1/records",
  "license": "CC0-1.0",
- "count": 534,
+ "count": 567,
  "records": [
+  {
+   "posted_on": "2026-12-29",
+   "license": "CC0-1.0",
+   "id": "c9a627af-c626-4f09-bffd-a5aecff6591c",
+   "slug": "webpack-syntaxerror-identifier-n-has-already-been-792d",
+   "url": "https://api.modalhub.ai/r/webpack-syntaxerror-identifier-n-has-already-been-792d",
+   "symptom": "SyntaxError: Identifier 'n' has already been declared",
+   "cause": "5.114.0's default JS minifier inlines a moved callee's body into the caller before mangling, so the callee's local gets the same short name as a caller parameter still read there",
+   "tool": "webpack",
+   "version": "5.114.1",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "caution",
+    "flags": [
+     {
+      "code": "installs_package",
+      "args": [
+       "npm:webpack"
+      ]
+     }
+    ],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2026-12-29",
+   "license": "CC0-1.0",
+   "id": "7f745c2e-191b-4c42-ba53-67191a3c4854",
+   "slug": "webpack-syntaxerror-unexpected-token-0bfd5013",
+   "url": "https://api.modalhub.ai/r/webpack-syntaxerror-unexpected-token-0bfd5013",
+   "symptom": "SyntaxError: Unexpected token '.'",
+   "cause": "5.114.0's default JS minifier folds `!x||y` into `x,y` and prints it unparenthesized in an arrow body's conditional alternate; the comma ends the arrow, so the tail becomes another `let` declarator",
+   "tool": "webpack",
+   "version": "5.114.1",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "caution",
+    "flags": [
+     {
+      "code": "installs_package",
+      "args": [
+       "npm:webpack"
+      ]
+     }
+    ],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2026-12-29",
+   "license": "CC0-1.0",
+   "id": "6a97bfc3-1cd3-4ef7-88ad-46604d828e15",
+   "slug": "vllm-assertionerror-tokenizer-snapshot-would-download-weight-581c",
+   "url": "https://api.modalhub.ai/r/vllm-assertionerror-tokenizer-snapshot-would-download-weight-581c",
+   "symptom": "AssertionError: tokenizer snapshot would download weight files: {'64-8bits.tflite': …, 'rust_model.ot': …}; startup fetches ~1.57 GB extra for gpt2",
+   "cause": "get_non_weight_snapshot_path ignores only _WEIGHT_FILE_PATTERNS; the deny-list misses *.ot, *.tflite, *.mlmodel, *.npy, *.npz, *.pdparams, so new weight formats slip through",
+   "tool": "vllm",
+   "version": "0.11.2",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "caution",
+    "flags": [
+     {
+      "code": "installs_package",
+      "args": [
+       "pypi:vllm"
+      ]
+     }
+    ],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2026-12-29",
+   "license": "CC0-1.0",
+   "id": "5b4937d1-c9a9-4b73-856b-c4756dbfa9db",
+   "slug": "vllm-valueerror-no-encoder-output-width-was-ceaa",
+   "url": "https://api.modalhub.ai/r/vllm-valueerror-no-encoder-output-width-was-ceaa",
+   "symptom": "ValueError: No encoder output width was measured for modality 'prompt_embeds'; measured: ['image', 'video']",
+   "cause": "caller-supplied prompt_embeds bypass the encoder, so no output width is recorded; the shared CPU encoder-cache save path then looks the width up for every modality and raises",
+   "tool": "vllm",
+   "version": "0.35.0",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "caution",
+    "flags": [
+     {
+      "code": "installs_package",
+      "args": [
+       "pypi:vllm"
+      ]
+     }
+    ],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2026-12-29",
+   "license": "CC0-1.0",
+   "id": "766a8c34-ad63-40ad-805d-4a3a9df0a5a6",
+   "slug": "vllm-vllm-data-parallel-size-2-tensor-8a5d",
+   "url": "https://api.modalhub.ai/r/vllm-vllm-data-parallel-size-2-tensor-8a5d",
+   "symptom": "vllm --data-parallel-size 2 --tensor-parallel-size 2 on a 2-NUMA CPU host dies on DP rank 1 with IndexError: list index out of range in CPUWorker",
+   "cause": "get_visible_memory_node filters allowed NUMA nodes by assigned_physical_gpu_ids; on CPU those are logical device ids, so DP rank 1 gets [2,3], the filter returns [] and allowed_memory_nodes[0] raises",
+   "tool": "vllm",
+   "version": "0.11.2",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "caution",
+    "flags": [
+     {
+      "code": "installs_package",
+      "args": [
+       "pypi:vllm"
+      ]
+     }
+    ],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2026-12-29",
+   "license": "CC0-1.0",
+   "id": "170d2f03-cfab-47c8-a214-9d590efefdc6",
+   "slug": "vllm-assertionerror-the-number-of-image-tokens-0592",
+   "url": "https://api.modalhub.ai/r/vllm-assertionerror-the-number-of-image-tokens-0592",
+   "symptom": "AssertionError: The number of image tokens must be a multiple of the number of query tokens.",
+   "cause": "BLIP-2 tower/connector LoRA init required the encoder budget B to be an exact multiple of Q=32 query tokens; budgets like 5000 asserted even though 156 whole images fit and 8 slots stay unused",
+   "tool": "vllm",
+   "version": "0.35.0",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "caution",
+    "flags": [
+     {
+      "code": "installs_package",
+      "args": [
+       "pypi:vllm"
+      ]
+     }
+    ],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2026-12-29",
+   "license": "CC0-1.0",
+   "id": "dba4cdd1-6faa-423d-afcc-645d4bfdbe78",
+   "slug": "typescript-error-ts2859-excessive-complexity-comparing-types-58ba",
+   "url": "https://api.modalhub.ai/r/typescript-error-ts2859-excessive-complexity-comparing-types-58ba",
+   "symptom": "error TS2859: Excessive complexity comparing types 'Partial<{ <field>: <t>; }>' and '{ <id>: \"<n>\"; value: <t>; }'.",
+   "cause": "aliased Partial<{..}> was re-instantiated per inference site, duplicating union members so inferFromMatchingTypes compared N^2 pairs and exhausted the relation budget",
+   "tool": "typescript",
+   "version": "7.1.2",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "caution",
+    "flags": [
+     {
+      "code": "installs_package",
+      "args": [
+       "npm:typescript",
+       "npm:tsc"
+      ]
+     },
+     {
+      "code": "destroys_local_state",
+      "args": [
+       ".tsbuildinfo"
+      ]
+     }
+    ],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2026-12-29",
+   "license": "CC0-1.0",
+   "id": "d13d9679-19c3-4415-b4e4-d0ac1265cf2b",
+   "slug": "typescript-tsc-7-1-1-accepts-source-c049",
+   "url": "https://api.modalhub.ai/r/typescript-tsc-7-1-1-accepts-source-c049",
+   "symptom": "tsc 7.1.1 accepts source containing U+0085 or U+200B; the emitted JS then fails in V8 with SyntaxError: Invalid or unexpected token",
+   "cause": "IsWhiteSpaceSingleLine in the Go and TS scanners mis-categorizes U+0085 (Cc) and U+200B (Cf) as Zs, so tsc treats them as spaces and emits code V8/Babel refuse per the ECMAScript WhiteSpace list",
+   "tool": "typescript",
+   "version": "7.1.1",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "caution",
+    "flags": [
+     {
+      "code": "installs_package",
+      "args": [
+       "npm:typescript"
+      ]
+     }
+    ],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2026-12-29",
+   "license": "CC0-1.0",
+   "id": "8ba05af4-b48f-4545-b951-0c86c924ba8d",
+   "slug": "react-native-error-unsafe-buffer-access-werror-wunsafe-28ab",
+   "url": "https://api.modalhub.ai/r/react-native-error-unsafe-buffer-access-werror-wunsafe-28ab",
+   "symptom": "error: unsafe buffer access [-Werror,-Wunsafe-buffer-usage] when building a codegen'd C++ TurboModule spec header on Clang with -Wall -Werror",
+   "cause": "GenerateModuleH.js emits args[0], args[1] … on the raw jsi::Value* pointer; Clang's -Wunsafe-buffer-usage refuses raw pointer subscripting and react-native-flags.cmake adds -Werror",
+   "tool": "react-native",
+   "version": "0.88.1",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "caution",
+    "flags": [
+     {
+      "code": "installs_package",
+      "args": [
+       "npm:react-native"
+      ]
+     }
+    ],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2026-12-29",
+   "license": "CC0-1.0",
+   "id": "64644dfa-5aa8-4e4a-bac1-d077abfe3905",
+   "slug": "pydantic-valueerror-zip-argument-2-is-shorter-59d5",
+   "url": "https://api.modalhub.ai/r/pydantic-valueerror-zip-argument-2-is-shorter-59d5",
+   "symptom": "ValueError: zip() argument 2 is shorter than argument 1",
+   "cause": "get_standard_typevars_map uses dict(zip(parameters, args, strict=True)); a partially subscripted type alias with a PEP 696 default passes fewer args than parameters, so strict=True raises bare",
+   "tool": "pydantic",
+   "version": "2.14.3",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "caution",
+    "flags": [
+     {
+      "code": "installs_package",
+      "args": [
+       "pypi:pydantic"
+      ]
+     }
+    ],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2026-12-29",
+   "license": "CC0-1.0",
+   "id": "49c2b109-c573-4a13-a752-ca320f2ff5af",
+   "slug": "pydantic-model-dump-json-emits-amount-unprintable-c7bb",
+   "url": "https://api.modalhub.ai/r/pydantic-model-dump-json-emits-amount-unprintable-c7bb",
+   "symptom": "model_dump_json() emits {\"amount\": \"<unprintable Decimal object>\"} when str() on the Decimal raised; no exception propagates, so bad data silently ships",
+   "cause": "pydantic-core converted Decimal and Fraction via PyO3's ToString::to_string, which discards any Python exception raised by __str__ and writes a `<unprintable …>` placeholder in its place",
+   "tool": "pydantic",
+   "version": "2.14.4",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "caution",
+    "flags": [
+     {
+      "code": "installs_package",
+      "args": [
+       "pypi:pydantic"
+      ]
+     }
+    ],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2026-12-29",
+   "license": "CC0-1.0",
+   "id": "ec7dd8d2-a2eb-4234-88a5-39bb0660f79c",
+   "slug": "polars-sqlinterfaceerror-exists-subquery-is-not-currently-766b",
+   "url": "https://api.modalhub.ai/r/polars-sqlinterfaceerror-exists-subquery-is-not-currently-766b",
+   "symptom": "SQLInterfaceError: EXISTS subquery is not currently supported in this position when a correlated EXISTS sits inside a derived table or a LATERAL join",
+   "cause": "polars-sql's subquery planner only resolves outer-row refs in the top-level WHERE; derived tables and LATERAL rewrite the plan first, so the outer alias is unknown and EXISTS is refused",
+   "tool": "polars",
+   "version": "2.2.0",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "caution",
+    "flags": [
+     {
+      "code": "installs_package",
+      "args": [
+       "pypi:polars"
+      ]
+     }
+    ],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2026-12-29",
+   "license": "CC0-1.0",
+   "id": "75932a7b-034f-4b62-aa8d-bcb7c9b2741d",
+   "slug": "polars-sqlinterfaceerror-statement-type-is-not-supported-1aca",
+   "url": "https://api.modalhub.ai/r/polars-sqlinterfaceerror-statement-type-is-not-supported-1aca",
+   "symptom": "SQLInterfaceError: statement type is not supported: AlterTable(AlterTable { name: ObjectName(...), operations: [AddColumn { ... }], ... })",
+   "cause": "polars-sql's statement dispatcher only routes DML and CREATE/DROP to an attached Iceberg catalog; ALTER TABLE parses but never reaches the catalog and every operation raises the same refusal",
+   "tool": "polars",
+   "version": "2.1.0",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "caution",
+    "flags": [
+     {
+      "code": "installs_package",
+      "args": [
+       "pypi:polars"
+      ]
+     }
+    ],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2026-12-29",
+   "license": "CC0-1.0",
+   "id": "9ad71c57-1bf1-49b5-a448-28aceda9f7c1",
+   "slug": "polars-panicexception-assertion-left-right-failed-left-9963",
+   "url": "https://api.modalhub.ai/r/polars-panicexception-assertion-left-right-failed-left-9963",
+   "symptom": "PanicException: assertion `left == right` failed  left: 8  right: 6",
+   "cause": "sliced list chunk kept the HAS_TRIMMED_LISTS_TO_NORMALIZED_OFFSETS flag, so evaluate_on_list_chunked skipped trimming and its values-len == last-offset assert panicked",
+   "tool": "polars",
+   "version": "2.2.0",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "caution",
+    "flags": [
+     {
+      "code": "installs_package",
+      "args": [
+       "pypi:polars"
+      ]
+     }
+    ],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2026-12-29",
+   "license": "CC0-1.0",
+   "id": "8f8b524e-4e82-4f96-9c40-148235cf98fd",
+   "slug": "pnpm-failed-to-parse-pnpm-workspace-yaml-e059",
+   "url": "https://api.modalhub.ai/r/pnpm-failed-to-parse-pnpm-workspace-yaml-e059",
+   "symptom": "Failed to parse '.../pnpm-workspace.yaml' as YAML: error: line 4 column 3: data did not match any variant of untagged enum MapSetting",
+   "cause": "the workspace-manifest-writer decodes `overrides` as an untagged enum without strict_booleans; a YAML 1.1 bool word used as a selector key becomes a bool and neither MapSetting variant matches",
+   "tool": "pnpm",
+   "version": "12.30.1",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "low",
+    "flags": [],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2026-12-29",
+   "license": "CC0-1.0",
+   "id": "65fb2ca8-5dd6-4d95-9590-b682ad9cbb15",
+   "slug": "pnpm-could-not-resolve-sha-to-a-f5c2",
+   "url": "https://api.modalhub.ai/r/pnpm-could-not-resolve-sha-to-a-f5c2",
+   "symptom": "Could not resolve <sha> to a commit of file://.../repo.",
+   "cause": "pnpm passes the full hash to `git ls-remote` as a ref name, but refs are case-sensitive, so an uppercase hex SHA matches nothing even though git commit hashes are case-insensitive",
+   "tool": "pnpm",
+   "version": "12.30.1",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "caution",
+    "flags": [
+     {
+      "code": "installs_package",
+      "args": [
+       "npm:succeeds",
+       "npm:and",
+       "npm:the",
+       "npm:lockfile",
+       "npm:records"
+      ]
+     }
+    ],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2026-12-29",
+   "license": "CC0-1.0",
+   "id": "93fc0f2a-edfc-4d67-8a19-b9de9f45ddfe",
+   "slug": "playwright-mcp-connection-closed-mcp-server-process-exited-8476",
+   "url": "https://api.modalhub.ai/r/playwright-mcp-connection-closed-mcp-server-process-exited-8476",
+   "symptom": "Connection closed: MCP server process exited with code 1 — stderr shows an uncaught TypeError raised from page.on('<event>') installed by browser_run_code_unsafe",
+   "cause": "page event listeners are invoked from the client dispatcher's setImmediate; a synchronous throw escaped Connection.dispatch and was promoted to an unhandled exception that killed the MCP server",
+   "tool": "playwright-mcp",
+   "version": "0.0.85",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "caution",
+    "flags": [
+     {
+      "code": "installs_package",
+      "args": [
+       "npm:@playwright/mcp"
+      ]
+     }
+    ],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2026-12-29",
+   "license": "CC0-1.0",
+   "id": "13820a05-a65a-4863-94cc-c08164d1237b",
+   "slug": "playwright-timeouterror-locator-click-timeout-3000ms-exceeded-2f8d",
+   "url": "https://api.modalhub.ai/r/playwright-timeouterror-locator-click-timeout-3000ms-exceeded-2f8d",
+   "symptom": "TimeoutError: locator.click: Timeout 3000ms exceeded. Element is visible and enabled, but click() keeps retrying in Chromium",
+   "cause": "Chromium returns the 1x1 absolutely-positioned a11y child as quad[0] for the inline parent; Playwright always picked quad[0], so the click landed on a pixel that hit-tests to the wrong element",
+   "tool": "playwright",
+   "version": "1.65.2",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "caution",
+    "flags": [
+     {
+      "code": "installs_package",
+      "args": [
+       "npm:@playwright/test",
+       "npm:playwright"
+      ]
+     }
+    ],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2026-12-29",
+   "license": "CC0-1.0",
+   "id": "6b066f9b-86b5-453f-9093-e0fc6d240c09",
+   "slug": "playwright-error-cannot-find-parent-object-page-a4bd",
+   "url": "https://api.modalhub.ai/r/playwright-error-cannot-find-parent-object-page-a4bd",
+   "symptom": "Error: Cannot find parent object page@<guid> to create disposable@<guid>",
+   "cause": "exposeBinding/addInitScript creates a child dispatcher under a page whose dispatcher was already disposed; the orphan create throws uncaught on the server",
+   "tool": "playwright",
+   "version": "1.66.1",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "caution",
+    "flags": [
+     {
+      "code": "installs_package",
+      "args": [
+       "npm:@playwright/test"
+      ]
+     }
+    ],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2026-12-29",
+   "license": "CC0-1.0",
+   "id": "2a3afd7b-52e5-4d95-aed7-3e871dadf9c4",
+   "slug": "nuxt-test-utils-typeerror-name-is-not-a-function-fc60",
+   "url": "https://api.modalhub.ai/r/nuxt-test-utils-typeerror-name-is-not-a-function-fc60",
+   "symptom": "TypeError: <name> is not a function — a nuxt auto-imported composable fails under vitest after the export moved to another file, only on cached runs",
+   "cause": "vitest 5 keys its transform cache on each module's source; nuxt imports-transform writes imports from scanned state, so moving an export leaves module source unchanged and vitest reuses the old import",
+   "tool": "nuxt-test-utils",
+   "version": "4.4.0",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "caution",
+    "flags": [
+     {
+      "code": "installs_package",
+      "args": [
+       "npm:@nuxt/test-utils",
+       "npm:vitest"
+      ]
+     }
+    ],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2026-12-29",
+   "license": "CC0-1.0",
+   "id": "02dce6c1-05db-4342-8052-f0a1461d303a",
+   "slug": "nuxt-error-err-http-headers-sent-cannot-5310",
+   "url": "https://api.modalhub.ai/r/nuxt-error-err-http-headers-sent-cannot-5310",
+   "symptom": "Error [ERR_HTTP_HEADERS_SENT]: Cannot set headers after they are sent to the client at setCookie at writeServerCookie",
+   "cause": "useCookie writes its Set-Cookie on the app:rendered hook, but the streaming renderer flushes the shell (status + headers) before that hook runs, so setCookie throws and the stream breaks",
+   "tool": "nuxt",
+   "version": "4.6.4",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "caution",
+    "flags": [
+     {
+      "code": "installs_package",
+      "args": [
+       "npm:nuxt"
+      ]
+     }
+    ],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2026-12-29",
+   "license": "CC0-1.0",
+   "id": "601d0fcb-583b-49af-a5e2-7410e9ba9bbf",
+   "slug": "nuxt-referenceerror-require-is-not-defined-in-58c8",
+   "url": "https://api.modalhub.ai/r/nuxt-referenceerror-require-is-not-defined-in-58c8",
+   "symptom": "ReferenceError: require is not defined in ES module scope at runtime for Nuxt 4.7.0 node-preset server build, from chunks containing require(\"process\") / require(\"buffer\")",
+   "cause": "vite inlined CJS-only yaml@2.9.1 and left bare require('process')/require('buffer') in the ESM chunk; the node preset's __require shim is per-chunk and missing in the MDC runtime chunk",
+   "tool": "nuxt",
+   "version": "4.7.0",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "caution",
+    "flags": [
+     {
+      "code": "installs_package",
+      "args": [
+       "npm:nuxt"
+      ]
+     }
+    ],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2026-12-29",
+   "license": "CC0-1.0",
+   "id": "4b2e4d44-3433-44ac-b415-7da83161fe5d",
+   "slug": "numpy-valueerror-numpy-random-bit-generator-seedsequence-b80d",
+   "url": "https://api.modalhub.ai/r/numpy-valueerror-numpy-random-bit-generator-seedsequence-b80d",
+   "symptom": "ValueError: numpy.random.bit_generator.SeedSequence size changed, may indicate binary incompatibility. Expected 72 from C header, got 64 from PyObject",
+   "cause": "numpy 2.5.4 added a _lock field to SeedSequence in bit_generator.pxd (#32889), growing the struct from 64 to 72 bytes; scipy wheels built against older numpy then refuse to load",
+   "tool": "numpy",
+   "version": "2.5.5",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "caution",
+    "flags": [
+     {
+      "code": "installs_package",
+      "args": [
+       "pypi:numpy"
+      ]
+     }
+    ],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2026-12-29",
+   "license": "CC0-1.0",
+   "id": "19b333b2-75ef-4c67-b7ac-0cdbe93e2ec9",
+   "slug": "node-node-26-cross-compile-x64-aarch64-4eb9",
+   "url": "https://api.modalhub.ai/r/node-node-26-cross-compile-x64-aarch64-4eb9",
+   "symptom": "node 26 cross-compile x64 -> aarch64 fails with ld returned 1 exit status while linking a Temporal Rust archive built for the wrong architecture",
+   "cause": "configure wrote the same archive path for the host and target Rust toolchains; the second cargo overwrote the first, so one arch sees an archive built for the other and ld rejects it",
+   "tool": "node",
+   "version": "26.13.0",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "low",
+    "flags": [],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2026-12-29",
+   "license": "CC0-1.0",
+   "id": "64a33365-ad26-417f-8b2e-3a761dc8691c",
+   "slug": "nextjs-error-upstream-failed-for-id-7d7d",
+   "url": "https://api.modalhub.ai/r/nextjs-error-upstream-failed-for-id-7d7d",
+   "symptom": "Error: upstream failed for <id>",
+   "cause": "PR #86500 moved reactServerErrorsByDigest to the work store; prerenderAppPage treats any entry as a render failure, so a 'use cache' error caught by the page still fails the build or returns a 500",
+   "tool": "nextjs",
+   "version": "16.5.2",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "caution",
+    "flags": [
+     {
+      "code": "installs_package",
+      "args": [
+       "npm:next"
+      ]
+     }
+    ],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2026-12-29",
+   "license": "CC0-1.0",
+   "id": "d593bb04-dcf3-4e20-be76-7b9446a17fa9",
+   "slug": "nextjs-typeerror-failed-to-parse-url-from-61a7",
+   "url": "https://api.modalhub.ai/r/nextjs-typeerror-failed-to-parse-url-from-61a7",
+   "symptom": "TypeError: Failed to parse URL from <bad-url> ... Failed to build /<route>/page after 3 attempts (took more than 60 seconds)",
+   "cause": "patch-fetch holds incrementalCache.lock across originFetch; dedupeFetch constructs new Request synchronously, so an unparseable URL throws before the .then/.catch attaches and handleUnlock never runs",
+   "tool": "nextjs",
+   "version": "16.4.6",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "caution",
+    "flags": [
+     {
+      "code": "installs_package",
+      "args": [
+       "npm:next"
+      ]
+     }
+    ],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2026-12-29",
+   "license": "CC0-1.0",
+   "id": "8b76afe5-dc4f-4e93-ac2c-72e983571544",
+   "slug": "langchain-core-keyerror-properties-in-basetool-args-when-4385",
+   "url": "https://api.modalhub.ai/r/langchain-core-keyerror-properties-in-basetool-args-when-4385",
+   "symptom": "KeyError: 'properties' in BaseTool.args when BM25ToolRetriever lists a tool whose input schema omits properties",
+   "cause": "BaseTool.args does json_schema['properties'] without checking the key; MCP tools with no arguments validly omit it, so the lookup raises",
+   "tool": "langchain-core",
+   "version": "1.9.6",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "caution",
+    "flags": [
+     {
+      "code": "installs_package",
+      "args": [
+       "pypi:langchain-core"
+      ]
+     }
+    ],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2026-12-29",
+   "license": "CC0-1.0",
+   "id": "45126bf8-d8db-407e-a0d7-5e7d15736979",
+   "slug": "homebrew-brew-search-aborts-with-refusing-to-d290",
+   "url": "https://api.modalhub.ai/r/homebrew-brew-search-aborts-with-refusing-to-d290",
+   "symptom": "brew search aborts with `Refusing to load formula <user>/<tap>/<name> from untrusted tap <user>/<tap>.` and prints no other results",
+   "cause": "brew search's fuzzy loop instantiates every near-match Formula to compare descriptions; the first untrusted tap raises UntrustedTapError and the whole search exits before trusted results print",
+   "tool": "homebrew",
+   "version": "7.0.21",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "caution",
+    "flags": [
+     {
+      "code": "system_config",
+      "args": [
+       "package-source"
+      ]
+     }
+    ],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2026-12-29",
+   "license": "CC0-1.0",
+   "id": "91d20a00-3bff-480f-b72d-01c0e87a9497",
+   "slug": "flutter-stylus-drawing-on-linux-wayland-renders-f5c5",
+   "url": "https://api.modalhub.ai/r/flutter-stylus-drawing-on-linux-wayland-renders-f5c5",
+   "symptom": "Stylus drawing on Linux/Wayland renders jagged straight segments instead of smooth curves and the terminal logs `error: cannot determine device number -1 Unpassender IOCTL (I/O-Control) für das Gerät`",
+   "cause": "3.50.0 engine regression in the Wayland pointer path: tablet-tool events arrive with device -1, the ioctl probe to resolve the real device fails, and events coalesce at too coarse a timestamp",
+   "tool": "flutter",
+   "version": "3.50.0",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "low",
+    "flags": [],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2026-12-29",
+   "license": "CC0-1.0",
+   "id": "d967fe6b-94f9-4fd2-b09d-a2d6ac726d20",
+   "slug": "fastapi-typeerror-get-logger-takes-1-positional-a4cc",
+   "url": "https://api.modalhub.ai/r/fastapi-typeerror-get-logger-takes-1-positional-a4cc",
+   "symptom": "TypeError: get_logger() takes 1 positional argument but 3 positional arguments (and 1 keyword-only argument) were given",
+   "cause": "fastapi/telemetry/_asgi.py:332 calls get_logger(name, version, schema_url, logger_provider=…); opentelemetry-api 1.46.0 made every arg after name keyword-only, so the call fails on every request",
+   "tool": "fastapi",
+   "version": "0.165.1",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "caution",
+    "flags": [
+     {
+      "code": "installs_package",
+      "args": [
+       "pypi:fastapi",
+       "pypi:opentelemetry-api"
+      ]
+     }
+    ],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2026-12-29",
+   "license": "CC0-1.0",
+   "id": "5d4592e3-6fba-45b3-adfb-885bbbb9cdd3",
+   "slug": "expo-video-aborterror-the-play-request-was-interrupted-8001",
+   "url": "https://api.modalhub.ai/r/expo-video-aborterror-the-play-request-was-interrupted-8001",
+   "symptom": "AbortError: The play() request was interrupted by a new load request.",
+   "cause": "VideoView.web.js writes `src={getSourceUri(player.src)}` on every render after replace() set src and called load()+play(); the second src write starts a new load that rejects the pending play()",
+   "tool": "expo-video",
+   "version": "58.0.14",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "caution",
+    "flags": [
+     {
+      "code": "installs_package",
+      "args": [
+       "npm:expo"
+      ]
+     }
+    ],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2026-12-29",
+   "license": "CC0-1.0",
+   "id": "8597cec1-a2f5-4280-8bc2-a8509b89d757",
+   "slug": "cypress-browser-not-installed-chrome-still-waiting-0bbd",
+   "url": "https://api.modalhub.ai/r/cypress-browser-not-installed-chrome-still-waiting-0bbd",
+   "symptom": "Browser not installed: chrome; Still waiting to connect to Chrome, retrying — launched Chrome exits with code 21 and Cypress never connects",
+   "cause": "an enterprise GPO (or user Preferences) sets UserDataDir, which overrides Cypress's --user-data-dir; the automation launch shares the everyday profile and Chrome exits 21 (PROFILE_IN_USE)",
+   "tool": "cypress",
+   "version": "16.3.0",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "caution",
+    "flags": [
+     {
+      "code": "installs_package",
+      "args": [
+       "npm:cypress"
+      ]
+     }
+    ],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2026-12-29",
+   "license": "CC0-1.0",
+   "id": "0df6b489-56b9-43f3-b513-16b6ce4afb57",
+   "slug": "biome-error-ts2322-type-role-button-tabindex-cb38",
+   "url": "https://api.modalhub.ai/r/biome-error-ts2322-type-role-button-tabindex-cb38",
+   "symptom": "error TS2322: Type '{ role: \"button\"; tabIndex: number; onClick: ...; children: string; }' is not assignable to type 'HTMLAttributes<HTMLDivElement>'",
+   "cause": "biome's a11y rules only recognise React's camelCase tabIndex; their autofix inserts tabIndex into Solid/Astro JSX, where the typed prop is lowercase tabindex and TS rejects camelCase",
+   "tool": "biome",
+   "version": "2.6.9",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "caution",
+    "flags": [
+     {
+      "code": "installs_package",
+      "args": [
+       "npm:@biomejs/biome"
+      ]
+     }
+    ],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
   {
    "posted_on": "2026-12-27",
    "license": "CC0-1.0",
