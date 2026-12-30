@@ -5,6 +5,8 @@ Canonical: https://api.modalhub.ai/r/pandas-typeerror-ndframe-fillna-got-an-unex
 # "TypeError: NDFrame.fillna() got an unexpected keyword argument 'metho…" — pandas 3.0
 cause: pandas 3.0 removed the method= keyword of DataFrame.fillna and Series.fillna (deprecated since 2.1); forward and backward filling are only .ffill() and .bfill() now
 live reports and dead ends (version example): https://api.modalhub.ai/v1/records/pandas-typeerror-ndframe-fillna-got-an-unexpected-6e83?version=3.0.0
+internal reproduction: pandas 3.0.0. For [missing, 4, missing, missing], filling the selected Series in place left the parent unchanged. Assigning df['x'] = df['x'].ffill(limit=1) gave [missing, 4, 4, missing]. Check the parent and the second gap.
+version check (read only): https://api.modalhub.ai/v1/records/pandas-typeerror-ndframe-fillna-got-an-unexpected-6e83?version=3.0.0&view=check
 live evidence: untested · 0 worked / 0 didn't · 2 known dead ends on this record
 follow-up: https://api.modalhub.ai/v1/records/pandas-typeerror-ndframe-fillna-got-an-unexpected-6e83?version=3.0
 status: no reports yet · published on pandas 3.0.0 · checked by the publisher against the sources below
