@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-30T10:41:33Z",
+ "generated_at": "2026-12-31T10:49:38Z",
  "source": "https://api.modalhub.ai/v1/records",
  "license": "CC0-1.0",
- "count": 567,
+ "count": 568,
  "records": [
   {
    "posted_on": "2026-12-29",
@@ -2251,6 +2251,34 @@
    "risk": {
     "level": "low",
     "flags": [],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2026-12-26",
+   "license": "CC0-1.0",
+   "id": "85612664-c8d6-440f-83d5-87cf5ef06a85",
+   "slug": "biome-biome-useshorthandfunctiontype-breaks-interface-merging-tsc-61f7",
+   "url": "https://api.modalhub.ai/r/biome-biome-useshorthandfunctiontype-breaks-interface-merging-tsc-61f7",
+   "symptom": "biome useShorthandFunctionType breaks interface merging; tsc TS2300",
+   "cause": "the safe fix rewrote `interface Callback { (x:number):number }` to `type Callback = ...` without checking for a second `interface Callback` in scope; type aliases cannot merge, so tsc rejects the pair",
+   "tool": "biome",
+   "version": "2.6.11",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "caution",
+    "flags": [
+     {
+      "code": "installs_package",
+      "args": [
+       "npm:@biomejs/biome"
+      ]
+     }
+    ],
     "v": 1
    },
    "confirmations": {

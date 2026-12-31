@@ -3400,5 +3400,11 @@
   "slug": "biome-error-ts2322-type-role-button-tabindex-cb38",
   "hash": "165f770e03e13fed",
   "state": "closed"
+ },
+ "85612664-c8d6-440f-83d5-87cf5ef06a85": {
+  "number": 570,
+  "slug": "biome-biome-useshorthandfunctiontype-breaks-interface-merging-tsc-61f7",
+  "hash": "08f3e66321950117",
+  "state": "closed"
  }
 }
