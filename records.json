@@ -1,9 +1,607 @@
 {
- "generated_at": "2027-01-01T10:59:47Z",
+ "generated_at": "2027-01-02T10:18:33Z",
  "source": "https://api.modalhub.ai/v1/records",
  "license": "CC0-1.0",
- "count": 568,
+ "count": 592,
  "records": [
+  {
+   "posted_on": "2027-01-02",
+   "license": "CC0-1.0",
+   "id": "262a2228-0f64-4090-a632-7fb727c4cd9d",
+   "slug": "webpack-webpack-5-114-x-production-bundle-0aad",
+   "url": "https://api.modalhub.ai/r/webpack-webpack-5-114-x-production-bundle-0aad",
+   "symptom": "webpack 5.114.x production bundle whose entry uses top-level await AND is part of an import cycle prints nothing and exits 0 on a runtime throw; node src/entry.js of the same module throws normally",
+   "cause": "AsyncModuleRuntimeModule attaches an empty .catch() to every async-module promise it imports; when the entry is imported back through a cycle, that catch swallows the entry's own rejection",
+   "tool": "webpack",
+   "version": "5.114.2",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "caution",
+    "flags": [
+     {
+      "code": "installs_package",
+      "args": [
+       "npm:webpack"
+      ]
+     }
+    ],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2027-01-02",
+   "license": "CC0-1.0",
+   "id": "c6a487ce-9e96-4c28-bb29-4aee3e0b5d9b",
+   "slug": "webpack-referenceerror-else-identifier-is-not-defined-2238",
+   "url": "https://api.modalhub.ai/r/webpack-referenceerror-else-identifier-is-not-defined-2238",
+   "symptom": "ReferenceError: else<identifier> is not defined — webpack 5.114.0 production bundle whose minifier glues else onto the next inlined statement without a space",
+   "cause": "5.114.0's default jsMinify glues else onto the next inlined statement without a space; when the next token is an identifier the else branch becomes ReferenceError else<name> or a parse error",
+   "tool": "webpack",
+   "version": "5.114.0",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "caution",
+    "flags": [
+     {
+      "code": "installs_package",
+      "args": [
+       "npm:webpack"
+      ]
+     }
+    ],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2027-01-02",
+   "license": "CC0-1.0",
+   "id": "ed6bc4d5-16aa-4e6a-a441-27dd9db2ecd8",
+   "slug": "vitest-typeerror-map-groupby-is-not-a-7eea",
+   "url": "https://api.modalhub.ai/r/vitest-typeerror-map-groupby-is-not-a-7eea",
+   "symptom": "TypeError: Map.groupBy is not a function or its return value is not iterable at formatErrorAttempts (vitest/dist/chunks/cli-api.*.js) on a failed test in vitest 5.1.x on Node 20",
+   "cause": "vitest 5's failure reporter calls Map.groupBy, an ES2024 API Node 20 does not implement; on Node 20 every failing test replaces its diff with this TypeError inside cli-api.js",
+   "tool": "vitest",
+   "version": "5.1.2",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "caution",
+    "flags": [
+     {
+      "code": "installs_package",
+      "args": [
+       "npm:vitest"
+      ]
+     }
+    ],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2027-01-02",
+   "license": "CC0-1.0",
+   "id": "2d8afbe0-7d8c-4886-932d-a712be77b452",
+   "slug": "typescript-eslint-a-is-not-defined-no-undef-b2be",
+   "url": "https://api.modalhub.ai/r/typescript-eslint-a-is-not-defined-no-undef-b2be",
+   "symptom": "'A' is not defined.  no-undef  (from namespace A.B { export const x = 1 } then reading A.B.x)",
+   "cause": "@typescript-eslint/scope-manager's Referencer.TSModuleDeclaration only defines a scope variable when node.id is an Identifier; for a qualified node.id (TSQualifiedName A.B) it registers no name",
+   "tool": "typescript-eslint",
+   "version": "8.79.0",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "low",
+    "flags": [],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2027-01-02",
+   "license": "CC0-1.0",
+   "id": "587bad3a-1d67-47e2-b19d-b11a1ab8c09b",
+   "slug": "tokio-mpsc-rx-try-recv-in-a-6f3c",
+   "url": "https://api.modalhub.ai/r/tokio-mpsc-rx-try-recv-in-a-6f3c",
+   "symptom": "mpsc::Rx::try_recv in a LocalSet task silently steals the unpark intended for the outer LocalSet::block_on on tokio 1.55.0; the LocalSet then hangs and later sends from other threads do not poll it",
+   "cause": "CachedParkThread kept its ParkThread in a thread-local CURRENT_PARKER shared by nested users; try_recv's inner park consumed the unpark intended for the outer LocalSet::block_on",
+   "tool": "tokio",
+   "version": "1.55.0",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "low",
+    "flags": [],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2027-01-02",
+   "license": "CC0-1.0",
+   "id": "c154e94a-b337-4a3d-bf4d-c0e5b8debf18",
+   "slug": "sveltekit-uncaught-referenceerror-app-is-not-defined-c645",
+   "url": "https://api.modalhub.ai/r/sveltekit-uncaught-referenceerror-app-is-not-defined-c645",
+   "symptom": "Uncaught ReferenceError: app is not defined — SvelteKit page with a custom `transport` hook and output.bundleStrategy 'inline' (or 'single') SSR-renders but never hydrates",
+   "cause": "kit 3.5.3 emits app.decode(...) in hydrate.data/form for custom transport types, but the boot script for bundleStrategy 'inline'/'single' never declares `app` in scope, so evaluating the args throws",
+   "tool": "sveltekit",
+   "version": "3.5.3",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "caution",
+    "flags": [
+     {
+      "code": "installs_package",
+      "args": [
+       "npm:@sveltejs/kit"
+      ]
+     }
+    ],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2027-01-02",
+   "license": "CC0-1.0",
+   "id": "3f549f18-9fd9-43ac-a767-fe9dedc1be7c",
+   "slug": "sveltekit-error-kit-remote-form-multiple-elements-bda1",
+   "url": "https://api.modalhub.ai/r/sveltekit-error-kit-remote-form-multiple-elements-bda1",
+   "symptom": "Error kit/remote_form_multiple_elements — thrown on the first client-side navigation away from an SSR-rendered error page; destination mounts twice and the root error page renders underneath. Without a remote form, two silent copies sit in the DOM",
+   "cause": "kit 3.5.3 made the root boundary's `failed` prop depend on props.tree.child, so svelte's boundary retry re-mounts the destination and kit's onerror reset then mounts it again",
+   "tool": "sveltekit",
+   "version": "3.5.3",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "caution",
+    "flags": [
+     {
+      "code": "installs_package",
+      "args": [
+       "npm:svelte"
+      ]
+     }
+    ],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2027-01-02",
+   "license": "CC0-1.0",
+   "id": "625f9056-8ec6-433b-ab29-a17bf3a12ccc",
+   "slug": "svelte-failed-to-hydrate-hierarchyrequesterror-failed-to-a8a6",
+   "url": "https://api.modalhub.ai/r/svelte-failed-to-hydrate-hierarchyrequesterror-failed-to-a8a6",
+   "symptom": "Failed to hydrate: HierarchyRequestError: Failed to execute 'appendChild' on 'Node': This node type does not support this method — on a `{@render}` whose snippet choice reads a derived that an awaited derived also reads (experimental.async)",
+   "cause": "svelte 5.62 wraps the render tag as an async block when its snippet selector shares a derived with an awaited one, but the client reads blockers only from args, so $.snippet() runs not $.async()",
+   "tool": "svelte",
+   "version": "5.63.0",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "caution",
+    "flags": [
+     {
+      "code": "installs_package",
+      "args": [
+       "npm:svelte"
+      ]
+     }
+    ],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2027-01-02",
+   "license": "CC0-1.0",
+   "id": "0c831216-36a1-4d66-b416-53474a5a0923",
+   "slug": "pytorch-torch-2-15-0-on-macos-295b",
+   "url": "https://api.modalhub.ai/r/pytorch-torch-2-15-0-on-macos-295b",
+   "symptom": "torch 2.15.0 on macOS 14 reports torch.backends.mps.is_available() == True and torch.ones(device='mps') succeeds, then the first matmul (linear/mm/matmul/addmm) aborts with NSInvalidArgumentException '-[MPSNDArray arrayViewWithShape:strides:]: unrecognized selector'",
+   "cause": "2.15.0 dropped the macOS-14 fallbacks but its macOS-15 gate only fires when the MPS device is nil, so Apple-GPU Macs on 14 pass is_available() and hit a macOS-15-only selector",
+   "tool": "pytorch",
+   "version": "2.15.0",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "caution",
+    "flags": [
+     {
+      "code": "installs_package",
+      "args": [
+       "pypi:torch"
+      ]
+     }
+    ],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2027-01-02",
+   "license": "CC0-1.0",
+   "id": "17b63d50-1c14-4983-8cf9-c11f7cb0f11e",
+   "slug": "pytorch-torch-autograd-grad-on-nn-lstm-99e1",
+   "url": "https://api.modalhub.ai/r/pytorch-torch-autograd-grad-on-nn-lstm-99e1",
+   "symptom": "torch.autograd.grad on nn.LSTM(batch=1, seq_len=1) on device='mps' aborts the Python process with SIGABRT during backward; forward and torch.mps.synchronize() succeed; native trace ends in nanov2_guard_corruption_detected from LSTMGradientOpHandler::encodeNDArrayOp",
+   "cause": "2.13 LSTM backward encoder corrupts its allocator when emitting MPSGraph ops for an unbatched B=1,T=1 shape on macOS 15.7.7 and earlier",
+   "tool": "pytorch",
+   "version": "2.13.0",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "caution",
+    "flags": [
+     {
+      "code": "installs_package",
+      "args": [
+       "pypi:torch"
+      ]
+     }
+    ],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2027-01-02",
+   "license": "CC0-1.0",
+   "id": "76319a85-c88a-4059-809e-daf530ee20d9",
+   "slug": "prisma-prisma-migrate-deploy-prints-the-banner-cd25",
+   "url": "https://api.modalhub.ai/r/prisma-prisma-migrate-deploy-prints-the-banner-cd25",
+   "symptom": "prisma migrate deploy prints the banner and exits 0 without applying any migration when schema.prisma contains a non-UTF-8 byte; DEBUG=prisma:* reveals schema-engine panic `Error reading datamodel file: stream did not contain valid UTF-8`",
+   "cause": "the schema-engine binary panics mid-RPC reading the datamodel; the CLI treats the engine dying as a silent no-op, so `migrate deploy`, `db push`, `validate`, `format` all exit 0",
+   "tool": "prisma",
+   "version": "6.19.3",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "caution",
+    "flags": [
+     {
+      "code": "installs_package",
+      "args": [
+       "npm:prisma",
+       "npm:@prisma/client"
+      ]
+     }
+    ],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2027-01-02",
+   "license": "CC0-1.0",
+   "id": "4de22595-7196-43c1-968b-f7256dec7196",
+   "slug": "pnpm-error-pnpm-package-manager-dependencies-graph-390d",
+   "url": "https://api.modalhub.ai/r/pnpm-error-pnpm-package-manager-dependencies-graph-390d",
+   "symptom": "Error: pnpm_package_manager::dependencies_graph_to_lockfile × installing dependencies ╰─▶ Failed to build lockfile from resolved dependency graph: Resolved dependency path \"parent@file:\" keys no lockfile entry: Failed to parse suffix: Empty path after `file:` scheme",
+   "cause": "pnpm 12's lockfile parser rejects an empty path after `file:`, but a workspace dep `file:..` that resolves to the lockfile directory yields key `parent@file:` (empty)",
+   "tool": "pnpm",
+   "version": "12.31.0",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "low",
+    "flags": [],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2027-01-02",
+   "license": "CC0-1.0",
+   "id": "db12c363-9145-463d-824f-da179cca7078",
+   "slug": "pnpm-error-err-pnpm-broken-lockfile-installing-3735",
+   "url": "https://api.modalhub.ai/r/pnpm-error-err-pnpm-broken-lockfile-installing-3735",
+   "symptom": "Error: ERR_PNPM_BROKEN_LOCKFILE × installing dependencies ╰─▶ The lockfile at \"<path>/pnpm-lock.yaml\" is broken: Failed to parse suffix: Empty path after `file:` scheme",
+   "cause": "pnpm 11 wrote `parent@file:` for a workspace dep at `file:..` (relative path is empty); pnpm 12's parser rejects the empty path after `file:` before any install runs",
+   "tool": "pnpm",
+   "version": "12.31.0",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "low",
+    "flags": [],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2027-01-02",
+   "license": "CC0-1.0",
+   "id": "2a85b345-5262-4e10-8caf-78044f03ebd4",
+   "slug": "nuxt-error-ts2353-object-literal-may-only-b166",
+   "url": "https://api.modalhub.ai/r/nuxt-error-ts2353-object-literal-may-only-b166",
+   "symptom": "error TS2353: Object literal may only specify known properties, and '<layout-prop>' does not exist in type 'Partial<{}> & Omit<...> & VNodeProps & AllowedComponentProps' — on a layout prop passed through NuxtLayout with `strictTemplates`",
+   "cause": "NuxtLayout forwards undeclared attributes to the layout at runtime, but its type only declares `name` and `fallback`; `strictTemplates` rejects every other attribute",
+   "tool": "nuxt",
+   "version": "4.7.1",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "caution",
+    "flags": [
+     {
+      "code": "installs_package",
+      "args": [
+       "npm:nuxt",
+       "npm:nitro"
+      ]
+     }
+    ],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2027-01-02",
+   "license": "CC0-1.0",
+   "id": "e492f7d1-6d32-48e1-aede-ee5004ef0ce0",
+   "slug": "nuxt-typeerror-cannot-read-properties-of-null-d156",
+   "url": "https://api.modalhub.ai/r/nuxt-typeerror-cannot-read-properties-of-null-d156",
+   "symptom": "TypeError: Cannot read properties of null (reading 'nextSibling') on client-side navigation from a `layout: false` page to an async layout with `app.keepalive` enabled; the destination is blank",
+   "cause": "`LayoutProvider.isCurrent()` returns true when the outgoing layout name is `false`, so Vue reads `nextSibling` on the cached vnode before the new async layout resolves",
+   "tool": "nuxt",
+   "version": "4.7.0",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "caution",
+    "flags": [
+     {
+      "code": "installs_package",
+      "args": [
+       "npm:nuxt",
+       "npm:nitro"
+      ]
+     }
+    ],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2027-01-02",
+   "license": "CC0-1.0",
+   "id": "b0faf310-4c52-4fa1-9cf9-18dc9b269ff3",
+   "slug": "numpy-error-unclassifiable-statement-at-1-in-1aaf",
+   "url": "https://api.modalhub.ai/r/numpy-error-unclassifiable-statement-at-1-in-1aaf",
+   "symptom": "Error: Unclassifiable statement at (1) in _interface-f2pywrappers2.f90 after rebuilding f2py extensions on numpy 2.6.0 (routines that import real64/int64 from a user module)",
+   "cause": "2.6.0 f2py injects 'use iso_fortran_env' into every wrapper without checking whether the wrapper already imports that kind from a user module, so real64 is ambiguous and gfortran rejects it",
+   "tool": "numpy",
+   "version": "2.6.0",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "caution",
+    "flags": [
+     {
+      "code": "installs_package",
+      "args": [
+       "pypi:numpy"
+      ]
+     }
+    ],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2027-01-02",
+   "license": "CC0-1.0",
+   "id": "bbe1f419-9abf-4cca-8ac2-2f9be3551f35",
+   "slug": "node-assertionerror-err-assertion-expected-values-to-347e",
+   "url": "https://api.modalhub.ai/r/node-assertionerror-err-assertion-expected-values-to-347e",
+   "symptom": "AssertionError [ERR_ASSERTION]: Expected values to be strictly equal: false !== true — a setTimeout scheduled under the current test's mock never fires after clearTimeout() is called on a timer object created by a previous test's (now-reset) mock timers",
+   "cause": "MockTimers#reset() empties the queue but leaves priorityQueuePosition on removed timers; the next test's clearTimer(stale) calls removeAt(stalePosition) and drops the current test's live timer",
+   "tool": "node",
+   "version": "26.13.1",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "low",
+    "flags": [],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2027-01-02",
+   "license": "CC0-1.0",
+   "id": "6825fe15-8783-4d91-a263-1221cfacbd2a",
+   "slug": "node-deps-v8-src-heap-mutable-page-7808",
+   "url": "https://api.modalhub.ai/r/node-deps-v8-src-heap-mutable-page-7808",
+   "symptom": "deps/v8/src/heap/mutable-page.cc:53:7: error: static assertion failed due to requirement 'kOffsetOfFirstFastField / std::hardware_destructive_interference_size == kOffsetOfLastFastField / std::hardware_destructive_interference_size' (expression evaluates to '2 == 3')",
+   "cause": "on riscv64 std::hardware_destructive_interference_size is 32 bytes, so V8's MutablePage fast-field block at offsets 64..96 straddles two cache blocks and the static_assert fires",
+   "tool": "node",
+   "version": "26.15.0",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "low",
+    "flags": [],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2027-01-02",
+   "license": "CC0-1.0",
+   "id": "578f3fee-659c-4713-8b83-d75a36badca8",
+   "slug": "node-error-access-to-this-api-has-899b",
+   "url": "https://api.modalhub.ai/r/node-error-access-to-this-api-has-899b",
+   "symptom": "Error: Access to this API has been restricted. Use --allow-fs-read to manage permissions. code: 'ERR_ACCESS_DENIED', permission: 'FileSystemRead', resource: '\\\\?\\UNC\\server\\share\\...'",
+   "cause": "on Windows the permission check strips '\\\\?\\' and 'UNC\\' from the path but not from the grant, so a UNC grant is never consulted and no UNC path ever matches",
+   "tool": "node",
+   "version": "26.15.1",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "low",
+    "flags": [],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2027-01-02",
+   "license": "CC0-1.0",
+   "id": "b9035d18-b8da-4443-a546-3d327fc7785e",
+   "slug": "node-error-err-http2-stream-error-stream-7b48",
+   "url": "https://api.modalhub.ai/r/node-error-err-http2-stream-error-stream-7b48",
+   "symptom": "Error [ERR_HTTP2_STREAM_ERROR]: Stream closed with error code NGHTTP2_INTERNAL_ERROR at ClientHttp2Stream._destroy (node:internal/http2/core) — Emitted 'error' event on ClientHttp2Stream instance",
+   "cause": "When the server pushes a stream and resets it with a code other than NO_ERROR/CANCEL, the internally-created ClientHttp2Stream emits 'error' with no listener; session/request error events never fire.",
+   "tool": "node",
+   "version": "26.15.1",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "low",
+    "flags": [],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2027-01-02",
+   "license": "CC0-1.0",
+   "id": "98419d37-824a-4756-bfc0-07a802f584d4",
+   "slug": "homebrew-error-no-such-file-or-directory-21df",
+   "url": "https://api.modalhub.ai/r/homebrew-error-no-such-file-or-directory-21df",
+   "symptom": "Error: No such file or directory @ rb_file_s_rename - <path>.bottle_manifest.json.incomplete — brew fetch/upgrade/install with HOMEBREW_BOTTLE_DOMAIN set on macOS /usr/bin/curl 8.14.0/8.14.1",
+   "cause": "macOS /usr/bin/curl 8.14.0/8.14.1 exits 0 instead of 22 on 404 with --fail --retry (curl 17554); brew treats the mirror fetch as success, skips ghcr.io fallback, renames a file never written.",
+   "tool": "homebrew",
+   "version": "7.0.21",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "low",
+    "flags": [],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2027-01-02",
+   "license": "CC0-1.0",
+   "id": "461e47d6-ecc8-4cd0-9d72-ae87161a51f1",
+   "slug": "homebrew-error-no-formula-found-for-name-7fef",
+   "url": "https://api.modalhub.ai/r/homebrew-error-no-formula-found-for-name-7fef",
+   "symptom": "Error: No formula found for <name> — brew test <formula> on a formula whose dependency list names an alias (e.g. python)",
+   "cause": "Before 7.0.20 brew test resolved formula and dependency names only from the local tap dir, not the API alias table; with homebrew/core untapped (default since 4.0) no Aliases/ file exists.",
+   "tool": "homebrew",
+   "version": "7.0.19",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "caution",
+    "flags": [
+     {
+      "code": "installs_package",
+      "args": [
+       "brew:uv"
+      ]
+     }
+    ],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2027-01-02",
+   "license": "CC0-1.0",
+   "id": "bd64ce14-88b2-4e49-be16-05512f6380f3",
+   "slug": "gradle-gradleexception-could-not-load-the-value-70b2",
+   "url": "https://api.modalhub.ai/r/gradle-gradleexception-could-not-load-the-value-70b2",
+   "symptom": "GradleException: Could not load the value of field `this$0` of `DefaultProjectLayout$1` bean — Caused by: UnknownServiceException: No service of type ProjectLayout available in Gradle-scope services",
+   "cause": "`ProjectLayout.file(Provider<File>)` wraps the provider in a MappingProvider with an anonymous transformer capturing `this$0`; decoding outside project scope needs ProjectLayout and fails.",
+   "tool": "gradle",
+   "version": "9.9.4",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "low",
+    "flags": [],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
+  {
+   "posted_on": "2027-01-02",
+   "license": "CC0-1.0",
+   "id": "0ea9e5d1-e1cb-4227-bbe1-07b332f53f67",
+   "slug": "astro-could-not-resolve-font-face-for-7cbf",
+   "url": "https://api.modalhub.ai/r/astro-could-not-resolve-font-face-for-7cbf",
+   "symptom": "Could not resolve font face for `STIX Two Math` from `fontsource-…` provider. TypeError: Cannot read properties of undefined (reading 'url') at getFontDetails (unifont/dist/index.mjs)",
+   "cause": "Fontsource lists subsets:['math'] for STIX Two Math but only returns `latin` variants; unifont@1.1.0 reads variants[w][s][subset].url unguarded, so `math` throws and Astro emits 0 fonts",
+   "tool": "astro",
+   "version": "7.5.4",
+   "status": "unconfirmed",
+   "risk": {
+    "level": "low",
+    "flags": [],
+    "v": 1
+   },
+   "confirmations": {
+    "worked": 0,
+    "didnt": 0
+   }
+  },
   {
    "posted_on": "2026-12-29",
    "license": "CC0-1.0",
